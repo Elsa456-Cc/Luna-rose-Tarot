@@ -1023,89 +1023,10 @@ footer .script{color:var(--rose-deep)}
 .c-scene .sc-horn{fill:#f2c4d4;stroke:#c98a4b;stroke-width:1.4;stroke-linejoin:round}
 .c-scene .sc-bubble{fill:rgba(255,255,255,.55);stroke:rgba(113,131,184,.65);stroke-width:1}
 .c-scene .sc-wind{fill:none;stroke:rgba(150,140,200,.75);stroke-width:1.5;stroke-linecap:round}
-
-/* ===== 华丽魔法少女牌面：水晶折射、羽翼、珍珠缎带、彩绘玻璃 ===== */
-.face-front{background:
-  linear-gradient(115deg,transparent 30%,rgba(255,255,255,.34) 47%,transparent 63%),
-  linear-gradient(165deg,#fbd9e6,#f2a9c6 46%,#dd82a8 78%,#eec39a);
-  box-shadow:inset 0 0 0 .7cqw rgba(255,248,238,.9),inset 0 0 0 1.6cqw rgba(201,138,75,.65),
-    inset 0 0 7cqw rgba(150,60,100,.35)}
-.front-frame{background:
-    radial-gradient(circle at 50% 30%,rgba(255,244,214,.85),transparent 58%),
-    radial-gradient(120% 90% at 50% 42%,transparent 56%,rgba(214,150,175,.28)),
-    linear-gradient(180deg,#fffaf1,#fdf0e9 62%,#f9e2dc);
-  box-shadow:0 0 0 .45cqw rgba(255,248,238,.75),inset 0 0 0 .45cqw rgba(201,138,75,.35),
-    inset 0 0 5cqw rgba(217,111,156,.18)}
-.c-scene{width:107%;margin:.6cqw -3.5% 0}
-.crest-ring{background:radial-gradient(circle at 38% 30%,#ffffff,#ffeef6 42%,#f2a9c6 82%,#e9c48c);
-  box-shadow:0 .6cqw 1.8cqw rgba(140,70,100,.4),inset 0 0 1.4cqw rgba(255,255,255,.9)}
-.c-crest .wing{color:#f6c9da;filter:drop-shadow(0 .4cqw .6cqw rgba(160,95,60,.4))}
-.c-name{text-shadow:0 .35cqw 0 rgba(255,255,255,.85),0 0 2.4cqw rgba(248,205,224,.8)}
-.c-kw{background:rgba(255,252,247,.94);border:.42cqw solid rgba(201,138,75,.5);
-  box-shadow:0 .5cqw 1.4cqw rgba(150,60,100,.18),inset 0 0 0 .35cqw rgba(248,205,224,.65)}
-.c-banner{letter-spacing:.09em;text-indent:.09em;background:linear-gradient(180deg,#fffdf6,#fbeed9 55%,#f6dcc0);
-  box-shadow:0 .8cqw 2cqw rgba(140,70,100,.32),inset 0 0 0 .4cqw rgba(255,255,255,.8)}
-.c-banner::before{background:linear-gradient(90deg,#b84a78,#efa9c4)}
-.c-banner::after{background:linear-gradient(270deg,#b84a78,#efa9c4)}
-.face-back{background:
-  linear-gradient(115deg,transparent 32%,rgba(255,255,255,.28) 48%,transparent 63%),
-  repeating-linear-gradient(45deg,rgba(255,240,220,.12) 0 .45cqw,transparent .45cqw 5.5cqw),
-  repeating-linear-gradient(-45deg,rgba(255,240,220,.12) 0 .45cqw,transparent .45cqw 5.5cqw),
-  radial-gradient(circle at 50% 36%,#fbd3e2,#efa9c6 52%,#d97ba4 82%,#c98a4b);
-  box-shadow:inset 0 0 0 .7cqw rgba(255,248,238,.85),inset 0 0 0 1.6cqw rgba(201,138,75,.55),
-    inset 0 0 7cqw rgba(150,60,100,.4)}
-.back-celestial{width:74cqw}
-.lib-card .tarot,.fan-card .tarot{filter:none}
-.lib-card{content-visibility:auto;contain-intrinsic-size:auto 280px}
-.back-core .script{margin-top:3cqw}
 </style>
 </head>
 <body>
 <canvas id="fx" aria-hidden="true"></canvas>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-<linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#fdf4ff"/><stop offset=".34" stop-color="#fde8f1"/><stop offset=".68" stop-color="#f9d3e2"/><stop offset="1" stop-color="#f6e0c4"/></linearGradient>
-<linearGradient id="gCrystal" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#ffeef6"/><stop offset=".55" stop-color="#f7b8d0"/><stop offset=".78" stop-color="#fff7e8"/><stop offset="1" stop-color="#e9c48c"/></linearGradient>
-<linearGradient id="gCrystalPink" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#ffd9e8"/><stop offset=".72" stop-color="#ef8fb6"/><stop offset="1" stop-color="#c25484"/></linearGradient>
-<linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#fff6d8"/><stop offset=".32" stop-color="#f6d488"/><stop offset=".58" stop-color="#c98a4b"/><stop offset=".8" stop-color="#ffe9b8"/><stop offset="1" stop-color="#a8743c"/></linearGradient>
-<radialGradient id="gCoin" cx=".38" cy=".32" r=".85">
-<stop offset="0" stop-color="#fff8dc"/><stop offset=".55" stop-color="#f6d488"/><stop offset="1" stop-color="#c98a4b"/></radialGradient>
-<radialGradient id="gPearl" cx=".35" cy=".3" r=".9">
-<stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#fdf0f4"/><stop offset=".82" stop-color="#f2c4d4"/><stop offset="1" stop-color="#c98aa8"/></radialGradient>
-<linearGradient id="gWing" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#fff6f9"/><stop offset=".78" stop-color="#f8dbe7"/><stop offset="1" stop-color="#eeb9cf"/></linearGradient>
-<linearGradient id="gWingPink" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#fff0f5"/><stop offset=".55" stop-color="#f8cede"/><stop offset="1" stop-color="#efa9c4"/></linearGradient>
-<linearGradient id="gWater" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#eaf4ff"/><stop offset=".4" stop-color="#cfe0f7"/><stop offset=".75" stop-color="#f8cede"/><stop offset="1" stop-color="#e59db8"/></linearGradient>
-<linearGradient id="gRibbon" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#ffeef5"/><stop offset=".4" stop-color="#f2a9c6"/><stop offset=".75" stop-color="#d96f9c"/><stop offset="1" stop-color="#b84a78"/></linearGradient>
-<radialGradient id="gGlow" cx=".5" cy=".5" r=".5">
-<stop offset="0" stop-color="#fff4d6" stop-opacity=".95"/><stop offset=".45" stop-color="#f8cde0" stop-opacity=".55"/><stop offset="1" stop-color="#f8cde0" stop-opacity="0"/></radialGradient>
-<radialGradient id="gVignette" cx=".5" cy=".46" r=".75">
-<stop offset=".55" stop-color="#963c64" stop-opacity="0"/><stop offset="1" stop-color="#963c64" stop-opacity=".3"/></radialGradient>
-<linearGradient id="gLeaf" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#eef7e6"/><stop offset=".55" stop-color="#b9d6a8"/><stop offset="1" stop-color="#7fae7a"/></linearGradient>
-<linearGradient id="gStone" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#fffaf1"/><stop offset=".55" stop-color="#f0e2d4"/><stop offset="1" stop-color="#cbb39e"/></linearGradient>
-<linearGradient id="gMarble" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#f6ecec"/><stop offset="1" stop-color="#dcc4cc"/></linearGradient>
-<linearGradient id="gMarbleDark" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#8a6a8a"/><stop offset=".5" stop-color="#5a3a5e"/><stop offset="1" stop-color="#37203f"/></linearGradient>
-<linearGradient id="gVelvet" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#f8cede"/><stop offset=".55" stop-color="#d96f9c"/><stop offset="1" stop-color="#9c3a66"/></linearGradient>
-<linearGradient id="gFlame" x1="0" y1="1" x2="0" y2="0">
-<stop offset="0" stop-color="#c25484"/><stop offset=".45" stop-color="#ef8fb6"/><stop offset=".78" stop-color="#f6c86b"/><stop offset="1" stop-color="#fff8dc"/></linearGradient>
-<linearGradient id="gHill" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#fdf0e8"/><stop offset=".55" stop-color="#f6d3df"/><stop offset="1" stop-color="#dfa8c0"/></linearGradient>
-<linearGradient id="gCloud" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#ffffff"/><stop offset=".65" stop-color="#fff2f6"/><stop offset="1" stop-color="#f2c4d4"/></linearGradient>
-<clipPath id="clipScene"><path d="M7 146 V54 Q7 7 100 7 Q193 7 193 54 V146 Z"/></clipPath>
-</defs></svg>
-
 <div class="wrap">
 
   <header class="topbar">
@@ -1409,14 +1330,32 @@ function starPath(cx,cy,r){
     +" Q"+n(cx-q)+" "+n(cy-q)+" "+n(cx)+" "+n(cy-r)+"Z";
 }
 function backFaceHTML(){
+  var rays="";
+  for(var i=0;i<16;i++){
+    var a=i*Math.PI/8, r1=19, r2=i%2?26:31;
+    rays+='<line class="bc-line bc-gold" x1="'+(60+Math.cos(a)*r1).toFixed(1)+'" y1="'+(74+Math.sin(a)*r1).toFixed(1)
+      +'" x2="'+(60+Math.cos(a)*r2).toFixed(1)+'" y2="'+(74+Math.sin(a)*r2).toFixed(1)+'"/>';
+  }
   var celestial='<svg class="back-celestial" viewBox="0 0 120 152" aria-hidden="true" focusable="false">'
-   +moonCrystal(60,24,13,false)
-   +pearlArc(60,66,48,52,196,344,9,2.4)
-   +wings(60,72,.64,.97)
-   +crystalStar(60,70,27,8)
-   +spark(18,44,5,"url(#gCrystalPink)")+spark(102,44,5)+spark(24,104,4.4)+spark(96,104,4.4,"url(#gCrystalPink)")
-   +bowAt(60,118,.78)
-   +pearlArc(60,104,40,30,24,156,7,2.3)
+   +'<line class="bc-chain" x1="60" y1="2" x2="60" y2="146"/>'
+   +'<line class="bc-chain" x1="24" y1="18" x2="24" y2="104"/>'
+   +'<line class="bc-chain" x1="96" y1="18" x2="96" y2="104"/>'
+   +'<path class="bc-fill" d="M71 8a15 15 0 1 0 0 30 12 12 0 1 1 0-30Z"/>'
+   +'<path class="bc-star" d="'+starPath(24,30,6)+'"/>'
+   +'<circle class="bc-pink" cx="24" cy="52" r="5.5"/>'
+   +'<path class="bc-pink" d="M29 66a8 8 0 1 0 0 16 6.4 6.4 0 1 1 0-16Z"/>'
+   +'<path class="bc-star" d="'+starPath(24,100,5)+'"/>'
+   +'<path class="bc-star" d="'+starPath(96,30,6)+'"/>'
+   +'<circle class="bc-pink" cx="96" cy="52" r="5.5"/>'
+   +'<path class="bc-pink" d="M91 66a8 8 0 1 1 0 16 6.4 6.4 0 1 0 0-16Z"/>'
+   +'<path class="bc-star" d="'+starPath(96,100,5)+'"/>'
+   +rays
+   +'<circle class="bc-fill" cx="60" cy="74" r="16"/>'
+   +'<circle class="bc-line bc-gold" cx="60" cy="74" r="11.5" stroke-dasharray="2.5 2.5"/>'
+   +'<path class="bc-pink" d="M66.5 65.5a9.5 9.5 0 1 0 0 17 7.6 7.6 0 1 1 0-17Z"/>'
+   +'<path class="bc-star" d="'+starPath(60,118,7)+'"/>'
+   +'<circle class="bc-pink" cx="60" cy="133" r="4"/>'
+   +'<path class="bc-fill" d="M52 143a9 9 0 0 0 16 0 7.2 7.2 0 0 1-16 0Z"/>'
    +'</svg>';
   return '<div class="face face-back"><div class="back-frame">'+cornersHTML()
    +'<span class="back-phases top" aria-hidden="true">☾ ○ ☽</span>'
@@ -1438,535 +1377,351 @@ var PIP_LAYOUTS={
  9:[[28,21],[50,21],[72,21],[28,48],[72,48],[50,48],[28,75],[50,75],[72,75]],
  10:[[31,16],[69,16],[31,34],[69,34],[31,50],[69,50],[31,66],[69,66],[31,83],[69,83]]
 };
-/* 牌心场景：华丽魔法少女风——水晶切面、层叠羽翼、珍珠缎带金饰、
-   彩绘玻璃窗光感、柔和渐变与明暗层次（无人物）。星星牌严格按规格：
-   中央八芒水晶巨星 + 双翼 + 七小星冠 + 双金水壶倾注星光入莲池。 */
-function F(v){return (+v).toFixed(1)}
-function spark(cx,cy,r,fill,op){
-  return '<path d="'+starPath(cx,cy,r)+'" fill="'+(fill||"url(#gGold)")+'" opacity="'+(op==null?1:op)
-    +'" stroke="#c98a4b" stroke-width=".6" stroke-linejoin="round"/>';
+/* 牌心场景：粉色细线描。每张大阿卡纳有自己的专属画面（无人物），
+   小阿卡纳按花色分场景：权杖是山丘新芽、圣杯是水波莲花、
+   宝剑是云层风纹、星币是花园藤架。 */
+function scF(v){return (+v).toFixed(1)}
+function cloudAt(x,y,sc,flip){
+  return '<g transform="translate('+x+' '+y+') scale('+(flip?-sc:sc)+' '+sc+')">'
+    +'<path class="sc-cloud" d="M2 26a9 9 0 0 1 7-16 12 12 0 0 1 22-6 11 11 0 0 1 20 2 9 9 0 0 1 13 9 8 8 0 0 1-6 11Z"/>'
+    +'<path class="sc-cloud-in" d="M13 21a7 7 0 0 1 12-4M31 25a6 6 0 0 1 11-3"/>'
+    +'</g>';
 }
-function glowC(cx,cy,r){return '<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="url(#gGlow)"/>'}
-function pearlAt(cx,cy,r){
-  return '<circle cx="'+F(cx)+'" cy="'+F(cy)+'" r="'+F(r)+'" fill="url(#gPearl)" stroke="rgba(201,138,75,.65)" stroke-width=".6"/>'
-    +'<circle cx="'+F(cx-r*.32)+'" cy="'+F(cy-r*.34)+'" r="'+F(r*.3)+'" fill="#fff" opacity=".95"/>';
+function wavesAt(base,lotus){
+  function wave(b,phase){
+    var d="M0 "+b;
+    for(var x=8;x<=200;x+=8)d+=" L"+x+" "+scF(b+Math.sin(x/24*Math.PI*2+phase)*3);
+    return d;
+  }
+  var s='<path class="sc-sea" d="'+wave(base,0)+' L200 150 L0 150Z"/>';
+  var cols=["#cf7d9f","#c98a4b","#d98aae","#b9834a"];
+  for(var w=0;w<4;w++)
+    s+='<path class="sc-wave" stroke="'+cols[w]+'" opacity="'+(0.85-w*0.13).toFixed(2)
+      +'" d="'+wave(base+w*9,w*1.3)+'"/>';
+  if(lotus)
+    s+='<path class="sc-lotus" d="M100 '+(base+1)+'c-5.5 7-5.5 14 0 19 5.5-5 5.5-12 0-19Z"/>'
+      +'<path class="sc-lotus" d="M86.5 '+(base+7)+'c1.5 7.5 7 12.5 13.5 13-5.5.5-12-4.5-13.5-13Z"/>'
+      +'<path class="sc-lotus" d="M113.5 '+(base+7)+'c-1.5 7.5-7 12.5-13.5 13 5.5.5 12-4.5 13.5-13Z"/>';
+  return s;
 }
-function pearlArc(cx,cy,rx,ry,a1,a2,n,r){
+function hillsAt(base){
+  return '<path class="sc-hill" d="M0 '+base+' Q45 '+(base-26)+' 95 '+base+' T200 '+(base-6)+' L200 150 L0 150Z"/>'
+    +'<path class="sc-hill-line" d="M0 '+(base+14)+' Q55 '+(base-6)+' 110 '+(base+12)+' T200 '+(base+6)+'"/>'
+    +'<path class="sc-hill-line" d="M0 '+(base+28)+' Q60 '+(base+10)+' 125 '+(base+26)+' T200 '+(base+20)+'"/>';
+}
+function flowerAt(x,y,r,cls){
   var s="";
-  for(var i=0;i<n;i++){
-    var a=(a1+(a2-a1)*(n===1?.5:i/(n-1)))*Math.PI/180;
-    s+=pearlAt(cx+Math.cos(a)*rx,cy+Math.sin(a)*ry,r);
+  for(var i=0;i<5;i++){
+    var a=-Math.PI/2+i*Math.PI*2/5;
+    s+='<circle class="'+(cls||"sc-petal")+'" cx="'+scF(x+Math.cos(a)*r)+'" cy="'+scF(y+Math.sin(a)*r)+'" r="'+scF(r*0.78)+'"/>';
   }
-  return s;
+  return s+'<circle class="sc-flower-c" cx="'+x+'" cy="'+y+'" r="'+scF(r*0.55)+'"/>';
 }
-function feather(len,wid,angle,fill,op){
-  return '<g transform="rotate('+angle+')">'
-    +'<path d="M0 0 Q'+F(len*.45)+' '+F(-wid)+' '+len+' 0 Q'+F(len*.45)+' '+F(wid*.72)+' 0 0Z" fill="'+fill
-    +'" opacity="'+op+'" stroke="rgba(201,138,75,.5)" stroke-width=".7" stroke-linejoin="round"/>'
-    +'<path d="M5 0 Q'+F(len*.5)+' '+F(-wid*.16)+' '+F(len-5)+' 0" fill="none" stroke="rgba(217,138,174,.6)" stroke-width=".9" stroke-linecap="round"/>'
-    +'<path d="M'+F(len*.3)+' '+F(-wid*.34)+' q'+F(len*.16)+' '+F(wid*.3)+' '+F(len*.3)+' '+F(wid*.34)
-    +'M'+F(len*.48)+' '+F(-wid*.3)+' q'+F(len*.14)+' '+F(wid*.26)+' '+F(len*.26)+' '+F(wid*.3)
-    +'" fill="none" stroke="rgba(238,185,207,.75)" stroke-width=".7" stroke-linecap="round"/></g>';
-}
-function wingSide(cx,cy,side,scale,op){
-  var s='<g transform="translate('+cx+' '+cy+') scale('+(side*scale)+' '+scale+')" opacity="'+(op==null?1:op)+'">';
-  var back=[[-56,60],[-40,74],[-24,82],[-8,80],[8,68],[24,52]],i;
-  for(i=0;i<back.length;i++)s+=feather(back[i][1],14,back[i][0],"url(#gWingPink)",.95);
-  var mid=[[-46,52],[-30,62],[-14,64],[2,56],[18,42]];
-  for(i=0;i<mid.length;i++)s+=feather(mid[i][1],12,mid[i][0],"url(#gWing)",.98);
-  var front=[[-34,36],[-16,42],[2,40],[20,30]];
-  for(i=0;i<front.length;i++)s+=feather(front[i][1],10,front[i][0],"url(#gPearl)",.95);
-  s+='<ellipse cx="10" cy="-2" rx="17" ry="12" fill="url(#gWing)" stroke="rgba(201,138,75,.55)" stroke-width=".8" transform="rotate(-14 10 -2)"/>'
-    +'<ellipse cx="7" cy="-4" rx="10" ry="6.5" fill="#fff" opacity=".75" transform="rotate(-14 7 -4)"/></g>';
-  return s;
-}
-function wings(cx,cy,scale,op){
-  return wingSide(cx-5,cy,-1,scale,op)+wingSide(cx+5,cy,1,scale,op);
-}
-function crystalStar(cx,cy,R,points){
-  cx=+cx;cy=+cy;R=+R;points=points||8;
-  var inner=R*.34,outers=[],inners=[],i,a,rad;
-  for(i=0;i<points;i++){
-    a=-Math.PI/2+i*2*Math.PI/points;
-    rad=(points===8&&i%2)?R*.74:R;
-    outers.push([cx+Math.cos(a)*rad,cy+Math.sin(a)*rad]);
-    a+=Math.PI/points;
-    inners.push([cx+Math.cos(a)*inner,cy+Math.sin(a)*inner]);
+function sunAt(cx,cy,r,rays){
+  var s="";
+  if(rays)for(var i=0;i<12;i++){
+    var a=i*Math.PI/6,long=i%2===0;
+    s+='<line class="sc-ray" opacity="'+(long?0.75:0.45)+'" x1="'+scF(cx+Math.cos(a)*(r+4))+'" y1="'+scF(cy+Math.sin(a)*(r+4))
+      +'" x2="'+scF(cx+Math.cos(a)*(r+(long?17:11)))+'" y2="'+scF(cy+Math.sin(a)*(r+(long?17:11)))+'"/>';
   }
-  var poly="";
-  for(i=0;i<points;i++)poly+=F(outers[i][0])+","+F(outers[i][1])+" "+F(inners[i][0])+","+F(inners[i][1])+" ";
-  var fills=["url(#gCrystal)","url(#gCrystalPink)","#fff3d6","#fbd9e6","url(#gCrystal)","#fdeeda","url(#gCrystalPink)","#fff7e8"];
-  var s=glowC(cx,cy,R*1.55)
-    +'<polygon points="'+poly+'" fill="url(#gCrystal)" stroke="#c98a4b" stroke-width="1.3" stroke-linejoin="round"/>';
-  for(i=0;i<points;i++){
-    var prev=inners[(i+points-1)%points],next=inners[i],o=outers[i];
-    s+='<polygon points="'+cx+','+cy+' '+F(prev[0])+','+F(prev[1])+' '+F(o[0])+','+F(o[1])+'" fill="'+fills[i%fills.length]+'" opacity=".88"/>'
-      +'<polygon points="'+cx+','+cy+' '+F(o[0])+','+F(o[1])+' '+F(next[0])+','+F(next[1])+'" fill="'+fills[(i+3)%fills.length]+'" opacity=".62"/>';
-  }
-  s+='<polygon points="'+poly+'" fill="none" stroke="#c98a4b" stroke-width="1.2" stroke-linejoin="round"/>';
-  for(i=0;i<points;i++)
-    s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+F(outers[i][0])+'" y2="'+F(outers[i][1])
-      +'" stroke="#fff" stroke-width=".9" opacity=".85" stroke-linecap="round"/>';
-  var oct="";
-  for(i=0;i<8;i++){a=i*Math.PI/4+Math.PI/8;oct+=F(cx+Math.cos(a)*R*.21)+","+F(cy+Math.sin(a)*R*.21)+" "}
-  s+='<polygon points="'+oct+'" fill="url(#gPearl)" stroke="#c98a4b" stroke-width="1.1" stroke-linejoin="round"/>'
-    +'<circle cx="'+cx+'" cy="'+cy+'" r="'+F(R*.105)+'" fill="url(#gCrystalPink)" stroke="#c98a4b" stroke-width=".8"/>'
-    +'<ellipse cx="'+F(cx-R*.1)+'" cy="'+F(cy-R*.13)+'" rx="'+F(R*.13)+'" ry="'+F(R*.06)+'" fill="#fff" opacity=".9" transform="rotate(-32 '+F(cx-R*.1)+' '+F(cy-R*.13)+')"/>'
-    +spark(cx,cy-R-3,4.5)+spark(cx-R-2,cy,3.6,"url(#gCrystalPink)")+spark(cx+R+2,cy,3.6,"url(#gCrystalPink)");
-  return s;
+  return s+'<circle class="sc-sun" cx="'+cx+'" cy="'+cy+'" r="'+r+'"/>'
+    +'<circle class="sc-sun-in" cx="'+cx+'" cy="'+cy+'" r="'+scF(r*0.62)+'"/>';
 }
-function moonCrystal(cx,cy,r,flip){
+function crescentAt(cx,cy,r,flip){
   var d=flip?-1:1;
-  return glowC(cx,cy,r*1.7)
-    +'<path d="M'+F(cx+d*r*.55)+' '+F(cy-r)+' a'+r+' '+r+' 0 1 '+(flip?1:0)+' 0 '+F(2*r)
-    +' a'+F(r*.8)+' '+F(r*.8)+' 0 1 '+(flip?0:1)+' 0 '+F(-2*r)+'Z" fill="url(#gCrystal)" stroke="#c98a4b" stroke-width="1.2" stroke-linejoin="round"/>'
-    +'<path d="M'+F(cx+d*r*.38)+' '+F(cy-r*.78)+' a'+F(r*.78)+' '+F(r*.78)+' 0 1 '+(flip?1:0)+' 0 '+F(r*1.56)
-    +'" fill="none" stroke="#fff" stroke-width="1.4" opacity=".8" stroke-linecap="round"/>'
-    +pearlAt(cx-d*r*.42,cy-r*.1,r*.14)+spark(cx-d*r*.55,cy+r*.45,r*.2,"url(#gCrystalPink)");
+  return '<path class="sc-moon" d="M'+scF(cx+d*r*0.55)+' '+scF(cy-r)+' a'+r+' '+r+' 0 1 '+(flip?1:0)+' 0 '+scF(2*r)
+    +' a'+scF(r*0.8)+' '+scF(r*0.8)+' 0 1 '+(flip?0:1)+' 0 '+scF(-2*r)+'Z"/>';
 }
-function heartCrystal(cx,cy,s,fill){
-  var d='M'+cx+' '+F(cy+s*.9)+' C'+F(cx-s*1.3)+' '+F(cy+s*.12)+' '+F(cx-s*.98)+' '+F(cy-s*.9)+' '+cx+' '+F(cy-s*.3)
-    +' C'+F(cx+s*.98)+' '+F(cy-s*.9)+' '+F(cx+s*1.3)+' '+F(cy+s*.12)+' '+cx+' '+F(cy+s*.9)+'Z';
-  return glowC(cx,cy,s*1.7)+'<path d="'+d+'" fill="'+(fill||"url(#gCrystalPink)")+'" stroke="#c98a4b" stroke-width="1.3" stroke-linejoin="round"/>'
-    +'<path d="M'+cx+' '+F(cy-s*.3)+' L'+cx+' '+F(cy+s*.9)+' M'+cx+' '+F(cy-s*.05)+' L'+F(cx-s*.95)+' '+F(cy-s*.55)
-    +' M'+cx+' '+F(cy-s*.05)+' L'+F(cx+s*.95)+' '+F(cy-s*.55)+'" stroke="#fff" stroke-width="1" opacity=".75" fill="none"/>'
-    +'<ellipse cx="'+F(cx-s*.45)+'" cy="'+F(cy-s*.42)+'" rx="'+F(s*.3)+'" ry="'+F(s*.15)+'" fill="#fff" opacity=".85" transform="rotate(-28 '+F(cx-s*.45)+' '+F(cy-s*.42)+')"/>'
-    +pearlAt(cx,cy-s*.08,s*.13);
+function heartAt(cx,cy,s,cls){
+  return '<path class="'+(cls||"sc-heart")+'" d="M'+cx+' '+scF(cy+s*0.85)
+    +' C'+scF(cx-s*1.25)+' '+scF(cy+s*0.1)+' '+scF(cx-s*0.95)+' '+scF(cy-s*0.85)+' '+cx+' '+scF(cy-s*0.28)
+    +' C'+scF(cx+s*0.95)+' '+scF(cy-s*0.85)+' '+scF(cx+s*1.25)+' '+scF(cy+s*0.1)+' '+cx+' '+scF(cy+s*0.85)+'Z"/>';
 }
-function cloudPuffy(x,y,sc,flip,op){
-  return '<g transform="translate('+x+' '+y+') scale('+(flip?-sc:sc)+' '+sc+')" opacity="'+(op==null?1:op)+'">'
-    +'<ellipse cx="26" cy="24" rx="30" ry="12" fill="#eeb9cf" opacity=".55"/>'
-    +'<circle cx="10" cy="18" r="12" fill="url(#gCloud)"/><circle cx="26" cy="10" r="16" fill="url(#gCloud)"/>'
-    +'<circle cx="44" cy="16" r="13" fill="url(#gCloud)"/><ellipse cx="27" cy="22" rx="27" ry="11" fill="url(#gCloud)"/>'
-    +'<path d="M8 24a12 12 0 0 1 14-9M30 27a11 11 0 0 1 16-6" fill="none" stroke="rgba(217,138,174,.65)" stroke-width="1.4" stroke-linecap="round"/>'
-    +'<ellipse cx="22" cy="7" rx="10" ry="4.5" fill="#fff" opacity=".9"/></g>';
-}
-function cloudSea(y){
-  return cloudPuffy(-14,y,1.05,false,.96)+cloudPuffy(214,y,1.05,true,.96)
-    +cloudPuffy(48,y+14,.95,false,.98)+cloudPuffy(152,y+14,.95,true,.98);
-}
-function hillsGround(base){
-  return '<path d="M0 '+base+' Q45 '+(base-28)+' 95 '+base+' T200 '+(base-8)+' L200 150 L0 150Z" fill="url(#gHill)" stroke="rgba(207,125,159,.6)" stroke-width="1.1"/>'
-    +'<path d="M0 '+(base+15)+' Q55 '+(base-4)+' 112 '+(base+13)+' T200 '+(base+7)+' L200 150 L0 150Z" fill="#f2c4d4" opacity=".55"/>'
-    +'<path d="M12 '+(base+8)+' Q60 '+(base-8)+' 108 '+(base+6)+'" fill="none" stroke="#fff" stroke-width="1.6" opacity=".7" stroke-linecap="round"/>';
-}
-function roseAt(x,y,r,fill){
-  var s='<g transform="translate('+x+' '+y+')">';
-  for(var i=0;i<6;i++){
-    var a=i*60;
-    s+='<ellipse cx="0" cy="'+F(-r*.58)+'" rx="'+F(r*.52)+'" ry="'+F(r*.72)+'" fill="'+(fill||"url(#gCrystalPink)")
-      +'" stroke="rgba(201,138,75,.65)" stroke-width=".8" transform="rotate('+a+')"/>';
-  }
-  s+='<circle r="'+F(r*.62)+'" fill="url(#gCrystalPink)" stroke="#c98a4b" stroke-width=".8"/>'
-    +'<path d="M'+F(-r*.34)+' 0 a'+F(r*.34)+' '+F(r*.34)+' 0 1 1 '+F(r*.34)+' '+F(r*.3)
-    +' a'+F(r*.2)+' '+F(r*.2)+' 0 1 0 '+F(-r*.2)+' '+F(-r*.16)+'" fill="none" stroke="#fff" stroke-width="1.3" opacity=".85" stroke-linecap="round"/>'
-    +pearlAt(0,0,r*.16)+'</g>';
-  return s;
-}
-function sunflowerAt(x,y,r){
-  var s='<g transform="translate('+x+' '+y+')">';
-  for(var i=0;i<10;i++)
-    s+='<ellipse cx="0" cy="'+F(-r*.78)+'" rx="'+F(r*.34)+'" ry="'+F(r*.72)+'" fill="url(#gGold)" stroke="rgba(168,116,60,.7)" stroke-width=".7" transform="rotate('+(i*36)+')"/>';
-  s+='<circle r="'+F(r*.58)+'" fill="url(#gCoin)" stroke="#a8743c" stroke-width="1"/>'
-    +'<circle r="'+F(r*.34)+'" fill="none" stroke="#a8743c" stroke-width="1.4" stroke-dasharray=".1 4" stroke-linecap="round"/>'
-    +pearlAt(0,0,r*.15)+'</g>';
-  return s;
-}
-function lotusAt(x,y,s){
+function cupAt(x,y,s){
   return '<g transform="translate('+x+' '+y+') scale('+s+')">'
-    +'<path d="M-24 6 Q-26 -8 -12 -12 Q-8 2 0 8 Q-12 12 -24 6Z" fill="url(#gWingPink)" stroke="#cf7d9f" stroke-width="1"/>'
-    +'<path d="M24 6 Q26 -8 12 -12 Q8 2 0 8 Q12 12 24 6Z" fill="url(#gWingPink)" stroke="#cf7d9f" stroke-width="1"/>'
-    +'<path d="M0 -20 Q10 -6 6 6 Q0 12 -6 6 Q-10 -6 0 -20Z" fill="url(#gCrystalPink)" stroke="#c98a4b" stroke-width="1"/>'
-    +'<path d="M0 -15 Q4 -5 2 4" fill="none" stroke="#fff" stroke-width="1.4" opacity=".85" stroke-linecap="round"/>'
-    +pearlAt(0,2,2.6)+'</g>';
+    +'<path class="sc-cup" d="M-13 -14h26c0 12-5 19-13 19S-13 -2-13-14Z"/>'
+    +'<path class="sc-l" d="M0 5v9M-9 19h18M-13-9h26"/></g>';
 }
-function bowAt(x,y,s){
-  return '<g transform="translate('+x+' '+y+') scale('+s+')">'
-    +'<path d="M-3 4 L-13 24 L-5 20 L0 27 L3 6Z" fill="url(#gRibbon)" stroke="#c98a4b" stroke-width="1"/>'
-    +'<path d="M3 4 L13 24 L5 20 L0 27 L-3 6Z" fill="url(#gRibbon)" stroke="#c98a4b" stroke-width="1"/>'
-    +'<path d="M-2 0 C-22 -15 -36 -8 -33 2 C-30 12 -14 10 -2 3Z" fill="url(#gRibbon)" stroke="#c98a4b" stroke-width="1.1"/>'
-    +'<path d="M2 0 C22 -15 36 -8 33 2 C30 12 14 10 2 3Z" fill="url(#gRibbon)" stroke="#c98a4b" stroke-width="1.1"/>'
-    +'<path d="M-28 -3 Q-16 1 -6 1M28 -3 Q16 1 6 1" fill="none" stroke="#fff" stroke-width="1.6" opacity=".75" stroke-linecap="round"/>'
-    +'<circle r="6.5" fill="url(#gPearl)" stroke="#c98a4b" stroke-width="1.1"/>'+spark(0,0,3.4)+'</g>';
+function swordAt(x,y,len,angle){
+  return '<g transform="translate('+x+' '+y+') rotate('+(angle||0)+')">'
+    +'<path class="sc-blade" d="M0 '+(-len)+' L4 '+(-len+12)+' V14 H-4 V'+(-len+12)+' Z"/>'
+    +'<path class="sc-l" d="M-13 16h26M0 16v9"/><circle class="sc-flower-c" cx="0" cy="29" r="3.4"/></g>';
 }
-function ribbonSide(x,flip){
-  return '<path d="M'+x+' 8 Q'+(x+flip*16)+' 42 '+(x+flip*4)+' 76 Q'+(x-flip*4)+' 104 '+(x+flip*12)+' 132 L'+(x+flip*22)+' 126 Q'+(x+flip*8)+' 96 '+(x+flip*16)+' 70 Q'+(x+flip*26)+' 38 '+(x+flip*14)+' 6Z" fill="url(#gRibbon)" opacity=".82" stroke="rgba(201,138,75,.6)" stroke-width=".9"/>';
+function keyAt(x,y,angle){
+  return '<g transform="translate('+x+' '+y+') rotate('+(angle||0)+')">'
+    +'<circle class="sc-key" cx="0" cy="-14" r="8"/>'
+    +'<path class="sc-l" d="M0-6v30M0 16h9M0 24h7"/></g>';
 }
-function infinityAt(cx,cy,s){
-  return '<g transform="translate('+cx+' '+cy+') scale('+s+')">'
-    +'<path d="M0 0 C-16 -17 -38 -9 -38 0 C-38 9 -16 17 0 0 C16 -17 38 -9 38 0 C38 9 16 17 0 0Z" fill="none" stroke="url(#gGold)" stroke-width="6" stroke-linecap="round"/>'
-    +'<path d="M0 0 C-16 -17 -38 -9 -38 0 C-38 9 -16 17 0 0 C16 -17 38 -9 38 0 C38 9 16 17 0 0Z" fill="none" stroke="#fff" stroke-width="1.6" opacity=".8" stroke-linecap="round"/>'
-    +pearlAt(0,0,3.4)+'</g>';
-}
-function crownAt(cx,cy,s){
-  return '<g transform="translate('+cx+' '+cy+') scale('+s+')">'
-    +'<path d="M-30 16 L-36 -14 L-16 2 L0 -24 L16 2 L36 -14 L30 16Z" fill="url(#gGold)" stroke="#a8743c" stroke-width="1.4" stroke-linejoin="round"/>'
-    +'<rect x="-31" y="16" width="62" height="9" rx="4" fill="url(#gGold)" stroke="#a8743c" stroke-width="1.2"/>'
-    +pearlAt(-36,-17,4)+pearlAt(0,-28,4.6)+pearlAt(36,-17,4)
-    +'<circle cx="-16" cy="8" r="4.4" fill="url(#gCrystalPink)" stroke="#c98a4b"/>'
-    +'<circle cx="0" cy="4" r="5.4" fill="url(#gCrystal)" stroke="#c98a4b"/>'
-    +'<circle cx="16" cy="8" r="4.4" fill="url(#gCrystalPink)" stroke="#c98a4b"/>'
-    +'<path d="M-26 12 Q0 2 26 12" fill="none" stroke="#fff" stroke-width="2" opacity=".75" stroke-linecap="round"/></g>';
-}
-function keyGold(x,y,angle,s){
-  return '<g transform="translate('+x+' '+y+') rotate('+angle+') scale('+(s||1)+')">'
-    +'<circle cx="0" cy="-18" r="11" fill="none" stroke="url(#gGold)" stroke-width="5"/>'
-    +'<circle cx="0" cy="-18" r="11" fill="none" stroke="#fff" stroke-width="1.2" opacity=".7"/>'
-    +'<path d="M0 -7 V34 M0 20 h13 M0 31 h10" stroke="url(#gGold)" stroke-width="6" stroke-linecap="round" fill="none"/>'
-    +pearlAt(0,-18,3.2)+'</g>';
-}
-function pillarMarble(x,y,h,dark){
+function pillarAt(x,y,h,cls){
   return '<g transform="translate('+x+' '+y+')">'
-    +'<rect x="-13" y="-8" width="26" height="9" rx="3" fill="url(#gGold)" stroke="#a8743c"/>'
-    +'<rect x="-10" y="1" width="20" height="'+h+'" rx="3" fill="url(#g'+(dark?"MarbleDark":"Marble")+')" stroke="#c98a4b" stroke-width="1.1"/>'
-    +'<path d="M-4 6 V'+(h-4)+' M4 6 V'+(h-4)+'" stroke="'+(dark?"rgba(255,238,246,.55)":"rgba(201,138,75,.55)")+'" stroke-width="1.6" stroke-linecap="round"/>'
-    +'<path d="M-7 10 Q0 '+(h*.42)+' -6 '+(h-10)+' M7 16 Q1 '+(h*.55)+' 7 '+(h-16)+'" fill="none" stroke="'+(dark?"rgba(248,205,224,.5)":"rgba(217,138,174,.5)")+'" stroke-width="1.2"/>'
-    +'<rect x="-13" y="'+h+'" width="26" height="9" rx="3" fill="url(#gGold)" stroke="#a8743c"/>'
-    +pearlAt(0,-3.5,3)+'</g>';
-}
-function towerStone(x,y,w,h){
-  var s='<g transform="translate('+x+' '+y+')">'
-    +'<path d="M0 '+h+' V14 h'+F(w*.22)+' V0 h'+F(w*.24)+' v12 h'+F(w*.24)+' V0 h'+F(w*.24)+' v14 h'+F(w*.06)+' V'+h+'Z" fill="url(#gStone)" stroke="#b9834a" stroke-width="1.3" stroke-linejoin="round"/>'
-    +'<path d="M4 '+F(h*.3)+' h'+F(w-8)+' M4 '+F(h*.58)+' h'+F(w-8)+' M'+F(w*.34)+' '+F(h*.3)+' v'+F(h*.28)+' M'+F(w*.68)+' '+F(h*.58)+' v'+F(h*.3)+'" stroke="rgba(185,131,74,.55)" stroke-width="1.2" fill="none"/>'
-    +'<path d="M'+F(w*.36)+' '+h+' v-'+F(h*.3)+' a'+F(w*.14)+' '+F(w*.14)+' 0 0 1 '+F(w*.28)+' 0 v'+F(h*.3)+'Z" fill="url(#gVelvet)" stroke="#c98a4b"/>'
-    +'<circle cx="'+F(w/2)+'" cy="'+F(h*.2)+'" r="'+F(w*.11)+'" fill="url(#gCrystal)" stroke="#c98a4b"/>'
-    +'<path d="M5 18 Q'+F(w*.3)+' '+F(h*.42)+' 5 '+F(h*.72)+'" fill="none" stroke="#fff" stroke-width="2" opacity=".65" stroke-linecap="round"/></g>';
-  return s;
-}
-function mountainAt(base,accent){
-  return '<path d="M0 150 L38 '+(base-42)+' L68 '+(base-8)+' L102 '+(base-52)+' L138 '+(base-10)+' L166 '+(base-34)+' L200 '+(base-4)+' L200 150Z" fill="'+accent+'" opacity=".34"/>'
-    +'<path d="M0 150 L38 '+(base-42)+' L68 '+(base-8)+' L102 '+(base-52)+' L138 '+(base-10)+' L166 '+(base-34)+' L200 '+(base-4)+' L200 150Z" fill="url(#gHill)" opacity=".72" stroke="rgba(160,95,125,.55)" stroke-width="1.1"/>'
-    +'<path d="M102 '+(base-52)+' l-9 14 h18Z M38 '+(base-42)+' l-7 11 h14Z" fill="#fff" opacity=".92"/>';
-}
-function wreathAt(cx,cy,rx,ry){
-  var s='<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" fill="none" stroke="url(#gLeaf)" stroke-width="7" stroke-dasharray="9 5" stroke-linecap="round"/>'
-    +'<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+F(rx-7)+'" ry="'+F(ry-7)+'" fill="none" stroke="rgba(201,138,75,.65)" stroke-width="1.4" stroke-dasharray="3 4"/>';
-  for(var i=0;i<8;i++){
-    var a=i*Math.PI/4+.4;
-    s+=roseAt(cx+Math.cos(a)*rx,cy+Math.sin(a)*ry,5.5);
-  }
-  return s;
-}
-function emblem(suit,x,y,s){
-  var g='<g transform="translate('+x+' '+y+') scale('+s+')">';
-  if(suit==="wands"){
-    g+=glowC(0,-14,24)
-      +'<path d="M0 -34 Q13 -16 7 -2 Q3 8 -4 6 Q-13 2 -9 -12 Q-6 -24 0 -34Z" fill="url(#gFlame)" stroke="#c98a4b" stroke-width="1.1"/>'
-      +'<path d="M0 -24 Q6 -14 2 -5" fill="none" stroke="#fff" stroke-width="2" opacity=".85" stroke-linecap="round"/>'
-      +'<path d="M-3 4 L-5 34 Q0 38 5 34 L3 4Z" fill="url(#gGold)" stroke="#a8743c" stroke-width="1.1"/>'
-      +'<path d="M-4 14 Q-18 10 -21 -2 Q-9 -2 -4 8Z M4 20 Q18 16 21 4 Q9 4 4 14Z" fill="url(#gLeaf)" stroke="rgba(127,174,122,.8)"/>'
-      +'<rect x="-7" y="2" width="14" height="6" rx="3" fill="url(#gGold)" stroke="#a8743c"/>'
-      +'<circle cx="0" cy="5" r="3.2" fill="url(#gCrystalPink)" stroke="#c98a4b"/>'+spark(13,-26,3.6);
-  }else if(suit==="cups"){
-    g+=glowC(0,-8,24)
-      +'<path d="M-17 -22 h34 c0 17 -7 27 -17 27 S-17 -5 -17 -22Z" fill="url(#gGold)" stroke="#a8743c" stroke-width="1.2"/>'
-      +'<ellipse cx="0" cy="-22" rx="17" ry="5" fill="url(#gWater)" stroke="#c98a4b"/>'
-      +'<path d="M-17 -16 Q-28 -12 -24 -2 Q-20 6 -12 4 M17 -16 Q28 -12 24 -2 Q20 6 12 4" fill="none" stroke="url(#gGold)" stroke-width="3.4" stroke-linecap="round"/>'
-      +'<path d="M-11 -16 Q-9 -2 -3 3" fill="none" stroke="#fff" stroke-width="2.4" opacity=".8" stroke-linecap="round"/>'
-      +'<path d="M0 5 v13 M-12 27 h24 M-7 18 h14" stroke="url(#gGold)" stroke-width="5" stroke-linecap="round" fill="none"/>'
-      +'<ellipse cx="0" cy="29" rx="14" ry="4" fill="url(#gGold)" stroke="#a8743c"/>'
-      +'<circle cx="0" cy="-8" r="5" fill="url(#gCrystalPink)" stroke="#c98a4b"/>'+pearlAt(-10,-13,2.2)+pearlAt(10,-13,2.2)+spark(0,-34,3.8,"url(#gCrystalPink)");
-  }else if(suit==="swords"){
-    g+=glowC(0,-10,24)
-      +'<path d="M0 -38 L6 -24 V12 H-6 V-24Z" fill="url(#gCrystal)" stroke="#c98a4b" stroke-width="1.2" stroke-linejoin="round"/>'
-      +'<path d="M0 -34 V12 M0 -24 L-5 -12 M0 -24 L5 -12" stroke="#fff" stroke-width="1.3" opacity=".85" fill="none"/>'
-      +'<path d="M-19 15 Q0 8 19 15 Q0 22 -19 15Z" fill="url(#gGold)" stroke="#a8743c"/>'
-      +'<rect x="-4" y="17" width="8" height="13" rx="3" fill="url(#gRibbon)" stroke="#c98a4b"/>'
-      +'<circle cx="0" cy="35" r="5.4" fill="url(#gCrystalPink)" stroke="#c98a4b"/>'
-      +pearlAt(-16,15,2.4)+pearlAt(16,15,2.4)+spark(12,-28,3.6);
-  }else{
-    g+=glowC(0,0,26)
-      +'<circle r="21" fill="url(#gCoin)" stroke="#a8743c" stroke-width="1.4"/>'
-      +'<circle r="16.5" fill="none" stroke="#fff3d6" stroke-width="1.6" opacity=".85"/>'
-      +'<circle r="13.5" fill="none" stroke="rgba(168,116,60,.7)" stroke-width="1.2" stroke-dasharray="3 3"/>'
-      +'<path d="M0 -12 L3.4 -4.2 L12 -3.8 L5.4 2.4 L7.4 11 L0 6.2 L-7.4 11 L-5.4 2.4 L-12 -3.8 L-3.4 -4.2Z" fill="url(#gCrystalPink)" stroke="#c98a4b" stroke-width="1" stroke-linejoin="round"/>'
-      +pearlAt(0,-17.5,2.3)+pearlAt(15,9,2.3)+pearlAt(-15,9,2.3)
-      +'<ellipse cx="-8" cy="-11" rx="8" ry="4" fill="#fff" opacity=".75" transform="rotate(-32 -8 -11)"/>';
-  }
-  return g+'</g>';
-}
-function ewerAt(x,y,flip){
-  return '<g transform="translate('+x+' '+y+') scale('+flip+' 1) rotate(34)">'
-    +'<path d="M-13 -8 Q-28 0 -16 16" fill="none" stroke="url(#gGold)" stroke-width="5" stroke-linecap="round"/>'
-    +'<path d="M-8 -27 h16 l-2.5 9 q14 6 12 21 q-2 17 -17.5 19 q-15.5 -2 -17.5 -19 q-2 -15 12 -21Z" fill="url(#gGold)" stroke="#a8743c" stroke-width="1.3" stroke-linejoin="round"/>'
-    +'<ellipse cx="0" cy="-28" rx="11" ry="4.6" fill="url(#gCoin)" stroke="#a8743c"/>'
-    +'<ellipse cx="0" cy="-28" rx="6.5" ry="2.6" fill="url(#gWater)"/>'
-    +'<path d="M-14 -6 Q0 1 15 -6 M-15 12 Q0 19 15 12" fill="none" stroke="rgba(194,84,132,.65)" stroke-width="2"/>'
-    +'<path d="M-10 -16 Q-14 4 -7 16" fill="none" stroke="#fff" stroke-width="3" opacity=".8" stroke-linecap="round"/>'
-    +'<circle cx="1" cy="3" r="6" fill="url(#gCrystalPink)" stroke="#c98a4b" stroke-width="1.1"/>'
-    +pearlAt(-9,3,2.4)+pearlAt(11,3,2.4)
-    +'<rect x="-9" y="21" width="18" height="5" rx="2.5" fill="url(#gGold)" stroke="#a8743c"/></g>';
-}
-function streamAt(x1,y1,x2,y2,flip){
-  var mx=(x1+x2)/2+flip*10;
-  return '<path d="M'+x1+' '+y1+' Q'+mx+' '+F((y1+y2)/2)+' '+x2+' '+y2
-    +' Q'+F(mx-flip*7)+' '+F((y1+y2)/2)+' '+F(x1-flip*5)+' '+F(y1+3)+'Z" fill="url(#gWater)" opacity=".88" stroke="rgba(255,255,255,.8)" stroke-width=".8"/>'
-    +spark(F((x1+x2)/2),F((y1+y2)/2),3.4,"url(#gCrystal)")+pearlAt(F(x1+ (x2-x1)*.3),F(y1+(y2-y1)*.42),1.9)
-    +pearlAt(F(x1+(x2-x1)*.72),F(y1+(y2-y1)*.78),1.7);
-}
-function poolAt(cx,cy,rx){
-  var s='<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+rx+'" ry="16" fill="url(#gWater)" stroke="#c98a4b" stroke-width="1.2"/>'
-    +'<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+F(rx*.78)+'" ry="11.5" fill="none" stroke="#fff" stroke-width="1.3" opacity=".8"/>'
-    +'<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+F(rx*.52)+'" ry="7.5" fill="none" stroke="rgba(201,138,75,.65)" stroke-width="1.1"/>'
-    +'<path d="M'+F(cx-26)+' '+F(cy-4)+' q6 4 12 0 M'+F(cx+12)+' '+F(cy+3)+' q7 4 14 0 M'+F(cx-8)+' '+F(cy+6)+' q6 3.4 12 0" fill="none" stroke="#fff" stroke-width="1.5" opacity=".9" stroke-linecap="round"/>'
-    +spark(cx,cy-2,5,"url(#gCrystal)")+spark(cx-rx*.45,cy+2,3.4)+spark(cx+rx*.45,cy+1,3.4,"url(#gCrystalPink)")
-    +lotusAt(cx-rx*.58,cy-3,.72)+lotusAt(cx+rx*.58,cy-3,.72)+lotusAt(cx,cy+5,.58);
-  return s;
-}
-function sceneBG(card){
-  var s='<rect width="200" height="150" fill="url(#gSky)"/>'
-    +'<ellipse cx="100" cy="58" rx="98" ry="72" fill="'+card.accent+'" opacity=".15"/>';
-  for(var i=0;i<12;i++){
-    var a1=i*Math.PI/6,a2=a1+Math.PI/6;
-    s+='<polygon points="100,58 '+F(100+Math.cos(a1)*165)+','+F(58+Math.sin(a1)*165)+' '
-      +F(100+Math.cos(a2)*165)+','+F(58+Math.sin(a2)*165)+'" fill="'+(i%2?"#ffffff":card.accent)
-      +'" opacity="'+(i%2?.13:.1)+'"/>';
-  }
-  s+='<path d="M22 146 V58 Q22 20 100 20 Q178 20 178 58 V146 M40 146 V62 Q40 34 100 34 Q160 34 160 62 V146" fill="none" stroke="rgba(201,138,75,.42)" stroke-width="1.1"/>'
-    +'<path d="M58 146 V66 Q58 44 100 44 Q142 44 142 66 V146" fill="none" stroke="rgba(217,138,174,.4)" stroke-width="1"/>'
-    +glowC(100,58,78)
-    +'<rect width="200" height="150" fill="url(#gVignette)"/>';
-  return s;
+    +'<rect class="'+(cls||"sc-pillar")+'" x="-9" y="0" width="18" height="'+h+'" rx="2"/>'
+    +'<path class="sc-l" d="M-12 0h24M-12 '+h+'h24M-4 6v'+(h-12)+'M4 6v'+(h-12)+'"/></g>';
 }
 function majorScene(idx,card){
-  var s="",i;
+  var s="";
   switch(idx){
-  case 0:
-    s+=wings(104,58,.82,.92)+crystalStar(162,32,17,8)
-      +'<path d="M0 150 L0 92 L84 92 L122 150Z" fill="url(#gStone)" stroke="#b9834a" stroke-width="1.2"/>'
-      +'<path d="M8 110 h58 M16 128 h54" stroke="rgba(185,131,74,.55)" stroke-width="1.6" stroke-linecap="round"/>'
-      +roseAt(62,72,13,"url(#gCrystal)")+'<path d="M62 85 v9 M62 90 q-11-2-14-12 M62 92 q11-2 14-12" stroke="url(#gLeaf)" stroke-width="3" fill="none" stroke-linecap="round"/>'
-      +pearlArc(104,86,52,30,180,345,7,2.6)+cloudSea(112);
+  case 0: /* 愚者：悬崖、白玫瑰、跃向远方的足迹弧线 */
+    s+=sunAt(168,30,13,true)
+      +'<path class="sc-cliff" d="M0 150 L0 96 L86 96 L118 150Z"/>'
+      +'<path class="sc-l2" d="M8 112h58M16 128h52"/>'
+      +'<path class="sc-dots" d="M92 84 Q128 52 158 66"/>'
+      +flowerAt(66,78,7)+'<path class="sc-l" d="M66 86v10M66 92q-8-2-10-9M66 94q8-2 10-9"/>'
+      +'<path class="sc-star" d="'+starPath(128,44,6)+'"/>'
+      +cloudAt(118,104,0.8,false);
     break;
-  case 1:
-    s+=wings(100,62,.9,.9)+infinityAt(100,30,.92)
-      +'<path d="M126 68 L156 28" stroke="url(#gGold)" stroke-width="5" stroke-linecap="round"/>'+spark(160,22,8)
-      +'<path d="M24 98 h152 l-8 12 H32Z" fill="url(#gVelvet)" stroke="#c98a4b" stroke-width="1.2"/>'
-      +'<path d="M38 110 v28 M162 110 v28 M38 124 h124" stroke="url(#gGold)" stroke-width="4" stroke-linecap="round" fill="none"/>'
-      +emblem("wands",52,80,.62)+emblem("cups",84,80,.62)+emblem("swords",116,80,.62)+emblem("pentacles",148,80,.62)
-      +cloudSea(118);
+  case 1: /* 魔术师：桌上四元素、头顶无限、斜举的权杖 */
+    s+='<text class="sc-main" x="100" y="30" dy=".36em" font-size="34">∞</text>'
+      +'<path class="sc-l" d="M128 66 L158 26"/><path class="sc-star" d="'+starPath(162,20,8)+'"/>'
+      +'<path class="sc-star-pink" d="'+starPath(140,38,4.5)+'"/>'
+      +'<path class="sc-table" d="M28 96h144M38 96v34M162 96v34M28 112h144"/>'
+      +'<text class="sc-pip" x="52" y="82" dy=".36em" font-size="24">♣</text>'
+      +'<text class="sc-pip" x="84" y="82" dy=".36em" font-size="24">♡</text>'
+      +'<text class="sc-pip" x="116" y="82" dy=".36em" font-size="24">†</text>'
+      +'<text class="sc-pip" x="148" y="82" dy=".36em" font-size="24">✪</text>'
+      +cloudAt(2,116,0.7,false)+cloudAt(198,116,0.7,true);
     break;
-  case 2:
-    s+=pillarMarble(38,42,88,true)+pillarMarble(162,42,88,false)
-      +'<path d="M56 44 Q100 64 144 44 L144 132 Q100 114 56 132Z" fill="url(#gCrystal)" opacity=".58" stroke="rgba(201,138,75,.7)"/>'
-      +'<path d="M76 54 v66 M100 60 v58 M124 54 v66" stroke="#fff" stroke-width="1.6" opacity=".75" fill="none"/>'
-      +moonCrystal(100,30,17,false)+crystalStar(100,90,17,8)+poolAt(100,140,62);
+  case 2: /* 女祭司：黑白双柱、垂帘、月冠 */
+    s+=crescentAt(100,24,12,false)
+      +pillarAt(42,44,92,"sc-pillar-dark")+pillarAt(158,44,92,"sc-pillar")
+      +'<path class="sc-veil" d="M58 48 Q100 66 142 48 L142 128 Q100 112 58 128Z"/>'
+      +'<path class="sc-l2" d="M76 56v62M100 61v56M124 56v62"/>'
+      +'<path class="sc-star" d="'+starPath(100,88,7)+'"/>'
+      +'<path class="sc-l" d="M20 140h160"/>';
     break;
-  case 3:
-    s+=wings(100,60,.9,.92)+hillsGround(112)+heartCrystal(100,58,27)
-      +crownAt(100,22,.62)+roseAt(40,70,11)+roseAt(160,70,11)+roseAt(28,108,8)+roseAt(172,108,8)+roseAt(100,128,9)
-      +'<path d="M58 132 q-5-24 5-40 M142 132 q5-24-5-40" stroke="url(#gGold)" stroke-width="3" fill="none" stroke-linecap="round"/>';
+  case 3: /* 皇后：玫瑰花园、麦穗、心形盾 */
+    s+=hillsAt(112)
+      +heartAt(100,58,26)
+      +'<path class="sc-l" d="M100 34v-12M88 28q12-10 24 0"/>'
+      +flowerAt(44,66,9)+flowerAt(156,66,9)+flowerAt(30,104,7)+flowerAt(170,104,7)+flowerAt(100,124,8)
+      +'<path class="sc-l2" d="M44 76v22M156 76v22M64 128q-4-18 4-30M136 128q4-18-4-30"/>';
     break;
-  case 4:
-    s+=mountainAt(128,card.accent)
-      +'<path d="M68 138 V54 h11 V38 h14 v14 h14 V38 h14 v16 h11 v84Z" fill="url(#gVelvet)" stroke="#c98a4b" stroke-width="1.4" stroke-linejoin="round"/>'
-      +'<path d="M68 86 h64 M84 138 V98 h32 v40" stroke="url(#gGold)" stroke-width="3" fill="none"/>'
-      +crownAt(100,28,.72)+crystalStar(100,68,13,8)
-      +'<path d="M58 62 a13 13 0 1 1 13 13 M142 62 a13 13 0 1 0-13 13" fill="none" stroke="url(#gGold)" stroke-width="5" stroke-linecap="round"/>'
-      +pearlArc(100,104,44,26,15,165,7,2.6);
+  case 4: /* 皇帝：城垛王座、羊角卷、棱角山 */
+    s+='<path class="sc-mtn" d="M0 132 L42 84 L74 118 L104 78 L140 118 L168 92 L200 132 L200 150 L0 150Z"/>'
+      +'<path class="sc-throne" d="M72 128 V52 h12 V38 h14 v14 h12 V38 h14 v14 h12 v76Z"/>'
+      +'<path class="sc-l" d="M72 84h56M86 128V96h28v32"/>'
+      +'<path class="sc-l" d="M62 62a10 10 0 1 1 10 10M138 62a10 10 0 1 0-10 10"/>'
+      +'<path class="sc-star" d="'+starPath(100,68,6)+'"/>';
     break;
-  case 5:
-    s+=wings(100,70,.86,.88)
-      +'<path d="M48 144 V64 a52 52 0 0 1 104 0 V144" fill="none" stroke="url(#gGold)" stroke-width="4"/>'
-      +'<path d="M62 144 V68 a38 38 0 0 1 76 0 V144" fill="url(#gCrystal)" opacity=".4" stroke="rgba(217,138,174,.7)"/>'
-      +crownAt(100,44,.95)+keyGold(82,104,24,.95)+keyGold(118,104,-24,.95)
-      +pearlArc(100,72,58,44,190,350,9,2.6)+cloudSea(120);
+  case 5: /* 教皇：三重冠、交叉双钥、拱窗 */
+    s+='<path class="sc-arch" d="M52 140 V64 a48 48 0 0 1 96 0 V140"/>'
+      +'<path class="sc-arch2" d="M64 140 V68 a36 36 0 0 1 72 0 V140"/>'
+      +'<path class="sc-crown" d="M78 58 L86 34 L100 50 L114 34 L122 58Z"/>'
+      +'<path class="sc-l" d="M76 66h48M80 74h40"/>'
+      +keyAt(84,104,24)+keyAt(116,104,-24)
+      +'<path class="sc-l" d="M36 140h128"/>';
     break;
-  case 6:
-    s+=wings(100,66,.92,.92)+crystalStar(100,30,18,8)
-      +heartCrystal(74,86,25)+heartCrystal(126,86,25,"url(#gCrystal)")
-      +'<path d="M86 68 Q100 56 114 68" fill="none" stroke="url(#gGold)" stroke-width="3.4" stroke-linecap="round"/>'
-      +bowAt(100,120,.9)+roseAt(34,126,8)+roseAt(166,126,8);
+  case 6: /* 恋人：双心相系、缎带结、暖阳 */
+    s+=sunAt(100,34,15,true)
+      +heartAt(76,86,24)+heartAt(124,86,24,"sc-heart2")
+      +'<path class="sc-l" d="M88 70 Q100 60 112 70"/>'
+      +'<path class="sc-bow" d="M100 118 C84 104 66 106 68 118 C70 129 86 128 100 120 C114 128 130 129 132 118 C134 106 116 104 100 118Z"/>'
+      +flowerAt(36,124,6)+flowerAt(164,124,6);
     break;
-  case 7:
-    s+='<path d="M30 58 Q100 8 170 58 L158 70 Q100 32 42 70Z" fill="url(#gVelvet)" stroke="#c98a4b" stroke-width="1.3"/>'
-      +spark(64,42,6)+spark(100,32,7.5,"url(#gCrystal)")+spark(136,42,6)
-      +pearlArc(100,58,62,20,12,168,9,2.5)
-      +'<path d="M42 70 v34 M158 70 v34 M42 104 h116" stroke="url(#gGold)" stroke-width="4" fill="none" stroke-linecap="round"/>'
-      +crystalStar(100,86,15,8)
-      +'<circle cx="62" cy="120" r="18" fill="url(#gCoin)" stroke="#a8743c" stroke-width="1.4"/><circle cx="138" cy="120" r="18" fill="url(#gCoin)" stroke="#a8743c" stroke-width="1.4"/>'
-      +'<path d="M62 102 v36 M44 120 h36 M138 102 v36 M120 120 h36" stroke="#a8743c" stroke-width="2"/>'
-      +pearlAt(62,120,3.4)+pearlAt(138,120,3.4);
+  case 7: /* 战车：星幕华盖、双轮、大道 */
+    s+='<path class="sc-canopy" d="M34 58 Q100 14 166 58 L156 66 Q100 32 44 66Z"/>'
+      +'<path class="sc-star" d="'+starPath(66,44,5)+'"/><path class="sc-star-pink" d="'+starPath(100,36,6)+'"/>'
+      +'<path class="sc-star" d="'+starPath(134,44,5)+'"/>'
+      +'<path class="sc-l" d="M44 66v34M156 66v34M44 100h112"/>'
+      +'<circle class="sc-wheel" cx="64" cy="118" r="17"/><circle class="sc-wheel" cx="136" cy="118" r="17"/>'
+      +'<path class="sc-l2" d="M64 101v34M47 118h34M136 101v34M119 118h34"/>'
+      +'<path class="sc-l" d="M14 142h172M84 142l8-10M116 142l-8-10"/>';
     break;
-  case 8:
-    s+=wings(100,72,.88,.9)+wreathAt(100,72,47,50)+infinityAt(100,54,.78)
-      +'<ellipse cx="100" cy="98" rx="15" ry="11.5" fill="url(#gCrystalPink)" stroke="#c98a4b"/>'
-      +'<circle cx="80" cy="82" r="6" fill="url(#gCrystalPink)" stroke="#c98a4b"/><circle cx="93" cy="75" r="6.4" fill="url(#gCrystalPink)" stroke="#c98a4b"/>'
-      +'<circle cx="108" cy="75" r="6.4" fill="url(#gCrystalPink)" stroke="#c98a4b"/><circle cx="120" cy="82" r="6" fill="url(#gCrystalPink)" stroke="#c98a4b"/>'
-      +cloudSea(118);
+  case 8: /* 力量：花环、无限、柔软的爪印 */
+    s+='<circle class="sc-wreath" cx="100" cy="72" r="46"/>'
+      +'<circle class="sc-wreath2" cx="100" cy="72" r="38"/>'
+      +flowerAt(100,26,7)+flowerAt(60,44,6)+flowerAt(140,44,6)+flowerAt(58,102,6)+flowerAt(142,102,6)
+      +'<text class="sc-main" x="100" y="58" dy=".36em" font-size="30">∞</text>'
+      +'<ellipse class="sc-paw" cx="100" cy="96" rx="13" ry="10"/>'
+      +'<circle class="sc-paw" cx="82" cy="82" r="5"/><circle class="sc-paw" cx="94" cy="76" r="5.4"/>'
+      +'<circle class="sc-paw" cx="107" cy="76" r="5.4"/><circle class="sc-paw" cx="118" cy="82" r="5"/>'
+      +cloudAt(0,120,0.65,false)+cloudAt(200,120,0.65,true);
     break;
-  case 9:
-    s+=mountainAt(132,card.accent)+moonCrystal(34,32,14,false)
-      +'<path d="M52 150 L94 116 L76 102 L112 74" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray=".1 8" stroke-linecap="round"/>'
-      +wings(128,58,.62,.9)+glowC(128,62,42)
-      +'<path d="M128 22 v14" stroke="url(#gGold)" stroke-width="4" stroke-linecap="round"/>'
-      +'<rect x="110" y="36" width="36" height="46" rx="10" fill="url(#gCrystal)" opacity=".82" stroke="#c98a4b" stroke-width="1.6"/>'
-      +crystalStar(128,59,15,8)
-      +'<path d="M110 48 h36 M110 72 h36" stroke="rgba(201,138,75,.7)" stroke-width="1.4"/>'
-      +'<path d="M42 132 v-30 M28 114 l14-14 14 14 M31 124 l11-11 11 11" stroke="url(#gLeaf)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
+  case 9: /* 隐者：山巅提灯、之字小径、孤松 */
+    s+='<path class="sc-mtn" d="M18 150 L92 58 L128 102 L152 76 L196 150Z"/>'
+      +'<path class="sc-l2" d="M58 150 L96 116 L78 104 L112 78"/>'
+      +'<path class="sc-l" d="M128 30v14"/><rect class="sc-lantern" x="114" y="44" width="28" height="34" rx="7"/>'
+      +'<path class="sc-star" d="'+starPath(128,61,9)+'"/>'
+      +'<path class="sc-l" d="M128 78v8M118 44q10-8 20 0"/>'
+      +'<path class="sc-l" d="M44 128v-26M32 112l12-12 12 12M35 122l9-10 9 10"/>'
+      +crescentAt(36,30,10,false);
     break;
-  case 10:
-    s+=wings(100,74,.9,.88)+glowC(100,74,66)
-      +'<circle cx="100" cy="74" r="52" fill="url(#gCrystal)" opacity=".55" stroke="url(#gGold)" stroke-width="6"/>'
-      +'<circle cx="100" cy="74" r="41" fill="none" stroke="rgba(217,138,174,.75)" stroke-width="2" stroke-dasharray="5 4"/>'
-      +'<path d="M100 22 v104 M48 74 h104 M63 37 l74 74 M137 37 l-74 74" stroke="url(#gGold)" stroke-width="3.4" stroke-linecap="round"/>'
-      +crystalStar(100,74,17,8)+spark(100,20,7)+moonCrystal(154,74,11,false)+crystalStar(46,74,11,8)
-      +roseAt(100,128,8)+cloudSea(120);
+  case 10: /* 命运之轮：大轮、轮辐、四方符号 */
+    s+='<circle class="sc-wheel" cx="100" cy="74" r="50"/>'
+      +'<circle class="sc-wheel2" cx="100" cy="74" r="40"/>'
+      +'<path class="sc-l2" d="M100 24v100M50 74h100M65 39l70 70M135 39l-70 70"/>'
+      +'<circle class="sc-flower-c" cx="100" cy="74" r="9"/>'
+      +'<path class="sc-star" d="'+starPath(100,24,7)+'"/>'
+      +crescentAt(150,74,9,false)+sunAt(50,74,8,false)
+      +flowerAt(100,124,7)
+      +cloudAt(0,122,0.6,false)+cloudAt(200,122,0.6,true);
     break;
-  case 11:
-    s+=pillarMarble(28,52,82,false)+pillarMarble(172,52,82,false)
-      +'<path d="M38 38 h124 M100 24 v14" stroke="url(#gGold)" stroke-width="5" stroke-linecap="round" fill="none"/>'
-      +'<path d="M38 38 L20 76 M38 38 L56 76 M162 38 L144 76 M162 38 L180 76" stroke="rgba(201,138,75,.85)" stroke-width="2"/>'
-      +'<path d="M12 76 a26 13 0 0 0 52 0Z M136 76 a26 13 0 0 0 52 0Z" fill="url(#gGold)" stroke="#a8743c"/>'
-      +pearlAt(38,70,4)+pearlAt(162,70,4)
-      +emblem("swords",100,76,1.05)+crownAt(100,18,.55);
+  case 11: /* 正义：天平与正立之剑、双柱 */
+    s+=pillarAt(30,52,84)+pillarAt(170,52,84)
+      +swordAt(100,66,44,0)
+      +'<path class="sc-l" d="M40 40h120M100 28v12"/>'
+      +'<path class="sc-l2" d="M40 40 L24 74M40 40 L56 74M160 40 L144 74M160 40 L176 74"/>'
+      +'<path class="sc-pan" d="M16 74a24 12 0 0 0 48 0Z"/><path class="sc-pan" d="M136 74a24 12 0 0 0 48 0Z"/>'
+      +'<circle class="sc-flower-c" cx="100" cy="24" r="5"/>'
+      +'<path class="sc-l" d="M18 140h164"/>';
     break;
-  case 12:
-    s+=wings(100,92,.84,.9)
-      +'<path d="M30 32 h140 M100 32 v34" stroke="url(#gGold)" stroke-width="6" stroke-linecap="round" fill="none"/>'
-      +pearlArc(100,32,64,26,8,172,9,2.5)
-      +'<circle cx="100" cy="98" r="34" fill="none" stroke="url(#gGold)" stroke-width="2.4" stroke-dasharray="4 4"/>'
-      +glowC(100,98,46)+roseAt(100,92,15)
-      +'<path d="M100 107 v16 M100 116 q-12 0-16 11 M100 116 q12 0 16 11" stroke="url(#gLeaf)" stroke-width="3.4" fill="none" stroke-linecap="round"/>'
-      +cloudSea(120);
+  case 12: /* 倒吊人：T 形木架、倒悬的花、光晕 */
+    s+='<path class="sc-l" d="M34 34h132M100 34v30"/>'
+      +'<path class="sc-l2" d="M46 34q6 12 0 22M154 34q-6 12 0 22"/>'
+      +'<circle class="sc-wreath2" cx="100" cy="98" r="30"/>'
+      +'<path class="sc-l" d="M100 64v16"/>'
+      +flowerAt(100,94,10)
+      +'<path class="sc-l" d="M100 104v14M100 112q-10 0-13 9M100 112q10 0 13 9"/>'
+      +'<path class="sc-ray" opacity=".6" d="M62 78l-12-8M138 78l12-8M64 118l-13 5M136 118l13 5"/>'
+      +cloudAt(0,124,0.65,false)+cloudAt(200,124,0.65,true);
     break;
-  case 13:
-    s+=crystalStar(154,112,20,8)+hillsGround(126)
-      +'<path d="M54 142 V22" stroke="url(#gGold)" stroke-width="5" stroke-linecap="round"/>'
-      +'<path d="M54 26 Q92 14 124 28 L124 68 Q90 54 54 66Z" fill="url(#gCrystal)" opacity=".92" stroke="#c98a4b" stroke-width="1.3"/>'
-      +roseAt(88,46,13,"url(#gCrystal)")
-      +'<g transform="translate(152 44)"><path d="M0 0 Q-22-20-32-8 Q-30 8-4 8 M0 0 Q22-20 32-8 Q30 8 4 8" fill="url(#gCrystalPink)" stroke="#c98a4b"/>'
-      +'<path d="M0-4 v24" stroke="url(#gGold)" stroke-width="4" stroke-linecap="round"/>'+pearlAt(0,6,3)+'</g>'
-      +spark(34,52,5.5,"url(#gCrystalPink)");
+  case 13: /* 死神：白玫瑰旗、蝴蝶、初升的太阳 */
+    s+=sunAt(152,116,17,true)
+      +'<path class="sc-l" d="M56 140V26"/>'
+      +'<path class="sc-flag" d="M56 28 Q92 18 122 30 L122 66 Q90 54 56 64Z"/>'
+      +flowerAt(88,46,10)
+      +'<path class="sc-l2" d="M20 140 Q70 124 118 138 T200 134"/>'
+      +'<path class="sc-l" d="M150 44q-14-14-24-6-2 12 12 14M150 44q14-14 24-6 2 12-12 14M150 44v20"/>'
+      +'<path class="sc-star-pink" d="'+starPath(36,52,5)+'"/>';
     break;
-  case 14:
-    s+=wings(100,62,.88,.9)+emblem("cups",56,48,1)+emblem("cups",144,88,1)
-      +streamAt(72,36,130,66,1)+streamAt(128,100,74,122,-1)
-      +crystalStar(100,34,13,8)+poolAt(100,136,70)+lotusAt(34,116,.8)+lotusAt(166,116,.8);
+  case 14: /* 节制：双杯倾注、虹彩水流、鸢尾 */
+    s+=cupAt(58,52,1.15)+cupAt(142,88,1.15)
+      +'<path class="sc-stream" d="M72 44 Q118 30 132 72"/>'
+      +'<path class="sc-stream2" d="M68 52 Q108 42 126 76"/>'
+      +'<path class="sc-star" d="'+starPath(100,34,6)+'"/>'
+      +wavesAt(122,false)
+      +'<path class="sc-l" d="M36 138v-30M36 116q-12-4-14-18M36 120q12-4 14-18"/>'
+      +flowerAt(36,100,6)
+      +'<path class="sc-l" d="M168 138v-24"/>'+flowerAt(168,106,6);
     break;
-  case 15:
-    s+='<path d="M56 42 Q38 12 14 20 Q30 26 36 46 M144 42 Q162 12 186 20 Q170 26 164 46" fill="url(#gCrystalPink)" stroke="#c98a4b" stroke-width="1.3"/>'
-      +wings(100,80,.86,.88)+heartCrystal(100,80,36,"url(#gVelvet)")
-      +'<path d="M26 112 Q100 84 174 112" fill="none" stroke="url(#gGold)" stroke-width="5" stroke-dasharray="8 5" stroke-linecap="round"/>'
-      +'<rect x="86" y="102" width="28" height="24" rx="6" fill="url(#gGold)" stroke="#a8743c"/>'
-      +'<path d="M92 102 v-7 a8 8 0 0 1 16 0 v7" fill="none" stroke="url(#gGold)" stroke-width="4"/>'
-      +'<circle cx="100" cy="114" r="4" fill="url(#gCrystalPink)" stroke="#c98a4b"/>'
-      +spark(36,68,5.5,"url(#gCrystalPink)")+spark(164,68,5.5,"url(#gCrystalPink)");
+  case 15: /* 恶魔：被锁链系住的心、弯角 */
+    s+='<path class="sc-l" d="M58 40q-16-22-34-16 12 4 16 20M142 40q16-22 34-16-12 4-16 20"/>'
+      +heartAt(100,82,34,"sc-heart2")
+      +'<path class="sc-chain2" d="M30 108 Q100 84 170 108"/>'
+      +'<rect class="sc-lock" x="88" y="102" width="24" height="20" rx="4"/>'
+      +'<path class="sc-l" d="M93 102v-6a7 7 0 0 1 14 0v6"/><circle class="sc-flower-c" cx="100" cy="112" r="3.4"/>'
+      +'<path class="sc-star-pink" d="'+starPath(38,66,5)+'"/><path class="sc-star-pink" d="'+starPath(162,66,5)+'"/>'
+      +'<path class="sc-l2" d="M52 140h96"/>';
     break;
-  case 16:
-    s+=cloudPuffy(6,34,.9,false)+cloudPuffy(194,34,.9,true)
-      +towerStone(72,42,56,100)
-      +'<path d="M142 6 L112 54 h17 L102 102 L150 44 h-18 L152 6Z" fill="url(#gFlame)" stroke="#c98a4b" stroke-width="1.3" stroke-linejoin="round"/>'
-      +crystalStar(42,58,11,8)+spark(56,92,6,"url(#gCrystalPink)")+spark(162,100,6.5)
-      +pearlArc(100,118,66,24,18,162,7,2.5)+cloudSea(118);
+  case 16: /* 高塔：塔身、闪电、倾落的星 */
+    s+='<path class="sc-tower" d="M74 140 V58 h10 V44 h12 v12 h12 V44 h12 v14 h6 v82Z"/>'
+      +'<path class="sc-l" d="M74 86h52M92 140v-26a8 8 0 0 1 16 0v26"/>'
+      +'<circle class="sc-flower-c" cx="100" cy="70" r="5"/>'
+      +'<path class="sc-bolt" d="M138 8 L112 52 h16 L104 96 L146 42 h-17 L146 8Z"/>'
+      +'<path class="sc-star" d="'+starPath(46,52,6)+'"/><path class="sc-star-pink" d="'+starPath(58,84,5)+'"/>'
+      +'<path class="sc-star" d="'+starPath(160,96,5.5)+'"/>'
+      +'<path class="sc-l2" d="M40 66v14M164 112v12M52 104v10"/>'
+      +cloudAt(0,124,0.7,false)+cloudAt(200,124,0.7,true);
     break;
-  case 17: /* 星星：规格构图 */
-    s+=wings(100,58,1.04,.98);
-    for(i=0;i<7;i++){
-      var a=(195+i*25)*Math.PI/180;
-      s+=crystalStar(F(100+Math.cos(a)*56),F(58+Math.sin(a)*50),i===3?8:6.4,8);
-    }
-    s+=crystalStar(100,56,35,8)
-      +pearlArc(100,66,70,44,24,156,9,2.5)
-      +ewerAt(38,100,1)+ewerAt(162,100,-1)
-      +streamAt(56,84,72,124,1)+streamAt(144,84,128,124,-1)
-      +poolAt(100,133,76);
+  case 17: /* 星星：大星、七小星、倾注的涟漪水面 */
+    s+='<path class="sc-bigstar" d="'+starPath(100,52,34)+'"/>'
+      +'<path class="sc-star" d="'+starPath(38,30,7)+'"/><path class="sc-star-pink" d="'+starPath(162,28,7)+'"/>'
+      +'<path class="sc-star-pink" d="'+starPath(26,66,5.5)+'"/><path class="sc-star" d="'+starPath(174,64,5.5)+'"/>'
+      +'<path class="sc-star" d="'+starPath(58,92,5)+'"/><path class="sc-star-pink" d="'+starPath(142,92,5)+'"/>'
+      +'<path class="sc-stream" d="M84 82 Q78 104 66 116M116 82 Q122 104 134 116"/>'
+      +wavesAt(120,true);
     break;
-  case 18:
-    s+=wings(100,50,.86,.9)+moonCrystal(100,46,31,false)
-      +spark(48,28,6)+spark(154,34,5.5,"url(#gCrystalPink)")
-      +towerStone(22,72,34,66)+towerStone(144,72,34,66)
-      +'<path d="M68 150 L92 106 M132 150 L108 106" stroke="#fff" stroke-width="3" stroke-dasharray=".1 8" stroke-linecap="round"/>'
-      +pearlAt(78,88,3)+pearlAt(122,88,3)+pearlAt(100,98,3.4)
-      +poolAt(100,140,54);
+  case 18: /* 月亮：大弯月、双塔、小径与水洼 */
+    s+=crescentAt(100,44,30,false)
+      +'<path class="sc-star" d="'+starPath(52,30,6)+'"/><path class="sc-star-pink" d="'+starPath(152,36,5.5)+'"/>'
+      +'<path class="sc-tower2" d="M26 132 V78 h8 V66 h10 v12 h8 v54Z"/>'
+      +'<path class="sc-tower2" d="M148 132 V78 h8 V66 h10 v12 h8 v54Z"/>'
+      +'<path class="sc-l2" d="M70 150 L92 108 M130 150 L108 108"/>'
+      +'<path class="sc-l2" d="M82 132h36M88 120h24"/>'
+      +'<path class="sc-drop" d="M76 84q5 8 0 12-5-4 0-12M124 84q5 8 0 12-5-4 0-12M100 92q5 8 0 12-5-4 0-12"/>'
+      +hillsAt(132);
     break;
-  case 19:
-    s+=wings(100,54,.94,.92)+glowC(100,52,62);
-    for(i=0;i<12;i++){
-      var aa=i*Math.PI/6,long=i%2===0;
-      s+='<path d="M'+F(100+Math.cos(aa)*30)+' '+F(52+Math.sin(aa)*30)+' L'+F(100+Math.cos(aa)*(long?52:42))+' '+F(52+Math.sin(aa)*(long?52:42))
-        +'" stroke="url(#gGold)" stroke-width="'+(long?5:3.4)+'" stroke-linecap="round"/>';
-    }
-    s+='<circle cx="100" cy="52" r="29" fill="url(#gCoin)" stroke="#c98a4b" stroke-width="1.5"/>'
-      +'<circle cx="100" cy="52" r="21" fill="url(#gCrystal)" opacity=".75" stroke="#fff" stroke-width="1.4"/>'
-      +crystalStar(100,52,15,8)+bowAt(100,102,.85)+hillsGround(122)
-      +sunflowerAt(38,110,12)+sunflowerAt(162,110,12)+sunflowerAt(100,132,9)
-      +'<path d="M38 122 v18 M162 122 v18" stroke="url(#gLeaf)" stroke-width="3.4" stroke-linecap="round"/>';
+  case 19: /* 太阳：大日轮、向日葵、缎带 */
+    s+=sunAt(100,52,27,true)
+      +'<path class="sc-bow" d="M100 104 C82 90 62 92 64 104 C66 115 84 114 100 106 C116 114 134 115 136 104 C138 92 118 90 100 104Z"/>'
+      +hillsAt(122)
+      +flowerAt(40,112,9,"sc-petal-sun")+'<path class="sc-l" d="M40 122v18M40 132q-10-2-12-12"/>'
+      +flowerAt(160,112,9,"sc-petal-sun")+'<path class="sc-l" d="M160 122v18M160 132q10-2 12-12"/>'
+      +flowerAt(100,132,7,"sc-petal-sun");
     break;
-  case 20:
-    s+=wings(118,52,.8,.9)+mountainAt(132,card.accent)
-      +'<path d="M34 54 L116 34 L116 76 L34 66Z" fill="url(#gGold)" stroke="#a8743c" stroke-width="1.3" stroke-linejoin="round"/>'
-      +'<path d="M116 26 L154 12 V98 L116 84Z" fill="url(#gCoin)" stroke="#a8743c" stroke-width="1.3" stroke-linejoin="round"/>'
-      +'<path d="M154 12 a43 43 0 0 1 0 86" fill="none" stroke="#fff" stroke-width="2.4" opacity=".8"/>'
-      +'<path d="M60 62 v46 M60 108 h42 V76" fill="url(#gCrystal)" opacity=".92" stroke="#c98a4b"/>'
-      +'<path d="M81 84 v20 M72 93 h18" stroke="url(#gGold)" stroke-width="4" stroke-linecap="round"/>'
-      +spark(176,30,6.5)+spark(28,28,5.5,"url(#gCrystalPink)")+pearlArc(118,58,62,40,-52,52,7,2.5);
+  case 20: /* 审判：号角、旗帜、山峦与音符 */
+    s+='<path class="sc-l" d="M38 52 L118 34 L118 74 L38 62Z"/>'
+      +'<path class="sc-horn" d="M118 28 L152 16 V92 L118 80Z"/>'
+      +'<path class="sc-l" d="M152 16a38 38 0 0 1 0 76"/>'
+      +'<path class="sc-flag" d="M62 60 v44 M62 104 h40 v-30"/>'
+      +'<path class="sc-l" d="M82 80v18M74 88h16"/>'
+      +'<text class="sc-main" x="172" y="34" dy=".36em" font-size="24">♪</text>'
+      +'<text class="sc-main" x="30" y="30" dy=".36em" font-size="19">♪</text>'
+      +'<path class="sc-mtn" d="M0 150 L40 116 L76 138 L112 112 L150 136 L200 118 L200 150Z"/>';
     break;
-  case 21:
-    s+=wings(100,74,.92,.9)+wreathAt(100,74,44,56)+crystalStar(100,74,25,8)
-      +moonCrystal(28,30,12,false)+crystalStar(172,30,12,8)
-      +roseAt(28,120,9)+spark(172,120,8)+bowAt(100,138,.72);
+  case 21: /* 世界：月桂花环、四方守护符号 */
+    s+='<ellipse class="sc-wreath" cx="100" cy="74" rx="42" ry="54"/>'
+      +'<ellipse class="sc-wreath2" cx="100" cy="74" rx="33" ry="45"/>'
+      +flowerAt(100,20,7)+flowerAt(62,44,6)+flowerAt(138,44,6)+flowerAt(62,106,6)+flowerAt(138,106,6)+flowerAt(100,128,7)
+      +'<path class="sc-bigstar" d="'+starPath(100,74,24)+'"/>'
+      +crescentAt(30,32,11,false)+sunAt(170,32,10,false)
+      +flowerAt(30,120,7)+'<path class="sc-star" d="'+starPath(170,120,8)+'"/>'
+      +'<path class="sc-bow" d="M100 140 C88 132 76 133 77 140 C78 146 90 146 100 141 C110 146 122 146 123 140 C124 133 112 132 100 140Z"/>';
     break;
   }
   return s;
 }
-function minorGround(card){
-  if(card.suit==="wands")
-    return hillsGround(114)+roseAt(34,128,7)+roseAt(166,128,7)+roseAt(100,136,8)
-      +'<path d="M58 140 q-3-18 6-28 M142 140 q3-18-6-28" stroke="url(#gLeaf)" stroke-width="3.2" fill="none" stroke-linecap="round"/>';
-  if(card.suit==="cups")
-    return poolAt(100,132,78)+pearlAt(32,104,3)+pearlAt(168,98,3.6)+pearlAt(150,112,2.6);
-  if(card.suit==="swords")
-    return cloudSea(106)
-      +'<path d="M24 94 q28-14 50 0 M126 94 q28-14 50 0" fill="none" stroke="rgba(150,140,200,.75)" stroke-width="2.6" stroke-linecap="round"/>';
-  return hillsGround(120)
-    +'<path d="M24 142 V92 M176 142 V92 M24 106 Q100 84 176 106" fill="none" stroke="url(#gGold)" stroke-width="3.4" stroke-linecap="round"/>'
-    +roseAt(24,88,7)+roseAt(176,88,7)+roseAt(62,138,7)+roseAt(138,138,7)+roseAt(100,142,7);
+function minorGround(card,rank){
+  if(card.suit==="wands") /* 山丘与新芽 */
+    return hillsAt(114)
+      +'<path class="sc-l" d="M34 138v-16M34 128q-9-2-11-11M34 130q9-2 11-11"/>'
+      +'<path class="sc-l" d="M166 138v-16M166 128q-9-2-11-11M166 130q9-2 11-11"/>'
+      +flowerAt(100,134,6);
+  if(card.suit==="cups") /* 水波与莲 */
+    return wavesAt(116,true)
+      +'<circle class="sc-bubble" cx="34" cy="104" r="4"/><circle class="sc-bubble" cx="166" cy="98" r="5"/>'
+      +'<circle class="sc-bubble" cx="150" cy="112" r="3"/>';
+  if(card.suit==="swords") /* 云层与风纹 */
+    return cloudAt(-6,108,0.95,false)+cloudAt(206,108,0.95,true)+cloudAt(52,124,0.8,false)
+      +'<path class="sc-wind" d="M28 96q26-12 44 0M128 96q26-12 44 0"/>'
+      +'<path class="sc-wind" d="M56 138q22-10 40 0M110 140q22-10 40 0"/>';
+  /* pentacles 花园藤架 */
+  return hillsAt(120)
+    +'<path class="sc-l2" d="M26 140 V92 M174 140 V92 M26 104 Q100 84 174 104"/>'
+    +flowerAt(26,88,6)+flowerAt(174,88,6)+flowerAt(64,138,6)+flowerAt(136,138,6)+flowerAt(100,142,6);
 }
 function sceneHTML(card){
-  var seed=0,i;
-  for(i=0;i<card.id.length;i++)seed=(seed*31+card.id.charCodeAt(i))>>>0;
+  var seed=0;
+  for(var i=0;i<card.id.length;i++)seed=(seed*31+card.id.charCodeAt(i))>>>0;
   function rnd(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
   var rank=card.arcana==="minor"?parseInt(card.id.split("-")[1],10):-1;
-  var s='<g clip-path="url(#clipScene)">'+sceneBG(card)+ribbonSide(10,1)+ribbonSide(190,-1);
+  var s="";
+  /* 散布的四角星（每张位置不同，避开牌心） */
+  for(var k=0;k<7;k++){
+    var sx=10+rnd()*180,sy=8+rnd()*86;
+    if(Math.abs(sx-100)<34&&Math.abs(sy-62)<40)continue;
+    s+='<path class="'+(k%2?"sc-star-pink":"sc-star")+'" opacity="'+(0.5+rnd()*0.5).toFixed(2)
+      +'" d="'+starPath(sx.toFixed(1),sy.toFixed(1),(2.6+rnd()*3).toFixed(1))+'"/>';
+  }
   if(card.arcana==="major"){
-    s+=majorScene(parseInt(card.id.split("-")[1],10),card);
-  }else if(rank===0){
-    s+=wings(100,58,1,.95)+glowC(100,58,58)
-      +'<circle cx="100" cy="58" r="38" fill="url(#gCrystal)" opacity=".5" stroke="url(#gGold)" stroke-width="2.4"/>'
-      +'<circle cx="100" cy="58" r="31" fill="none" stroke="rgba(217,138,174,.7)" stroke-width="1.6" stroke-dasharray="4 4"/>'
-      +emblem(card.suit,100,58,1.28)+cloudPuffy(2,66,.85,false)+cloudPuffy(198,66,.85,true)
-      +minorGround(card);
-  }else if(rank>=10){
-    s+=wings(100,64,.96,.94)+glowC(100,62,56)+crownAt(100,24,.78)
-      +emblem(card.suit,100,66,1.18)
-      +'<path d="M100 96 L118 112 L100 128 L82 112Z" fill="url(#gPearl)" stroke="#c98a4b" stroke-width="1.3" stroke-linejoin="round"/>'
-      +'<text x="100" y="112" dy=".36em" font-size="13" font-weight="700" text-anchor="middle" fill="#8a5a3a" font-family="Georgia,serif">'+esc(card.roman)+'</text>'
-      +minorGround(card);
+    var idx=parseInt(card.id.split("-")[1],10);
+    s+='<g transform="translate(100 76) scale(1.1) translate(-100 -76)">'+majorScene(idx,card)+'</g>';
+  }else if(rank===0){ /* 王牌：云中伸出的主符号 + 花色场景 */
+    s+=cloudAt(0,44,0.85,false)+cloudAt(200,44,0.85,true)
+      +'<circle class="sc-wreath2" cx="100" cy="56" r="34"/>'
+      +'<text class="sc-main" x="100" y="56" dy=".36em" font-size="44">'+esc(card.symbol)+'</text>'
+      +'<path class="sc-star" d="'+starPath(100,104,6)+'"/>'
+      +minorGround(card,rank);
+  }else if(rank>=10){ /* 宫廷牌：主符号 + 等级菱牌 + 花色场景 */
+    s+='<path class="sc-crown" d="M76 34 L86 14 L100 28 L114 14 L124 34Z"/>'
+      +'<text class="sc-main" x="100" y="62" dy=".36em" font-size="38">'+esc(card.symbol)+'</text>'
+      +'<path class="sc-seal" d="M100 82 116 98 100 114 84 98Z"/>'
+      +'<text class="sc-seal-t" x="100" y="98" dy=".36em" font-size="12">'+esc(card.roman)+'</text>'
+      +minorGround(card,rank);
   }else{
     var count=rank+1;
-    var sc=count<=2?1.02:count<=5?.88:count<=8?.76:.66;
-    s+=wings(100,58,.98,.5)+glowC(100,58,64);
+    var size=count<=3?28:count<=6?24:21;
     s+=PIP_LAYOUTS[count].map(function(p){
-      return emblem(card.suit,F(p[0]*2),F(8+p[1]*.94),sc);
+      var px=(p[0]*2).toFixed(0),py=(10+p[1]*0.92).toFixed(0);
+      return '<text class="sc-pip" x="'+px+'" y="'+py+'" dy=".36em" font-size="'+size+'">'+esc(card.symbol)+'</text>';
     }).join("");
-    s+=minorGround(card);
+    s+=minorGround(card,rank);
   }
-  for(i=0;i<6;i++){
-    var sx=14+rnd()*172,sy=10+rnd()*92;
-    if(Math.abs(sx-100)<36&&Math.abs(sy-58)<42)continue;
-    s+=spark(F(sx),F(sy),F(2.6+rnd()*2.8),i%2?"url(#gCrystalPink)":"url(#gGold)",.55+rnd()*.45);
-  }
-  s+=pearlArc(100,58,86,50,196,344,11,2.7)+bowAt(16,30,.52)+bowAt(184,30,.52)+'</g>'
-    +'<path d="M7 146 V54 Q7 7 100 7 Q193 7 193 54 V146Z" fill="none" stroke="#c98a4b" stroke-width="2.2"/>'
-    +'<path d="M12 146 V56 Q12 12 100 12 Q188 12 188 56 V146" fill="none" stroke="rgba(255,248,238,.9)" stroke-width="1.2"/>';
   return '<svg class="c-scene" viewBox="0 0 200 150" aria-hidden="true" focusable="false">'+s+'</svg>';
 }
 
-
 function cardHTML(card,reversed,flipped,extra){
   var en=card.en.toUpperCase();
-  var bannerSize=en.length<=10?7.9:en.length<=14?6.9:en.length<=17?6.1:en.length<=20?5.4:4.9;
+  var bannerSize=en.length<=10?8.4:en.length<=14?7.5:en.length<=17?6.7:en.length<=20?6:5.5;
   return '<div class="tarot'+(flipped?" flipped":"")+(reversed?" reversed":"")+(extra?" "+extra:"")+'" style="--accent:'+card.accent+'">'
    +'<div class="tarot-inner">'
    +backFaceHTML()
