@@ -956,6 +956,73 @@ footer .script{color:var(--rose-deep)}
 .back-celestial .bc-pink{fill:#f6c2d4;stroke:#ffe9d6;stroke-width:1;stroke-linejoin:round}
 .back-celestial .bc-star{fill:#ffe9d6}
 .back-core .script{margin-top:5cqw}
+
+/* ===== 三条修正：关键词清晰、标题投影收敛、大阿卡纳专属画面 ===== */
+/* 1) 关键词：去掉压在它上方的花饰线，字加大加深，垫一层干净的奶油底 */
+.c-name{margin-top:2.2cqw}
+.c-kw{font-size:6.9cqw;font-weight:600;color:#673c52;letter-spacing:.07em;line-height:1.55;
+  margin-top:3.2cqw;padding:1.1cqw 4cqw;max-width:100%;
+  background:rgba(255,252,247,.78);border:.38cqw solid rgba(224,150,180,.42);border-radius:3.6cqw;text-wrap:balance}
+.c-scene{width:104%;margin:1cqw -2% 0}
+/* 2) 大标题投影：从 3px 硬错位收成 1px 柔和底影，不再像套色印歪 */
+.hero h1,.sec-head h2{text-shadow:1px 1px 0 var(--title-shadow)}
+/* 3) 专属画面用到的线描元素 */
+.c-scene .sc-l{fill:none;stroke:color-mix(in srgb,var(--accent,#6d4a7a) 68%,#8a5a3a);
+  stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.c-scene .sc-l2{fill:none;stroke:rgba(207,125,159,.8);stroke-width:1.3;
+  stroke-linecap:round;stroke-linejoin:round}
+.c-scene .sc-hill{fill:color-mix(in srgb,var(--accent,#6d4a7a) 16%,#f8dfe9);
+  stroke:rgba(207,125,159,.55);stroke-width:1.1;stroke-linejoin:round}
+.c-scene .sc-hill-line{fill:none;stroke:rgba(207,125,159,.6);stroke-width:1.1;stroke-linecap:round}
+.c-scene .sc-petal{fill:#f2c4d4;stroke:#cf7d9f;stroke-width:.9}
+.c-scene .sc-petal-w{fill:#fffaf1;stroke:#c98a4b;stroke-width:.9}
+.c-scene .sc-petal-sun{fill:#f6d488;stroke:#c98a4b;stroke-width:.9}
+.c-scene .sc-flower-c{fill:#e9c48c;stroke:#c98a4b;stroke-width:.9}
+.c-scene .sc-sun{fill:#f9e2ae;stroke:#c98a4b;stroke-width:1.3}
+.c-scene .sc-sun-in{fill:none;stroke:rgba(201,138,75,.7);stroke-width:1.1}
+.c-scene .sc-heart{fill:rgba(242,196,212,.75);stroke:#c25484;stroke-width:1.6;stroke-linejoin:round}
+.c-scene .sc-heart2{fill:color-mix(in srgb,var(--accent,#6d4a7a) 30%,#f8dfe9);
+  stroke:color-mix(in srgb,var(--accent,#6d4a7a) 75%,#8a5a3a);stroke-width:1.6;stroke-linejoin:round}
+.c-scene .sc-cup{fill:rgba(255,250,241,.85);stroke:#c98a4b;stroke-width:1.4;stroke-linejoin:round}
+.c-scene .sc-blade{fill:rgba(255,252,248,.9);stroke:color-mix(in srgb,var(--accent,#6d4a7a) 70%,#8a5a3a);
+  stroke-width:1.3;stroke-linejoin:round}
+.c-scene .sc-key{fill:none;stroke:#c98a4b;stroke-width:2.2}
+.c-scene .sc-pillar{fill:rgba(255,250,241,.8);stroke:#c98a4b;stroke-width:1.2}
+.c-scene .sc-pillar-dark{fill:color-mix(in srgb,var(--accent,#6d4a7a) 55%,#47253d);stroke:#8a5a3a;stroke-width:1.2}
+.c-scene .sc-cliff{fill:color-mix(in srgb,var(--accent,#6d4a7a) 20%,#f3e2ec);
+  stroke:rgba(160,95,125,.7);stroke-width:1.3;stroke-linejoin:round}
+.c-scene .sc-dots{fill:none;stroke:#c98a4b;stroke-width:1.6;stroke-dasharray:.1 6;stroke-linecap:round}
+.c-scene .sc-table{fill:none;stroke:#b9834a;stroke-width:2;stroke-linecap:round}
+.c-scene .sc-veil{fill:rgba(248,205,224,.4);stroke:rgba(207,125,159,.75);stroke-width:1.3;stroke-linejoin:round}
+.c-scene .sc-mtn{fill:color-mix(in srgb,var(--accent,#6d4a7a) 15%,#f6e3ee);
+  stroke:rgba(160,95,125,.6);stroke-width:1.2;stroke-linejoin:round}
+.c-scene .sc-throne,.c-scene .sc-tower,.c-scene .sc-tower2{fill:rgba(255,250,241,.85);
+  stroke:color-mix(in srgb,var(--accent,#6d4a7a) 65%,#8a5a3a);stroke-width:1.5;stroke-linejoin:round}
+.c-scene .sc-arch{fill:none;stroke:#c98a4b;stroke-width:2}
+.c-scene .sc-arch2{fill:none;stroke:rgba(207,125,159,.7);stroke-width:1.3}
+.c-scene .sc-crown{fill:#f6d488;stroke:#c98a4b;stroke-width:1.4;stroke-linejoin:round}
+.c-scene .sc-bow{fill:#efa9c4;stroke:#c98a4b;stroke-width:1.3;stroke-linejoin:round}
+.c-scene .sc-canopy{fill:color-mix(in srgb,var(--accent,#6d4a7a) 22%,#f8dfe9);
+  stroke:rgba(160,95,125,.7);stroke-width:1.3;stroke-linejoin:round}
+.c-scene .sc-wheel{fill:rgba(255,250,241,.55);stroke:#c98a4b;stroke-width:1.8}
+.c-scene .sc-wheel2{fill:none;stroke:rgba(207,125,159,.7);stroke-width:1.2;stroke-dasharray:4 3.4}
+.c-scene .sc-wreath{fill:none;stroke:rgba(150,175,130,.85);stroke-width:2.4;stroke-dasharray:5 3.6}
+.c-scene .sc-wreath2{fill:none;stroke:rgba(201,138,75,.65);stroke-width:1.2;stroke-dasharray:3.4 3}
+.c-scene .sc-paw{fill:rgba(242,196,212,.85);stroke:#cf7d9f;stroke-width:1}
+.c-scene .sc-lantern{fill:rgba(255,244,214,.9);stroke:#c98a4b;stroke-width:1.5}
+.c-scene .sc-pan{fill:#f6d488;stroke:#c98a4b;stroke-width:1.3;stroke-linejoin:round}
+.c-scene .sc-flag{fill:rgba(255,250,241,.88);stroke:#cf7d9f;stroke-width:1.4;stroke-linejoin:round}
+.c-scene .sc-stream{fill:none;stroke:rgba(113,131,184,.85);stroke-width:2.2;stroke-linecap:round}
+.c-scene .sc-stream2{fill:none;stroke:rgba(217,138,174,.8);stroke-width:1.5;stroke-linecap:round}
+.c-scene .sc-chain2{fill:none;stroke:#8a5a3a;stroke-width:2.4;stroke-dasharray:5 3.4;stroke-linecap:round}
+.c-scene .sc-lock{fill:#f6d488;stroke:#c98a4b;stroke-width:1.4}
+.c-scene .sc-bolt{fill:#f6d488;stroke:#c98a4b;stroke-width:1.3;stroke-linejoin:round}
+.c-scene .sc-bigstar{fill:color-mix(in srgb,var(--accent,#6d4a7a) 78%,#47253d);
+  stroke:#c98a4b;stroke-width:1.2;stroke-linejoin:round}
+.c-scene .sc-drop{fill:rgba(190,205,240,.8);stroke:rgba(113,131,184,.8);stroke-width:1}
+.c-scene .sc-horn{fill:#f2c4d4;stroke:#c98a4b;stroke-width:1.4;stroke-linejoin:round}
+.c-scene .sc-bubble{fill:rgba(255,255,255,.55);stroke:rgba(113,131,184,.65);stroke-width:1}
+.c-scene .sc-wind{fill:none;stroke:rgba(150,140,200,.75);stroke-width:1.5;stroke-linecap:round}
 </style>
 </head>
 <body>
@@ -1310,89 +1377,348 @@ var PIP_LAYOUTS={
  9:[[28,21],[50,21],[72,21],[28,48],[72,48],[50,48],[28,75],[50,75],[72,75]],
  10:[[31,16],[69,16],[31,34],[69,34],[31,50],[69,50],[31,66],[69,66],[31,83],[69,83]]
 };
-/* 牌心场景：粉色细线描——放射光、星轨同心圆、云纹、波浪与莲，
-   主符号融进场景里，不再有居中的圆徽记。每张牌的星点位置由牌 id 决定。 */
+/* 牌心场景：粉色细线描。每张大阿卡纳有自己的专属画面（无人物），
+   小阿卡纳按花色分场景：权杖是山丘新芽、圣杯是水波莲花、
+   宝剑是云层风纹、星币是花园藤架。 */
+function scF(v){return (+v).toFixed(1)}
+function cloudAt(x,y,sc,flip){
+  return '<g transform="translate('+x+' '+y+') scale('+(flip?-sc:sc)+' '+sc+')">'
+    +'<path class="sc-cloud" d="M2 26a9 9 0 0 1 7-16 12 12 0 0 1 22-6 11 11 0 0 1 20 2 9 9 0 0 1 13 9 8 8 0 0 1-6 11Z"/>'
+    +'<path class="sc-cloud-in" d="M13 21a7 7 0 0 1 12-4M31 25a6 6 0 0 1 11-3"/>'
+    +'</g>';
+}
+function wavesAt(base,lotus){
+  function wave(b,phase){
+    var d="M0 "+b;
+    for(var x=8;x<=200;x+=8)d+=" L"+x+" "+scF(b+Math.sin(x/24*Math.PI*2+phase)*3);
+    return d;
+  }
+  var s='<path class="sc-sea" d="'+wave(base,0)+' L200 150 L0 150Z"/>';
+  var cols=["#cf7d9f","#c98a4b","#d98aae","#b9834a"];
+  for(var w=0;w<4;w++)
+    s+='<path class="sc-wave" stroke="'+cols[w]+'" opacity="'+(0.85-w*0.13).toFixed(2)
+      +'" d="'+wave(base+w*9,w*1.3)+'"/>';
+  if(lotus)
+    s+='<path class="sc-lotus" d="M100 '+(base+1)+'c-5.5 7-5.5 14 0 19 5.5-5 5.5-12 0-19Z"/>'
+      +'<path class="sc-lotus" d="M86.5 '+(base+7)+'c1.5 7.5 7 12.5 13.5 13-5.5.5-12-4.5-13.5-13Z"/>'
+      +'<path class="sc-lotus" d="M113.5 '+(base+7)+'c-1.5 7.5-7 12.5-13.5 13 5.5.5 12-4.5 13.5-13Z"/>';
+  return s;
+}
+function hillsAt(base){
+  return '<path class="sc-hill" d="M0 '+base+' Q45 '+(base-26)+' 95 '+base+' T200 '+(base-6)+' L200 150 L0 150Z"/>'
+    +'<path class="sc-hill-line" d="M0 '+(base+14)+' Q55 '+(base-6)+' 110 '+(base+12)+' T200 '+(base+6)+'"/>'
+    +'<path class="sc-hill-line" d="M0 '+(base+28)+' Q60 '+(base+10)+' 125 '+(base+26)+' T200 '+(base+20)+'"/>';
+}
+function flowerAt(x,y,r,cls){
+  var s="";
+  for(var i=0;i<5;i++){
+    var a=-Math.PI/2+i*Math.PI*2/5;
+    s+='<circle class="'+(cls||"sc-petal")+'" cx="'+scF(x+Math.cos(a)*r)+'" cy="'+scF(y+Math.sin(a)*r)+'" r="'+scF(r*0.78)+'"/>';
+  }
+  return s+'<circle class="sc-flower-c" cx="'+x+'" cy="'+y+'" r="'+scF(r*0.55)+'"/>';
+}
+function sunAt(cx,cy,r,rays){
+  var s="";
+  if(rays)for(var i=0;i<12;i++){
+    var a=i*Math.PI/6,long=i%2===0;
+    s+='<line class="sc-ray" opacity="'+(long?0.75:0.45)+'" x1="'+scF(cx+Math.cos(a)*(r+4))+'" y1="'+scF(cy+Math.sin(a)*(r+4))
+      +'" x2="'+scF(cx+Math.cos(a)*(r+(long?17:11)))+'" y2="'+scF(cy+Math.sin(a)*(r+(long?17:11)))+'"/>';
+  }
+  return s+'<circle class="sc-sun" cx="'+cx+'" cy="'+cy+'" r="'+r+'"/>'
+    +'<circle class="sc-sun-in" cx="'+cx+'" cy="'+cy+'" r="'+scF(r*0.62)+'"/>';
+}
+function crescentAt(cx,cy,r,flip){
+  var d=flip?-1:1;
+  return '<path class="sc-moon" d="M'+scF(cx+d*r*0.55)+' '+scF(cy-r)+' a'+r+' '+r+' 0 1 '+(flip?1:0)+' 0 '+scF(2*r)
+    +' a'+scF(r*0.8)+' '+scF(r*0.8)+' 0 1 '+(flip?0:1)+' 0 '+scF(-2*r)+'Z"/>';
+}
+function heartAt(cx,cy,s,cls){
+  return '<path class="'+(cls||"sc-heart")+'" d="M'+cx+' '+scF(cy+s*0.85)
+    +' C'+scF(cx-s*1.25)+' '+scF(cy+s*0.1)+' '+scF(cx-s*0.95)+' '+scF(cy-s*0.85)+' '+cx+' '+scF(cy-s*0.28)
+    +' C'+scF(cx+s*0.95)+' '+scF(cy-s*0.85)+' '+scF(cx+s*1.25)+' '+scF(cy+s*0.1)+' '+cx+' '+scF(cy+s*0.85)+'Z"/>';
+}
+function cupAt(x,y,s){
+  return '<g transform="translate('+x+' '+y+') scale('+s+')">'
+    +'<path class="sc-cup" d="M-13 -14h26c0 12-5 19-13 19S-13 -2-13-14Z"/>'
+    +'<path class="sc-l" d="M0 5v9M-9 19h18M-13-9h26"/></g>';
+}
+function swordAt(x,y,len,angle){
+  return '<g transform="translate('+x+' '+y+') rotate('+(angle||0)+')">'
+    +'<path class="sc-blade" d="M0 '+(-len)+' L4 '+(-len+12)+' V14 H-4 V'+(-len+12)+' Z"/>'
+    +'<path class="sc-l" d="M-13 16h26M0 16v9"/><circle class="sc-flower-c" cx="0" cy="29" r="3.4"/></g>';
+}
+function keyAt(x,y,angle){
+  return '<g transform="translate('+x+' '+y+') rotate('+(angle||0)+')">'
+    +'<circle class="sc-key" cx="0" cy="-14" r="8"/>'
+    +'<path class="sc-l" d="M0-6v30M0 16h9M0 24h7"/></g>';
+}
+function pillarAt(x,y,h,cls){
+  return '<g transform="translate('+x+' '+y+')">'
+    +'<rect class="'+(cls||"sc-pillar")+'" x="-9" y="0" width="18" height="'+h+'" rx="2"/>'
+    +'<path class="sc-l" d="M-12 0h24M-12 '+h+'h24M-4 6v'+(h-12)+'M4 6v'+(h-12)+'"/></g>';
+}
+function majorScene(idx,card){
+  var s="";
+  switch(idx){
+  case 0: /* 愚者：悬崖、白玫瑰、跃向远方的足迹弧线 */
+    s+=sunAt(168,30,13,true)
+      +'<path class="sc-cliff" d="M0 150 L0 96 L86 96 L118 150Z"/>'
+      +'<path class="sc-l2" d="M8 112h58M16 128h52"/>'
+      +'<path class="sc-dots" d="M92 84 Q128 52 158 66"/>'
+      +flowerAt(66,78,7)+'<path class="sc-l" d="M66 86v10M66 92q-8-2-10-9M66 94q8-2 10-9"/>'
+      +'<path class="sc-star" d="'+starPath(128,44,6)+'"/>'
+      +cloudAt(118,104,0.8,false);
+    break;
+  case 1: /* 魔术师：桌上四元素、头顶无限、斜举的权杖 */
+    s+='<text class="sc-main" x="100" y="30" dy=".36em" font-size="34">∞</text>'
+      +'<path class="sc-l" d="M128 66 L158 26"/><path class="sc-star" d="'+starPath(162,20,8)+'"/>'
+      +'<path class="sc-star-pink" d="'+starPath(140,38,4.5)+'"/>'
+      +'<path class="sc-table" d="M28 96h144M38 96v34M162 96v34M28 112h144"/>'
+      +'<text class="sc-pip" x="52" y="82" dy=".36em" font-size="24">♣</text>'
+      +'<text class="sc-pip" x="84" y="82" dy=".36em" font-size="24">♡</text>'
+      +'<text class="sc-pip" x="116" y="82" dy=".36em" font-size="24">†</text>'
+      +'<text class="sc-pip" x="148" y="82" dy=".36em" font-size="24">✪</text>'
+      +cloudAt(2,116,0.7,false)+cloudAt(198,116,0.7,true);
+    break;
+  case 2: /* 女祭司：黑白双柱、垂帘、月冠 */
+    s+=crescentAt(100,24,12,false)
+      +pillarAt(42,44,92,"sc-pillar-dark")+pillarAt(158,44,92,"sc-pillar")
+      +'<path class="sc-veil" d="M58 48 Q100 66 142 48 L142 128 Q100 112 58 128Z"/>'
+      +'<path class="sc-l2" d="M76 56v62M100 61v56M124 56v62"/>'
+      +'<path class="sc-star" d="'+starPath(100,88,7)+'"/>'
+      +'<path class="sc-l" d="M20 140h160"/>';
+    break;
+  case 3: /* 皇后：玫瑰花园、麦穗、心形盾 */
+    s+=hillsAt(112)
+      +heartAt(100,58,26)
+      +'<path class="sc-l" d="M100 34v-12M88 28q12-10 24 0"/>'
+      +flowerAt(44,66,9)+flowerAt(156,66,9)+flowerAt(30,104,7)+flowerAt(170,104,7)+flowerAt(100,124,8)
+      +'<path class="sc-l2" d="M44 76v22M156 76v22M64 128q-4-18 4-30M136 128q4-18-4-30"/>';
+    break;
+  case 4: /* 皇帝：城垛王座、羊角卷、棱角山 */
+    s+='<path class="sc-mtn" d="M0 132 L42 84 L74 118 L104 78 L140 118 L168 92 L200 132 L200 150 L0 150Z"/>'
+      +'<path class="sc-throne" d="M72 128 V52 h12 V38 h14 v14 h12 V38 h14 v14 h12 v76Z"/>'
+      +'<path class="sc-l" d="M72 84h56M86 128V96h28v32"/>'
+      +'<path class="sc-l" d="M62 62a10 10 0 1 1 10 10M138 62a10 10 0 1 0-10 10"/>'
+      +'<path class="sc-star" d="'+starPath(100,68,6)+'"/>';
+    break;
+  case 5: /* 教皇：三重冠、交叉双钥、拱窗 */
+    s+='<path class="sc-arch" d="M52 140 V64 a48 48 0 0 1 96 0 V140"/>'
+      +'<path class="sc-arch2" d="M64 140 V68 a36 36 0 0 1 72 0 V140"/>'
+      +'<path class="sc-crown" d="M78 58 L86 34 L100 50 L114 34 L122 58Z"/>'
+      +'<path class="sc-l" d="M76 66h48M80 74h40"/>'
+      +keyAt(84,104,24)+keyAt(116,104,-24)
+      +'<path class="sc-l" d="M36 140h128"/>';
+    break;
+  case 6: /* 恋人：双心相系、缎带结、暖阳 */
+    s+=sunAt(100,34,15,true)
+      +heartAt(76,86,24)+heartAt(124,86,24,"sc-heart2")
+      +'<path class="sc-l" d="M88 70 Q100 60 112 70"/>'
+      +'<path class="sc-bow" d="M100 118 C84 104 66 106 68 118 C70 129 86 128 100 120 C114 128 130 129 132 118 C134 106 116 104 100 118Z"/>'
+      +flowerAt(36,124,6)+flowerAt(164,124,6);
+    break;
+  case 7: /* 战车：星幕华盖、双轮、大道 */
+    s+='<path class="sc-canopy" d="M34 58 Q100 14 166 58 L156 66 Q100 32 44 66Z"/>'
+      +'<path class="sc-star" d="'+starPath(66,44,5)+'"/><path class="sc-star-pink" d="'+starPath(100,36,6)+'"/>'
+      +'<path class="sc-star" d="'+starPath(134,44,5)+'"/>'
+      +'<path class="sc-l" d="M44 66v34M156 66v34M44 100h112"/>'
+      +'<circle class="sc-wheel" cx="64" cy="118" r="17"/><circle class="sc-wheel" cx="136" cy="118" r="17"/>'
+      +'<path class="sc-l2" d="M64 101v34M47 118h34M136 101v34M119 118h34"/>'
+      +'<path class="sc-l" d="M14 142h172M84 142l8-10M116 142l-8-10"/>';
+    break;
+  case 8: /* 力量：花环、无限、柔软的爪印 */
+    s+='<circle class="sc-wreath" cx="100" cy="72" r="46"/>'
+      +'<circle class="sc-wreath2" cx="100" cy="72" r="38"/>'
+      +flowerAt(100,26,7)+flowerAt(60,44,6)+flowerAt(140,44,6)+flowerAt(58,102,6)+flowerAt(142,102,6)
+      +'<text class="sc-main" x="100" y="58" dy=".36em" font-size="30">∞</text>'
+      +'<ellipse class="sc-paw" cx="100" cy="96" rx="13" ry="10"/>'
+      +'<circle class="sc-paw" cx="82" cy="82" r="5"/><circle class="sc-paw" cx="94" cy="76" r="5.4"/>'
+      +'<circle class="sc-paw" cx="107" cy="76" r="5.4"/><circle class="sc-paw" cx="118" cy="82" r="5"/>'
+      +cloudAt(0,120,0.65,false)+cloudAt(200,120,0.65,true);
+    break;
+  case 9: /* 隐者：山巅提灯、之字小径、孤松 */
+    s+='<path class="sc-mtn" d="M18 150 L92 58 L128 102 L152 76 L196 150Z"/>'
+      +'<path class="sc-l2" d="M58 150 L96 116 L78 104 L112 78"/>'
+      +'<path class="sc-l" d="M128 30v14"/><rect class="sc-lantern" x="114" y="44" width="28" height="34" rx="7"/>'
+      +'<path class="sc-star" d="'+starPath(128,61,9)+'"/>'
+      +'<path class="sc-l" d="M128 78v8M118 44q10-8 20 0"/>'
+      +'<path class="sc-l" d="M44 128v-26M32 112l12-12 12 12M35 122l9-10 9 10"/>'
+      +crescentAt(36,30,10,false);
+    break;
+  case 10: /* 命运之轮：大轮、轮辐、四方符号 */
+    s+='<circle class="sc-wheel" cx="100" cy="74" r="50"/>'
+      +'<circle class="sc-wheel2" cx="100" cy="74" r="40"/>'
+      +'<path class="sc-l2" d="M100 24v100M50 74h100M65 39l70 70M135 39l-70 70"/>'
+      +'<circle class="sc-flower-c" cx="100" cy="74" r="9"/>'
+      +'<path class="sc-star" d="'+starPath(100,24,7)+'"/>'
+      +crescentAt(150,74,9,false)+sunAt(50,74,8,false)
+      +flowerAt(100,124,7)
+      +cloudAt(0,122,0.6,false)+cloudAt(200,122,0.6,true);
+    break;
+  case 11: /* 正义：天平与正立之剑、双柱 */
+    s+=pillarAt(30,52,84)+pillarAt(170,52,84)
+      +swordAt(100,66,44,0)
+      +'<path class="sc-l" d="M40 40h120M100 28v12"/>'
+      +'<path class="sc-l2" d="M40 40 L24 74M40 40 L56 74M160 40 L144 74M160 40 L176 74"/>'
+      +'<path class="sc-pan" d="M16 74a24 12 0 0 0 48 0Z"/><path class="sc-pan" d="M136 74a24 12 0 0 0 48 0Z"/>'
+      +'<circle class="sc-flower-c" cx="100" cy="24" r="5"/>'
+      +'<path class="sc-l" d="M18 140h164"/>';
+    break;
+  case 12: /* 倒吊人：T 形木架、倒悬的花、光晕 */
+    s+='<path class="sc-l" d="M34 34h132M100 34v30"/>'
+      +'<path class="sc-l2" d="M46 34q6 12 0 22M154 34q-6 12 0 22"/>'
+      +'<circle class="sc-wreath2" cx="100" cy="98" r="30"/>'
+      +'<path class="sc-l" d="M100 64v16"/>'
+      +flowerAt(100,94,10)
+      +'<path class="sc-l" d="M100 104v14M100 112q-10 0-13 9M100 112q10 0 13 9"/>'
+      +'<path class="sc-ray" opacity=".6" d="M62 78l-12-8M138 78l12-8M64 118l-13 5M136 118l13 5"/>'
+      +cloudAt(0,124,0.65,false)+cloudAt(200,124,0.65,true);
+    break;
+  case 13: /* 死神：白玫瑰旗、蝴蝶、初升的太阳 */
+    s+=sunAt(152,116,17,true)
+      +'<path class="sc-l" d="M56 140V26"/>'
+      +'<path class="sc-flag" d="M56 28 Q92 18 122 30 L122 66 Q90 54 56 64Z"/>'
+      +flowerAt(88,46,10)
+      +'<path class="sc-l2" d="M20 140 Q70 124 118 138 T200 134"/>'
+      +'<path class="sc-l" d="M150 44q-14-14-24-6-2 12 12 14M150 44q14-14 24-6 2 12-12 14M150 44v20"/>'
+      +'<path class="sc-star-pink" d="'+starPath(36,52,5)+'"/>';
+    break;
+  case 14: /* 节制：双杯倾注、虹彩水流、鸢尾 */
+    s+=cupAt(58,52,1.15)+cupAt(142,88,1.15)
+      +'<path class="sc-stream" d="M72 44 Q118 30 132 72"/>'
+      +'<path class="sc-stream2" d="M68 52 Q108 42 126 76"/>'
+      +'<path class="sc-star" d="'+starPath(100,34,6)+'"/>'
+      +wavesAt(122,false)
+      +'<path class="sc-l" d="M36 138v-30M36 116q-12-4-14-18M36 120q12-4 14-18"/>'
+      +flowerAt(36,100,6)
+      +'<path class="sc-l" d="M168 138v-24"/>'+flowerAt(168,106,6);
+    break;
+  case 15: /* 恶魔：被锁链系住的心、弯角 */
+    s+='<path class="sc-l" d="M58 40q-16-22-34-16 12 4 16 20M142 40q16-22 34-16-12 4-16 20"/>'
+      +heartAt(100,82,34,"sc-heart2")
+      +'<path class="sc-chain2" d="M30 108 Q100 84 170 108"/>'
+      +'<rect class="sc-lock" x="88" y="102" width="24" height="20" rx="4"/>'
+      +'<path class="sc-l" d="M93 102v-6a7 7 0 0 1 14 0v6"/><circle class="sc-flower-c" cx="100" cy="112" r="3.4"/>'
+      +'<path class="sc-star-pink" d="'+starPath(38,66,5)+'"/><path class="sc-star-pink" d="'+starPath(162,66,5)+'"/>'
+      +'<path class="sc-l2" d="M52 140h96"/>';
+    break;
+  case 16: /* 高塔：塔身、闪电、倾落的星 */
+    s+='<path class="sc-tower" d="M74 140 V58 h10 V44 h12 v12 h12 V44 h12 v14 h6 v82Z"/>'
+      +'<path class="sc-l" d="M74 86h52M92 140v-26a8 8 0 0 1 16 0v26"/>'
+      +'<circle class="sc-flower-c" cx="100" cy="70" r="5"/>'
+      +'<path class="sc-bolt" d="M138 8 L112 52 h16 L104 96 L146 42 h-17 L146 8Z"/>'
+      +'<path class="sc-star" d="'+starPath(46,52,6)+'"/><path class="sc-star-pink" d="'+starPath(58,84,5)+'"/>'
+      +'<path class="sc-star" d="'+starPath(160,96,5.5)+'"/>'
+      +'<path class="sc-l2" d="M40 66v14M164 112v12M52 104v10"/>'
+      +cloudAt(0,124,0.7,false)+cloudAt(200,124,0.7,true);
+    break;
+  case 17: /* 星星：大星、七小星、倾注的涟漪水面 */
+    s+='<path class="sc-bigstar" d="'+starPath(100,52,34)+'"/>'
+      +'<path class="sc-star" d="'+starPath(38,30,7)+'"/><path class="sc-star-pink" d="'+starPath(162,28,7)+'"/>'
+      +'<path class="sc-star-pink" d="'+starPath(26,66,5.5)+'"/><path class="sc-star" d="'+starPath(174,64,5.5)+'"/>'
+      +'<path class="sc-star" d="'+starPath(58,92,5)+'"/><path class="sc-star-pink" d="'+starPath(142,92,5)+'"/>'
+      +'<path class="sc-stream" d="M84 82 Q78 104 66 116M116 82 Q122 104 134 116"/>'
+      +wavesAt(120,true);
+    break;
+  case 18: /* 月亮：大弯月、双塔、小径与水洼 */
+    s+=crescentAt(100,44,30,false)
+      +'<path class="sc-star" d="'+starPath(52,30,6)+'"/><path class="sc-star-pink" d="'+starPath(152,36,5.5)+'"/>'
+      +'<path class="sc-tower2" d="M26 132 V78 h8 V66 h10 v12 h8 v54Z"/>'
+      +'<path class="sc-tower2" d="M148 132 V78 h8 V66 h10 v12 h8 v54Z"/>'
+      +'<path class="sc-l2" d="M70 150 L92 108 M130 150 L108 108"/>'
+      +'<path class="sc-l2" d="M82 132h36M88 120h24"/>'
+      +'<path class="sc-drop" d="M76 84q5 8 0 12-5-4 0-12M124 84q5 8 0 12-5-4 0-12M100 92q5 8 0 12-5-4 0-12"/>'
+      +hillsAt(132);
+    break;
+  case 19: /* 太阳：大日轮、向日葵、缎带 */
+    s+=sunAt(100,52,27,true)
+      +'<path class="sc-bow" d="M100 104 C82 90 62 92 64 104 C66 115 84 114 100 106 C116 114 134 115 136 104 C138 92 118 90 100 104Z"/>'
+      +hillsAt(122)
+      +flowerAt(40,112,9,"sc-petal-sun")+'<path class="sc-l" d="M40 122v18M40 132q-10-2-12-12"/>'
+      +flowerAt(160,112,9,"sc-petal-sun")+'<path class="sc-l" d="M160 122v18M160 132q10-2 12-12"/>'
+      +flowerAt(100,132,7,"sc-petal-sun");
+    break;
+  case 20: /* 审判：号角、旗帜、山峦与音符 */
+    s+='<path class="sc-l" d="M38 52 L118 34 L118 74 L38 62Z"/>'
+      +'<path class="sc-horn" d="M118 28 L152 16 V92 L118 80Z"/>'
+      +'<path class="sc-l" d="M152 16a38 38 0 0 1 0 76"/>'
+      +'<path class="sc-flag" d="M62 60 v44 M62 104 h40 v-30"/>'
+      +'<path class="sc-l" d="M82 80v18M74 88h16"/>'
+      +'<text class="sc-main" x="172" y="34" dy=".36em" font-size="24">♪</text>'
+      +'<text class="sc-main" x="30" y="30" dy=".36em" font-size="19">♪</text>'
+      +'<path class="sc-mtn" d="M0 150 L40 116 L76 138 L112 112 L150 136 L200 118 L200 150Z"/>';
+    break;
+  case 21: /* 世界：月桂花环、四方守护符号 */
+    s+='<ellipse class="sc-wreath" cx="100" cy="74" rx="42" ry="54"/>'
+      +'<ellipse class="sc-wreath2" cx="100" cy="74" rx="33" ry="45"/>'
+      +flowerAt(100,20,7)+flowerAt(62,44,6)+flowerAt(138,44,6)+flowerAt(62,106,6)+flowerAt(138,106,6)+flowerAt(100,128,7)
+      +'<path class="sc-bigstar" d="'+starPath(100,74,24)+'"/>'
+      +crescentAt(30,32,11,false)+sunAt(170,32,10,false)
+      +flowerAt(30,120,7)+'<path class="sc-star" d="'+starPath(170,120,8)+'"/>'
+      +'<path class="sc-bow" d="M100 140 C88 132 76 133 77 140 C78 146 90 146 100 141 C110 146 122 146 123 140 C124 133 112 132 100 140Z"/>';
+    break;
+  }
+  return s;
+}
+function minorGround(card,rank){
+  if(card.suit==="wands") /* 山丘与新芽 */
+    return hillsAt(114)
+      +'<path class="sc-l" d="M34 138v-16M34 128q-9-2-11-11M34 130q9-2 11-11"/>'
+      +'<path class="sc-l" d="M166 138v-16M166 128q-9-2-11-11M166 130q9-2 11-11"/>'
+      +flowerAt(100,134,6);
+  if(card.suit==="cups") /* 水波与莲 */
+    return wavesAt(116,true)
+      +'<circle class="sc-bubble" cx="34" cy="104" r="4"/><circle class="sc-bubble" cx="166" cy="98" r="5"/>'
+      +'<circle class="sc-bubble" cx="150" cy="112" r="3"/>';
+  if(card.suit==="swords") /* 云层与风纹 */
+    return cloudAt(-6,108,0.95,false)+cloudAt(206,108,0.95,true)+cloudAt(52,124,0.8,false)
+      +'<path class="sc-wind" d="M28 96q26-12 44 0M128 96q26-12 44 0"/>'
+      +'<path class="sc-wind" d="M56 138q22-10 40 0M110 140q22-10 40 0"/>';
+  /* pentacles 花园藤架 */
+  return hillsAt(120)
+    +'<path class="sc-l2" d="M26 140 V92 M174 140 V92 M26 104 Q100 84 174 104"/>'
+    +flowerAt(26,88,6)+flowerAt(174,88,6)+flowerAt(64,138,6)+flowerAt(136,138,6)+flowerAt(100,142,6);
+}
 function sceneHTML(card){
   var seed=0;
   for(var i=0;i<card.id.length;i++)seed=(seed*31+card.id.charCodeAt(i))>>>0;
   function rnd(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
   var rank=card.arcana==="minor"?parseInt(card.id.split("-")[1],10):-1;
-  var centered=card.arcana==="major"||rank===0||rank>=10;
-  var cx=100,cy=50,s="";
-  /* 放射光芒 */
-  var rayOp=centered?0.42:0.26;
-  for(var a=-178;a<=-2;a+=8){
-    var rad=a*Math.PI/180,long=((a/8)%2===0);
-    var r1=centered?46:30,r2=long?118:96;
-    s+='<line class="sc-ray" opacity="'+(long?rayOp:rayOp*0.55).toFixed(2)
-      +'" x1="'+(cx+Math.cos(rad)*r1).toFixed(1)+'" y1="'+(cy+Math.sin(rad)*r1).toFixed(1)
-      +'" x2="'+(cx+Math.cos(rad)*r2).toFixed(1)+'" y2="'+(cy+Math.sin(rad)*r2).toFixed(1)+'"/>';
-  }
-  /* 星轨同心圆与轨道小行星 */
-  if(centered){
-    s+='<circle class="sc-orbit-dot" cx="'+cx+'" cy="'+cy+'" r="43"/>'
-      +'<circle class="sc-orbit-dash" cx="'+cx+'" cy="'+cy+'" r="34"/>'
-      +'<circle class="sc-orbit" cx="'+cx+'" cy="'+cy+'" r="25"/>';
-    var pa=rnd()*Math.PI*2,pb=pa+2.4;
-    s+='<circle class="sc-planet" cx="'+(cx+Math.cos(pa)*34).toFixed(1)+'" cy="'+(cy+Math.sin(pa)*34).toFixed(1)+'" r="3"/>'
-      +'<circle class="sc-planet" cx="'+(cx+Math.cos(pb)*43).toFixed(1)+'" cy="'+(cy+Math.sin(pb)*43).toFixed(1)+'" r="2.2"/>';
-  }
-  /* 角落的弯月与星 */
-  s+='<path class="sc-moon" d="M30 8a11 11 0 1 0 0 22 8.8 8.8 0 1 1 0-22Z"/>'
-    +'<path class="sc-star" d="'+starPath(172,17,7)+'"/>'
-    +'<path class="sc-star-pink" d="'+starPath(158,34,4.4)+'"/>';
-  /* 散布的四角星 */
-  for(var k=0;k<8;k++){
-    var sx=10+rnd()*180,sy=8+rnd()*92;
-    if(Math.abs(sx-cx)<30&&Math.abs(sy-cy)<30)continue;
-    s+='<path class="'+(k%2?"sc-star-pink":"sc-star")+'" opacity="'+(0.55+rnd()*0.45).toFixed(2)
+  var s="";
+  /* 散布的四角星（每张位置不同，避开牌心） */
+  for(var k=0;k<7;k++){
+    var sx=10+rnd()*180,sy=8+rnd()*86;
+    if(Math.abs(sx-100)<34&&Math.abs(sy-62)<40)continue;
+    s+='<path class="'+(k%2?"sc-star-pink":"sc-star")+'" opacity="'+(0.5+rnd()*0.5).toFixed(2)
       +'" d="'+starPath(sx.toFixed(1),sy.toFixed(1),(2.6+rnd()*3).toFixed(1))+'"/>';
   }
-  /* 两侧层叠云纹 */
-  function cloud(x,y,sc,flip){
-    return '<g transform="translate('+x+' '+y+') scale('+(flip?-sc:sc)+' '+sc+')">'
-      +'<path class="sc-cloud" d="M2 26a9 9 0 0 1 7-16 12 12 0 0 1 22-6 11 11 0 0 1 20 2 9 9 0 0 1 13 9 8 8 0 0 1-6 11Z"/>'
-      +'<path class="sc-cloud-in" d="M13 21a7 7 0 0 1 12-4M31 25a6 6 0 0 1 11-3M46 15a4.5 4.5 0 1 1 4.5 4.5 3 3 0 1 0-3-3"/>'
-      +'</g>';
-  }
-  s+=cloud(0,72,1,false)+cloud(200,72,1,true)
-    +cloud(6,50,0.62,false)+cloud(194,50,0.62,true);
-  /* 底部波浪层 */
-  function wave(base,phase){
-    var d="M0 "+base;
-    for(var x=8;x<=200;x+=8)d+=" L"+x+" "+(base+Math.sin(x/24*Math.PI*2+phase)*3).toFixed(1);
-    return d;
-  }
-  s+='<path class="sc-sea" d="'+wave(116,0)+' L200 150 L0 150Z"/>';
-  var waveCols=["#cf7d9f","#c98a4b","#d98aae","#b9834a"];
-  for(var w=0;w<4;w++){
-    s+='<path class="sc-wave" stroke="'+waveCols[w]+'" opacity="'+(0.85-w*0.13).toFixed(2)
-      +'" d="'+wave(116+w*9,w*1.3)+'"/>';
-  }
-  /* 水面小莲 */
-  s+='<path class="sc-lotus" d="M100 117c-5.5 7-5.5 14 0 19 5.5-5 5.5-12 0-19Z"/>'
-    +'<path class="sc-lotus" d="M86.5 123c1.5 7.5 7 12.5 13.5 13-5.5.5-12-4.5-13.5-13Z"/>'
-    +'<path class="sc-lotus" d="M113.5 123c-1.5 7.5-7 12.5-13.5 13 5.5.5 12-4.5 13.5-13Z"/>';
-  /* 主符号 / 牌点 */
   if(card.arcana==="major"){
-    s+='<text class="sc-main" x="'+cx+'" y="'+cy+'" dy=".36em" font-size="41">'+esc(card.symbol)+'</text>'
-      +'<line class="sc-chain" x1="100" y1="94" x2="100" y2="106"/>'
-      +'<path class="sc-star" d="'+starPath(100,111,5.2)+'"/>';
-  }else if(rank>=10){ /* 宫廷牌：主符号 + 菱形等级牌 */
-    s+='<text class="sc-main" x="'+cx+'" y="44" dy=".36em" font-size="35">'+esc(card.symbol)+'</text>'
-      +'<path class="sc-seal" d="M100 76 115 91 100 106 85 91Z"/>'
-      +'<text class="sc-seal-t" x="100" y="91" dy=".36em" font-size="11.5">'+esc(card.roman)+'</text>';
+    var idx=parseInt(card.id.split("-")[1],10);
+    s+='<g transform="translate(100 76) scale(1.1) translate(-100 -76)">'+majorScene(idx,card)+'</g>';
+  }else if(rank===0){ /* 王牌：云中伸出的主符号 + 花色场景 */
+    s+=cloudAt(0,44,0.85,false)+cloudAt(200,44,0.85,true)
+      +'<circle class="sc-wreath2" cx="100" cy="56" r="34"/>'
+      +'<text class="sc-main" x="100" y="56" dy=".36em" font-size="44">'+esc(card.symbol)+'</text>'
+      +'<path class="sc-star" d="'+starPath(100,104,6)+'"/>'
+      +minorGround(card,rank);
+  }else if(rank>=10){ /* 宫廷牌：主符号 + 等级菱牌 + 花色场景 */
+    s+='<path class="sc-crown" d="M76 34 L86 14 L100 28 L114 14 L124 34Z"/>'
+      +'<text class="sc-main" x="100" y="62" dy=".36em" font-size="38">'+esc(card.symbol)+'</text>'
+      +'<path class="sc-seal" d="M100 82 116 98 100 114 84 98Z"/>'
+      +'<text class="sc-seal-t" x="100" y="98" dy=".36em" font-size="12">'+esc(card.roman)+'</text>'
+      +minorGround(card,rank);
   }else{
     var count=rank+1;
-    var size=count===1?41:count<=3?27:count<=6?23:20;
+    var size=count<=3?28:count<=6?24:21;
     s+=PIP_LAYOUTS[count].map(function(p){
-      var px=(p[0]*2).toFixed(0),py=(12+p[1]*0.98).toFixed(0);
-      return '<text class="'+(count===1?"sc-main":"sc-pip")+'" x="'+px+'" y="'+py
-        +'" dy=".36em" font-size="'+size+'">'+esc(card.symbol)+'</text>';
+      var px=(p[0]*2).toFixed(0),py=(10+p[1]*0.92).toFixed(0);
+      return '<text class="sc-pip" x="'+px+'" y="'+py+'" dy=".36em" font-size="'+size+'">'+esc(card.symbol)+'</text>';
     }).join("");
+    s+=minorGround(card,rank);
   }
   return '<svg class="c-scene" viewBox="0 0 200 150" aria-hidden="true" focusable="false">'+s+'</svg>';
 }
+
 function cardHTML(card,reversed,flipped,extra){
   var en=card.en.toUpperCase();
   var bannerSize=en.length<=10?8.4:en.length<=14?7.5:en.length<=17?6.7:en.length<=20?6:5.5;
@@ -1405,7 +1731,6 @@ function cardHTML(card,reversed,flipped,extra){
    +'<div class="c-roman">'+esc(card.roman)+'</div>'
    +sceneHTML(card)
    +'<div class="c-name">'+esc(card.name)+'</div>'
-   +'<div class="c-flourish" aria-hidden="true">✦</div>'
    +'<div class="c-kw">'+esc(reversed?card.kwRev:card.kwUp)+'</div>'
    +'<div class="c-banner" style="font-size:'+bannerSize+'cqw">'+esc(en)+'</div>'
    +'<div class="c-suit">'+esc(card.group)+'</div>'
