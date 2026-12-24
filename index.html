@@ -1023,10 +1023,155 @@ footer .script{color:var(--rose-deep)}
 .c-scene .sc-horn{fill:#f2c4d4;stroke:#c98a4b;stroke-width:1.4;stroke-linejoin:round}
 .c-scene .sc-bubble{fill:rgba(255,255,255,.55);stroke:rgba(113,131,184,.65);stroke-width:1}
 .c-scene .sc-wind{fill:none;stroke:rgba(150,140,200,.75);stroke-width:1.5;stroke-linecap:round}
+
+/* ===== 牌面精致化：满版插画窗、细密线描、雕花符号、繁复边框 ===== */
+.c-scene .sc-sky{fill:url(#lunaSky)}
+.c-scene .sc-glow{fill:url(#lunaGlow)}
+.c-scene .sc-rayfine{fill:none;stroke:#c98a4b;stroke-width:.55;stroke-linecap:round}
+.c-scene .sc-orbit2{fill:none;stroke:rgba(180,128,72,.48);stroke-width:.7;stroke-dasharray:3 3}
+.c-scene .sc-orbit3{fill:none;stroke:rgba(207,125,159,.55);stroke-width:1.05;stroke-dasharray:.1 4.2;stroke-linecap:round}
+.c-scene .sc-stipple{fill:none;stroke:rgba(190,120,155,.5);stroke-width:1.7;stroke-linecap:round}
+.c-scene .sc-stipple-g{fill:none;stroke:rgba(201,138,75,.55);stroke-width:1.5;stroke-linecap:round}
+.c-scene .sc-dhill{fill:rgba(216,190,232,.34);stroke:rgba(180,150,205,.42);stroke-width:.8;stroke-linejoin:round}
+.c-scene .sc-vine{fill:none;stroke:#8aa87a;stroke-width:1.1;stroke-linecap:round}
+.c-scene .sc-leaf{fill:#b5d2a4;stroke:#7a9a6d;stroke-width:.7;stroke-linejoin:round}
+.c-scene .sc-leaf-p{fill:#f2c4d4;stroke:#cf7d9f;stroke-width:.7;stroke-linejoin:round}
+.c-scene .sc-fall{fill:rgba(244,180,205,.82);stroke:rgba(207,125,159,.7);stroke-width:.6;stroke-linejoin:round}
+.c-scene .sc-archline{fill:none;stroke:#c98a4b;stroke-width:1.7}
+.c-scene .sc-archdash{fill:none;stroke:rgba(207,125,159,.8);stroke-width:.8;stroke-dasharray:3.5 2.8}
+.c-scene .sc-cloud-back{fill:rgba(246,205,224,.55);stroke:rgba(217,138,174,.6);stroke-width:.9;stroke-linejoin:round}
+.c-scene .sc-sea2{fill:url(#lunaSea)}
+.c-scene .sc-grass{fill:none;stroke:#8aa87a;stroke-width:.95;stroke-linecap:round}
+.c-scene .sc-foam{fill:none;stroke:rgba(255,255,255,.9);stroke-width:1.05;stroke-linecap:round}
+.c-scene .sc-ripple{fill:none;stroke:rgba(150,130,200,.55);stroke-width:.85}
+.c-scene .sc-pad{fill:rgba(168,198,154,.75);stroke:#7a9a6d;stroke-width:.9;stroke-linejoin:round}
+.c-scene .sc-stone{fill:rgba(230,214,228,.85);stroke:rgba(170,140,165,.8);stroke-width:.8}
+/* 雕花花色符号 */
+.c-scene .em-wood{fill:url(#lunaPink);stroke:#a85a3f;stroke-width:1.15;stroke-linejoin:round}
+.c-scene .em-band{fill:none;stroke:#c98a4b;stroke-width:1.5;stroke-linecap:round}
+.c-scene .em-gem{fill:#e58fb2;stroke:#c98a4b;stroke-width:.9}
+.c-scene .em-cup{fill:url(#lunaPink);stroke:#c98a4b;stroke-width:1.25;stroke-linejoin:round}
+.c-scene .em-rim{fill:#fffaf1;stroke:#c98a4b;stroke-width:1.1}
+.c-scene .em-liquid{fill:rgba(229,143,178,.75)}
+.c-scene .em-line{fill:none;stroke:#b9834a;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+.c-scene .em-star{fill:#c98a4b}
+.c-scene .em-blade{fill:url(#lunaBlade);stroke:color-mix(in srgb,var(--accent,#6d4a7a) 70%,#8a5a3a);stroke-width:1.15;stroke-linejoin:round}
+.c-scene .em-gold{fill:url(#lunaGold);stroke:#a87f4e;stroke-width:1.05;stroke-linejoin:round}
+.c-scene .em-grip{fill:#c98aa8;stroke:#8a5a3a;stroke-width:1}
+.c-scene .em-coin{fill:url(#lunaGold);stroke:#a87f4e;stroke-width:1.3}
+.c-scene .em-bead{fill:none;stroke:#fff3e2;stroke-width:1.6;stroke-dasharray:.1 3.4;stroke-linecap:round}
+.c-scene .em-ring{fill:none;stroke:#a87f4e;stroke-width:.95}
+.c-scene .em-penta{fill:rgba(248,205,224,.72);stroke:#a87f4e;stroke-width:1.15;stroke-linejoin:round}
+/* 牌框：菱格暗纹 + 更繁复的金线花藤角饰 + 纸面细纹 */
+.face-front{background:
+  repeating-linear-gradient(45deg,rgba(255,255,255,.13) 0 .4cqw,transparent .4cqw 4.6cqw),
+  repeating-linear-gradient(-45deg,rgba(255,255,255,.13) 0 .4cqw,transparent .4cqw 4.6cqw),
+  linear-gradient(115deg,transparent 32%,rgba(255,255,255,.22) 47%,transparent 62%),
+  linear-gradient(165deg,#f9d3e0,#f0abc4 48%,#e08fb0)}
+.front-frame{background:
+    radial-gradient(circle at 14% 10%,rgba(229,169,188,.34) 0 .5cqw,transparent .78cqw),
+    radial-gradient(circle at 88% 8%,rgba(201,138,75,.36) 0 .45cqw,transparent .72cqw),
+    radial-gradient(120% 90% at 50% 42%,transparent 56%,rgba(214,150,175,.24)),
+    radial-gradient(circle,rgba(214,150,175,.20) 1.1px,transparent 1.4px) 0 0/15px 15px,
+    repeating-linear-gradient(0deg,rgba(201,138,75,.045) 0 1px,transparent 1px 5px),
+    radial-gradient(circle at 50% 32%,color-mix(in srgb,var(--accent,#6d4a7a) 12%,#fffaf1),#fdf3e7 66%)}
+.corner{width:14.5cqw;height:14.5cqw;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M4 46V19Q4 4 19 4h25' fill='none' stroke='%23c98a4b' stroke-width='1.8'/%3E%3Cpath d='M9.5 46V20Q9.5 9.5 20 9.5h24' fill='none' stroke='%23e0a0ba' stroke-width='1.2'/%3E%3Cpath d='M15 46V23Q15 15 23 15h21' fill='none' stroke='%23c98a4b' stroke-width='.9' stroke-dasharray='2.6 2.2'/%3E%3Cpath d='M14 17c3-5.5 9.5-6.5 13-2.4-3 4.8-9.5 5.4-13 2.4Z' fill='%23f2c4d4' stroke='%23cf7d9f' stroke-width='.8'/%3E%3Cpath d='M17 14c-5.5 3-6.5 9.5-2.4 13 4.8-3 5.4-9.5 2.4-13Z' fill='%23b5d2a4' stroke='%237a9a6d' stroke-width='.8'/%3E%3Ccircle cx='9.5' cy='9.5' r='3.4' fill='%23efa9c4' stroke='%23c98a4b' stroke-width='1'/%3E%3Ccircle cx='9.5' cy='9.5' r='1.7' fill='%23f8cede'/%3E%3Ccircle cx='9.5' cy='9.5' r='.7' fill='%23c98a4b'/%3E%3Cpath d='M30 6.5l1.1 2.4 2.4 1.1-2.4 1.1L30 13.5l-1.1-2.4-2.4-1.1 2.4-1.1Z' fill='%23c98a4b'/%3E%3Cpath d='M6.5 30l1.1 2.4 2.4 1.1-2.4 1.1L6.5 37.5l-1.1-2.4-2.4-1.1 2.4-1.1Z' fill='%23df9fb8'/%3E%3C/svg%3E") center/contain no-repeat}
+.c-name{text-shadow:0 .45cqw 0 rgba(246,211,223,.9)}
+.c-banner{background:
+  radial-gradient(circle,rgba(201,138,75,.28) 1px,transparent 1.3px) 0 0/11px 11px,
+  linear-gradient(180deg,#fffaf0,#f9e3cf)}
+.crest-ring{box-shadow:0 .5cqw 1.6cqw rgba(140,70,100,.35),inset 0 0 0 .45cqw rgba(255,255,255,.8),inset 0 0 0 .95cqw rgba(201,138,75,.35)}
+.face-back{background:
+  linear-gradient(115deg,transparent 34%,rgba(255,255,255,.18) 48%,transparent 62%),
+  repeating-linear-gradient(45deg,rgba(255,240,220,.13) 0 .4cqw,transparent .4cqw 4.4cqw),
+  repeating-linear-gradient(-45deg,rgba(255,240,220,.13) 0 .4cqw,transparent .4cqw 4.4cqw),
+  radial-gradient(circle,rgba(255,244,230,.4) 1.2px,transparent 1.5px) 0 0/19px 19px,
+  radial-gradient(circle at 50% 38%,#f6c2d4,#e58fb2 56%,#c96f9a)}
+.back-celestial{width:58cqw}
+
+/* ===== 排线做扎实：铜版/钢笔式细密排线，疏密有节奏、方向成体系 ===== */
+.c-scene{width:112%;margin:.5cqw -6% 0}
+.c-scene .h-pink{fill:url(#hatchPink)}
+.c-scene .h-gold{fill:url(#hatchGold)}
+.c-scene .h-dense{fill:url(#hatchDense)}
+.c-scene .h-cross{fill:url(#hatchCross)}
+.c-scene .h-lav{fill:url(#hatchLav)}
+.c-scene .h-sage{fill:url(#hatchSage)}
+.c-scene .h-mauve{fill:url(#hatchMauve)}
+.c-scene .sc-contour{fill:none;stroke:#cf7d9f;stroke-width:.6}
+.c-scene .sc-contour-g{fill:none;stroke:#c98a4b;stroke-width:.55}
+.c-scene .sc-hatchline{fill:none;stroke:#c4749a;stroke-width:.62;stroke-linecap:round}
+.c-scene .sc-hatchline-g{fill:none;stroke:#b9834a;stroke-width:.58;stroke-linecap:round}
+.c-scene .sc-hatchline-l{fill:none;stroke:#9a86c4;stroke-width:.6;stroke-linecap:round}
+/* 建筑/山体/帷幕等大面改排线填充，不再是平涂空面 */
+.c-scene .sc-mtn{fill:url(#hatchLav)}
+.c-scene .sc-cliff{fill:url(#hatchMauve)}
+.c-scene .sc-throne,.c-scene .sc-tower,.c-scene .sc-tower2{fill:url(#hatchPink)}
+.c-scene .sc-pillar{fill:url(#hatchGold)}
+.c-scene .sc-canopy{fill:url(#hatchPink)}
+.c-scene .sc-veil{fill:url(#hatchPink)}
+.c-scene .sc-flag{fill:url(#hatchPink)}
+.c-scene .sc-horn{fill:url(#hatchGold)}
+.c-scene .sc-cloud{fill:rgba(255,252,248,.78)}
+.c-scene .sc-bigstar{fill:color-mix(in srgb,var(--accent,#6d4a7a) 42%,#b84a7a)}
+.c-scene .sc-main{fill:color-mix(in srgb,var(--accent,#6d4a7a) 55%,#8a3a5e)}
+.c-scene .sc-heart{fill:url(#hatchPink)}
+.c-scene .sc-heart2{fill:url(#hatchDense)}
+.c-scene .sc-lantern{fill:url(#hatchGold)}
+.c-scene .sc-pan{fill:url(#hatchGold)}
+.c-scene .sc-crown{fill:url(#hatchGold)}
+.c-scene .sc-bow{fill:url(#hatchPink)}
+.c-scene .sc-lock{fill:url(#hatchGold)}
+.c-scene .sc-bolt{fill:url(#hatchGold)}
+/* 粉金外框与牌背：细密斜排线，像刻出来的纸面 */
+.face-front{background:
+  repeating-linear-gradient(38deg,rgba(160,70,105,.16) 0 1px,transparent 1px 3.4px),
+  repeating-linear-gradient(-38deg,rgba(255,255,255,.20) 0 1px,transparent 1px 4.6px),
+  linear-gradient(115deg,transparent 32%,rgba(255,255,255,.20) 47%,transparent 62%),
+  linear-gradient(165deg,#f9d3e0,#f0abc4 48%,#e08fb0)}
+.face-back{background:
+  repeating-linear-gradient(38deg,rgba(150,60,100,.18) 0 1px,transparent 1px 3.4px),
+  repeating-linear-gradient(-38deg,rgba(255,240,220,.22) 0 1px,transparent 1px 4.6px),
+  radial-gradient(circle,rgba(255,244,230,.4) 1.2px,transparent 1.5px) 0 0/19px 19px,
+  radial-gradient(circle at 50% 38%,#f6c2d4,#e58fb2 56%,#c96f9a)}
+.c-banner{background:
+  repeating-linear-gradient(38deg,rgba(201,138,75,.14) 0 1px,transparent 1px 3.2px),
+  linear-gradient(180deg,#fffaf0,#f9e3cf)}
 </style>
 </head>
 <body>
 <canvas id="fx" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="lunaSky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff8ec"/><stop offset=".42" stop-color="#fce3ee"/>
+<stop offset=".76" stop-color="#f6c2d8"/><stop offset="1" stop-color="#eda9c6"/></linearGradient>
+<radialGradient id="lunaGlow" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#fffdf4" stop-opacity=".95"/>
+<stop offset=".55" stop-color="#fbe3ee" stop-opacity=".55"/>
+<stop offset="1" stop-color="#f8cede" stop-opacity="0"/></radialGradient>
+<linearGradient id="lunaGold" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f6d488"/><stop offset=".55" stop-color="#e0aa5e"/>
+<stop offset="1" stop-color="#c98a4b"/></linearGradient>
+<linearGradient id="lunaPink" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff3f7"/><stop offset=".5" stop-color="#f6c2d4"/>
+<stop offset="1" stop-color="#e58fb2"/></linearGradient>
+<linearGradient id="lunaSea" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f6c2d4" stop-opacity=".28"/>
+<stop offset="1" stop-color="#d98bb0" stop-opacity=".5"/></linearGradient>
+<linearGradient id="lunaBlade" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#ece5f4"/>
+<stop offset="1" stop-color="#c4b4d6"/></linearGradient>
+<clipPath id="lunaArch"><path d="M10 144 L10 64 Q10 8 100 8 Q190 8 190 64 L190 144 Q100 136 10 144Z"/></clipPath>
+<pattern id="hatchPink" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="3" stroke="#cf7d9f" stroke-width=".7"/></pattern>
+<pattern id="hatchGold" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#b9834a" stroke-width=".65"/></pattern>
+<pattern id="hatchDense" width="2.1" height="2.1" patternUnits="userSpaceOnUse" patternTransform="rotate(52)"><line x1="0" y1="0" x2="0" y2="2.1" stroke="#c05a84" stroke-width=".6"/></pattern>
+<pattern id="hatchCross" width="3.4" height="3.4" patternUnits="userSpaceOnUse"><path d="M0 3.4L3.4 0M0 0L3.4 3.4" stroke="#c4749a" stroke-width=".55" fill="none"/></pattern>
+<pattern id="hatchLav" width="2.8" height="2.8" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)"><line x1="0" y1="0" x2="0" y2="2.8" stroke="#9a86c4" stroke-width=".65"/></pattern>
+<pattern id="hatchSage" width="2.9" height="2.9" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><line x1="0" y1="0" x2="0" y2="2.9" stroke="#7a9a6d" stroke-width=".65"/></pattern>
+<pattern id="hatchMauve" width="2.6" height="2.6" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="2.6" y2="0" stroke="#a86a8a" stroke-width=".6"/></pattern>
+</defs></svg>
+
 <div class="wrap">
 
   <header class="topbar">
@@ -1310,9 +1455,11 @@ function firstKw(kw){return kw.split("·")[0].trim()}
 /* ================= 牌面渲染（小樱牌式粉金框与缎带横幅，纯符号无人物） ================= */
 function wingSVG(cls){
   return '<svg class="wing '+cls+'" viewBox="0 0 64 36" aria-hidden="true" focusable="false">'
-   +'<path d="M63 6C48 2 30 6 16 16L6 24c8-1 14 0 19 3-7 2-14 5-20 8 17 1 39-5 51-17 4-4 6-8 7-12Z" fill="currentColor"/>'
-   +'<path d="M60 12C47 9 32 13 20 21l-8 6c7 0 13 1 17 3-6 2-12 4-17 6 15 0 34-6 44-16 2-2 3-5 4-8Z" fill="rgba(255,248,238,.38)"/>'
-   +'<path d="M57 9C44 7 30 11 20 19M52 17c-12 0-24 4-32 10M45 24c-9 1-18 4-25 8" fill="none" stroke="rgba(180,128,72,.6)" stroke-width="1.5" stroke-linecap="round"/>'
+   +'<path d="M63 6C48 2 30 6 16 16L6 24c8-1 14 0 19 3-7 2-14 5-20 8 17 1 39-5 51-17 4-4 6-8 7-12Z" fill="currentColor" stroke="rgba(180,128,72,.65)" stroke-width="1.1"/>'
+   +'<path d="M60 12C47 9 32 13 20 21l-8 6c7 0 13 1 17 3-6 2-12 4-17 6 15 0 34-6 44-16 2-2 3-5 4-8Z" fill="rgba(255,248,238,.42)"/>'
+   +'<path d="M57 9C44 7 30 11 20 19M52 17c-12 0-24 4-32 10M45 24c-9 1-18 4-25 8" fill="none" stroke="rgba(180,128,72,.65)" stroke-width="1.4" stroke-linecap="round"/>'
+   +'<path d="M54 13q-3 4-8 5M46 17q-3 4-8 5M38 21q-3 3-7 4M58 8q-2 4-6 6" fill="none" stroke="rgba(255,248,238,.75)" stroke-width="1.2" stroke-linecap="round"/>'
+   +'<path d="M50 26q-4 3-9 3M41 29q-4 2-8 2" fill="none" stroke="rgba(180,128,72,.5)" stroke-width="1.1" stroke-linecap="round"/>'
    +'</svg>';
 }
 function cornersHTML(){
@@ -1331,8 +1478,8 @@ function starPath(cx,cy,r){
 }
 function backFaceHTML(){
   var rays="";
-  for(var i=0;i<16;i++){
-    var a=i*Math.PI/8, r1=19, r2=i%2?26:31;
+  for(var i=0;i<24;i++){
+    var a=i*Math.PI/12, r1=19, r2=i%3===0?32:(i%2?25:29);
     rays+='<line class="bc-line bc-gold" x1="'+(60+Math.cos(a)*r1).toFixed(1)+'" y1="'+(74+Math.sin(a)*r1).toFixed(1)
       +'" x2="'+(60+Math.cos(a)*r2).toFixed(1)+'" y2="'+(74+Math.sin(a)*r2).toFixed(1)+'"/>';
   }
@@ -1356,6 +1503,13 @@ function backFaceHTML(){
    +'<path class="bc-star" d="'+starPath(60,118,7)+'"/>'
    +'<circle class="bc-pink" cx="60" cy="133" r="4"/>'
    +'<path class="bc-fill" d="M52 143a9 9 0 0 0 16 0 7.2 7.2 0 0 1-16 0Z"/>'
+   +'<ellipse class="bc-line" cx="60" cy="74" rx="42" ry="30" transform="rotate(-14 60 74)" stroke-dasharray="3 3.4" opacity=".65"/>'
+   +'<ellipse class="bc-line bc-gold" cx="60" cy="74" rx="34" ry="44" transform="rotate(10 60 74)" stroke-dasharray=".1 4.4" opacity=".8"/>'
+   +'<path class="bc-star" d="'+starPath(42,44,4)+'"/><path class="bc-star" d="'+starPath(78,44,4)+'"/>'
+   +'<path class="bc-star" d="'+starPath(38,108,4.5)+'"/><path class="bc-star" d="'+starPath(82,108,4.5)+'"/>'
+   +'<circle class="bc-pink" cx="42" cy="88" r="3"/><circle class="bc-pink" cx="78" cy="88" r="3"/>'
+   +'<path class="bc-chain" d="M12 40v72M108 40v72"/>'
+   +'<path class="bc-star" d="'+starPath(12,80,4.5)+'"/><path class="bc-star" d="'+starPath(108,80,4.5)+'"/>'
    +'</svg>';
   return '<div class="face face-back"><div class="back-frame">'+cornersHTML()
    +'<span class="back-phases top" aria-hidden="true">☾ ○ ☽</span>'
@@ -1383,79 +1537,301 @@ var PIP_LAYOUTS={
 function scF(v){return (+v).toFixed(1)}
 function cloudAt(x,y,sc,flip){
   return '<g transform="translate('+x+' '+y+') scale('+(flip?-sc:sc)+' '+sc+')">'
+    +'<path class="sc-cloud-back" d="M10 30a10 10 0 0 1 8-18 13 13 0 0 1 24-6 12 12 0 0 1 21 3 10 10 0 0 1 13 10 9 9 0 0 1-7 11Z"/>'
     +'<path class="sc-cloud" d="M2 26a9 9 0 0 1 7-16 12 12 0 0 1 22-6 11 11 0 0 1 20 2 9 9 0 0 1 13 9 8 8 0 0 1-6 11Z"/>'
-    +'<path class="sc-cloud-in" d="M13 21a7 7 0 0 1 12-4M31 25a6 6 0 0 1 11-3"/>'
+    +'<path class="h-pink" opacity=".55" d="M4 24a9 9 0 0 0 6 3.4h46a8 8 0 0 0 6.6-8.6Q44 25 30 24.6Q14 24.4 4 24Z"/>'
+    +'<path class="sc-cloud-in" d="M13 21a7 7 0 0 1 12-4M31 25a6 6 0 0 1 11-3M44 19a5.5 5.5 0 0 1 10-2M10 24.6a6 6 0 0 1 10-3.4M40 22.6a5 5 0 0 1 9-2.6"/>'
+    +'<path class="sc-cloud-in" d="M18 16a4.5 4.5 0 1 1 4.5 4.5M38 12a4 4 0 1 1 4 4"/>'
+    +'<path class="sc-chain" d="M22 30v7M40 30v10M54 28v6"/>'
+    +'<circle class="sc-planet" cx="22" cy="40" r="1.8"/><circle class="sc-planet" cx="40" cy="43" r="2.1"/><circle class="sc-planet" cx="54" cy="37" r="1.6"/>'
     +'</g>';
 }
 function wavesAt(base,lotus){
-  function wave(b,phase){
+  function wave(b,phase,amp){
     var d="M0 "+b;
-    for(var x=8;x<=200;x+=8)d+=" L"+x+" "+scF(b+Math.sin(x/24*Math.PI*2+phase)*3);
+    for(var x=6;x<=200;x+=6)d+=" L"+x+" "+scF(b+Math.sin(x/22*Math.PI*2+phase)*(amp||3));
     return d;
   }
-  var s='<path class="sc-sea" d="'+wave(base,0)+' L200 150 L0 150Z"/>';
-  var cols=["#cf7d9f","#c98a4b","#d98aae","#b9834a"];
-  for(var w=0;w<4;w++)
-    s+='<path class="sc-wave" stroke="'+cols[w]+'" opacity="'+(0.85-w*0.13).toFixed(2)
-      +'" d="'+wave(base+w*9,w*1.3)+'"/>';
+  var s='<path class="sc-sea2" d="'+wave(base,0)+' L200 150 L0 150Z"/>'
+    +'<path class="h-lav" opacity=".4" d="'+wave(base+4,0.6)+' L200 150 L0 150Z"/>';
+  var cols=["#cf7d9f","#c98a4b","#d98aae","#b9834a","#cf7d9f","#d98aae"];
+  for(var w=0;w<8;w++)
+    s+='<path class="sc-wave" stroke="'+cols[w]+'" opacity="'+(0.88-w*0.1).toFixed(2)
+      +'" d="'+wave(base+w*4.9,w*1.25,2.7-w*0.2)+'"/>';
+  var foam="M2 "+(base+3);
+  for(var fx=2;fx<198;fx+=14)foam+=" a7 4.6 0 0 1 14 0";
+  s+='<path class="sc-foam" opacity=".75" d="'+foam+'"/>';
+  s+='<ellipse class="sc-ripple" cx="42" cy="'+(base+17)+'" rx="17" ry="3.6"/>'
+    +'<ellipse class="sc-ripple" cx="42" cy="'+(base+17)+'" rx="9" ry="2"/>'
+    +'<ellipse class="sc-ripple" cx="160" cy="'+(base+23)+'" rx="15" ry="3.2"/>'
+    +'<ellipse class="sc-ripple" cx="160" cy="'+(base+23)+'" rx="8" ry="1.8"/>';
   if(lotus)
-    s+='<path class="sc-lotus" d="M100 '+(base+1)+'c-5.5 7-5.5 14 0 19 5.5-5 5.5-12 0-19Z"/>'
-      +'<path class="sc-lotus" d="M86.5 '+(base+7)+'c1.5 7.5 7 12.5 13.5 13-5.5.5-12-4.5-13.5-13Z"/>'
-      +'<path class="sc-lotus" d="M113.5 '+(base+7)+'c-1.5 7.5-7 12.5-13.5 13 5.5.5 12-4.5 13.5-13Z"/>';
+    s+='<path class="sc-pad" d="M64 '+(base+20)+'a13 5 0 1 0 26 0l-13 2Z"/>'
+      +'<path class="sc-pad" d="M116 '+(base+26)+'a11 4.4 0 1 0 22 0l-11 2Z"/>'
+      +'<path class="sc-lotus" d="M100 '+(base-2)+'c-6.5 8-6.5 16 0 22 6.5-6 6.5-14 0-22Z"/>'
+      +'<path class="sc-lotus" d="M100 '+(base+3)+'c-3.4 5-3.4 10 0 14 3.4-4 3.4-9 0-14Z"/>'
+      +'<path class="sc-lotus" d="M84 '+(base+5)+'c1.6 8.6 8 14.4 16 15-6.4.6-14-5-16-15Z"/>'
+      +'<path class="sc-lotus" d="M116 '+(base+5)+'c-1.6 8.6-8 14.4-16 15 6.4.6 14-5 16-15Z"/>'
+      +'<path class="sc-lotus" d="M70 '+(base+9)+'c-4 5-4 10 0 14 4-4 4-9 0-14Z"/>'
+      +'<path class="sc-lotus" d="M132 '+(base+13)+'c-3.4 4.4-3.4 8.6 0 12 3.4-3.4 3.4-7.6 0-12Z"/>';
   return s;
 }
+function grassAt(x,y,sc){
+  return '<path class="sc-grass" d="M'+x+' '+y+'q'+scF(-3*sc)+' '+scF(-8*sc)+' '+scF(-6*sc)+' '+scF(-11*sc)
+    +'M'+x+' '+y+'q0 '+scF(-9*sc)+' '+scF(1.5*sc)+' '+scF(-13*sc)
+    +'M'+x+' '+y+'q'+scF(3.5*sc)+' '+scF(-7*sc)+' '+scF(7*sc)+' '+scF(-10*sc)+'"/>';
+}
 function hillsAt(base){
-  return '<path class="sc-hill" d="M0 '+base+' Q45 '+(base-26)+' 95 '+base+' T200 '+(base-6)+' L200 150 L0 150Z"/>'
-    +'<path class="sc-hill-line" d="M0 '+(base+14)+' Q55 '+(base-6)+' 110 '+(base+12)+' T200 '+(base+6)+'"/>'
-    +'<path class="sc-hill-line" d="M0 '+(base+28)+' Q60 '+(base+10)+' 125 '+(base+26)+' T200 '+(base+20)+'"/>';
+  var s='<path class="sc-dhill" d="M0 '+(base-6)+' Q40 '+(base-34)+' 88 '+(base-12)+' T200 '+(base-18)+' L200 150 L0 150Z"/>'
+    +'<path class="h-lav" opacity=".45" d="M0 '+(base-6)+' Q40 '+(base-34)+' 88 '+(base-12)+' T200 '+(base-18)+' L200 150 L0 150Z"/>'
+    +'<path class="sc-hill" d="M0 '+base+' Q45 '+(base-26)+' 95 '+base+' T200 '+(base-6)+' L200 150 L0 150Z"/>'
+    +'<path class="h-sage" opacity=".42" d="M0 '+base+' Q45 '+(base-26)+' 95 '+base+' T200 '+(base-6)+' L200 150 L0 150Z"/>';
+  for(var i=0;i<7;i++)
+    s+='<path class="sc-hill-line" opacity="'+(0.9-i*0.11).toFixed(2)+'" d="M0 '+(base+7+i*6.2)
+      +' Q55 '+(base-13+i*6.2)+' 110 '+(base+5+i*6.2)+' T200 '+(base-1+i*6.2)+'"/>';
+  s+=grassAt(30,base+24,1)+grassAt(66,base+30,0.85)+grassAt(140,base+27,1)+grassAt(174,base+22,0.85)
+    +'<path class="sc-stipple-g" d="M48 '+(base+18)+'l.01 0M88 '+(base+24)+'l.01 0M122 '+(base+19)+'l.01 0M158 '+(base+31)+'l.01 0M24 '+(base+34)+'l.01 0M186 '+(base+33)+'l.01 0"/>';
+  return s;
 }
 function flowerAt(x,y,r,cls){
-  var s="";
-  for(var i=0;i<5;i++){
-    var a=-Math.PI/2+i*Math.PI*2/5;
-    s+='<circle class="'+(cls||"sc-petal")+'" cx="'+scF(x+Math.cos(a)*r)+'" cy="'+scF(y+Math.sin(a)*r)+'" r="'+scF(r*0.78)+'"/>';
+  var outer=cls||"sc-petal";
+  var inner=outer==="sc-petal-sun"?"sc-petal":(outer==="sc-petal-w"?"sc-petal":"sc-petal-w");
+  var s='<g transform="translate('+x+' '+y+')">';
+  for(var i=0;i<5;i++)
+    s+='<path class="'+outer+'" transform="rotate('+(i*72)+')" d="M0 0 Q'+scF(r*0.58)+' '+scF(-r*0.72)+' 0 '+scF(-r*1.6)
+      +' Q'+scF(-r*0.58)+' '+scF(-r*0.72)+' 0 0Z"/>';
+  for(var v=0;v<5;v++)
+    s+='<path class="sc-hatchline" opacity=".55" transform="rotate('+(v*72)+')" d="M0 '+scF(-r*0.3)+'V'+scF(-r*1.42)+'"/>';
+  for(var j=0;j<5;j++)
+    s+='<path class="'+inner+'" opacity=".92" transform="rotate('+(36+j*72)+')" d="M0 0 Q'+scF(r*0.4)+' '+scF(-r*0.5)+' 0 '+scF(-r*1.08)
+      +' Q'+scF(-r*0.4)+' '+scF(-r*0.5)+' 0 0Z"/>';
+  s+='<circle class="sc-flower-c" cx="0" cy="0" r="'+scF(r*0.52)+'"/>';
+  var dots="";
+  for(var k=0;k<6;k++){
+    var a=k*Math.PI/3;
+    dots+="M"+scF(Math.cos(a)*r*0.3)+" "+scF(Math.sin(a)*r*0.3)+"l.01 0";
   }
-  return s+'<circle class="sc-flower-c" cx="'+x+'" cy="'+y+'" r="'+scF(r*0.55)+'"/>';
+  return s+'<path class="sc-stipple-g" stroke-width="'+scF(Math.max(1.1,r*0.22))+'" d="'+dots+'"/></g>';
 }
 function sunAt(cx,cy,r,rays){
   var s="";
-  if(rays)for(var i=0;i<12;i++){
-    var a=i*Math.PI/6,long=i%2===0;
-    s+='<line class="sc-ray" opacity="'+(long?0.75:0.45)+'" x1="'+scF(cx+Math.cos(a)*(r+4))+'" y1="'+scF(cy+Math.sin(a)*(r+4))
-      +'" x2="'+scF(cx+Math.cos(a)*(r+(long?17:11)))+'" y2="'+scF(cy+Math.sin(a)*(r+(long?17:11)))+'"/>';
+  if(rays)for(var i=0;i<16;i++){
+    var a=i*Math.PI/8,long=i%2===0;
+    s+='<line class="sc-ray" opacity="'+(long?0.8:0.45)+'" x1="'+scF(cx+Math.cos(a)*(r+4.5))+'" y1="'+scF(cy+Math.sin(a)*(r+4.5))
+      +'" x2="'+scF(cx+Math.cos(a)*(r+(long?19:12)))+'" y2="'+scF(cy+Math.sin(a)*(r+(long?19:12)))+'"/>';
   }
-  return s+'<circle class="sc-sun" cx="'+cx+'" cy="'+cy+'" r="'+r+'"/>'
-    +'<circle class="sc-sun-in" cx="'+cx+'" cy="'+cy+'" r="'+scF(r*0.62)+'"/>';
+  var ticks="";
+  for(var ti=0;ti<24;ti++){
+    var ta=ti*Math.PI/12;
+    ticks+="M"+scF(cx+Math.cos(ta)*r*0.84)+" "+scF(cy+Math.sin(ta)*r*0.84)
+      +"L"+scF(cx+Math.cos(ta)*r*0.97)+" "+scF(cy+Math.sin(ta)*r*0.97);
+  }
+  s+='<circle class="sc-sun" cx="'+cx+'" cy="'+cy+'" r="'+r+'"/>'
+    +'<path class="sc-hatchline-g" d="'+ticks+'"/>'
+    +'<circle class="sc-sun-in" cx="'+cx+'" cy="'+cy+'" r="'+scF(r*0.78)+'" stroke-dasharray="2.6 2.6"/>'
+    +'<circle class="sc-sun-in" cx="'+cx+'" cy="'+cy+'" r="'+scF(r*0.58)+'"/>';
+  if(r>=12)s+='<path class="sc-star" d="'+starPath(cx,cy,r*0.34)+'"/>';
+  else s+='<circle class="sc-flower-c" cx="'+cx+'" cy="'+cy+'" r="'+scF(r*0.24)+'"/>';
+  return s;
 }
 function crescentAt(cx,cy,r,flip){
   var d=flip?-1:1;
   return '<path class="sc-moon" d="M'+scF(cx+d*r*0.55)+' '+scF(cy-r)+' a'+r+' '+r+' 0 1 '+(flip?1:0)+' 0 '+scF(2*r)
-    +' a'+scF(r*0.8)+' '+scF(r*0.8)+' 0 1 '+(flip?0:1)+' 0 '+scF(-2*r)+'Z"/>';
+    +' a'+scF(r*0.8)+' '+scF(r*0.8)+' 0 1 '+(flip?0:1)+' 0 '+scF(-2*r)+'Z"/>'
+    +'<path class="sc-l2" opacity=".8" d="M'+scF(cx+d*r*0.42)+' '+scF(cy-r*0.78)+' a'+scF(r*0.8)+' '+scF(r*0.8)
+    +' 0 1 '+(flip?1:0)+' 0 '+scF(r*1.56)+'"/>'
+    +'<path class="sc-hatchline" opacity=".75" d="M'+scF(cx+d*r*0.3)+' '+scF(cy-r*0.62)+' a'+scF(r*0.64)+' '+scF(r*0.64)
+    +' 0 1 '+(flip?1:0)+' 0 '+scF(r*1.24)+'M'+scF(cx+d*r*0.18)+' '+scF(cy-r*0.44)+' a'+scF(r*0.46)+' '+scF(r*0.46)
+    +' 0 1 '+(flip?1:0)+' 0 '+scF(r*0.88)+'M'+scF(cx+d*r*0.08)+' '+scF(cy-r*0.26)+' a'+scF(r*0.3)+' '+scF(r*0.3)
+    +' 0 1 '+(flip?1:0)+' 0 '+scF(r*0.52)+'"/>'
+    +'<path class="sc-chain" d="M'+scF(cx+d*r*0.55)+' '+scF(cy+r)+'v'+scF(r*0.42)+'"/>'
+    +'<path class="sc-star" d="'+starPath(scF(cx+d*r*0.55),scF(cy+r*1.62),Math.max(3,r*0.22))+'"/>';
 }
 function heartAt(cx,cy,s,cls){
-  return '<path class="'+(cls||"sc-heart")+'" d="M'+cx+' '+scF(cy+s*0.85)
-    +' C'+scF(cx-s*1.25)+' '+scF(cy+s*0.1)+' '+scF(cx-s*0.95)+' '+scF(cy-s*0.85)+' '+cx+' '+scF(cy-s*0.28)
-    +' C'+scF(cx+s*0.95)+' '+scF(cy-s*0.85)+' '+scF(cx+s*1.25)+' '+scF(cy+s*0.1)+' '+cx+' '+scF(cy+s*0.85)+'Z"/>';
+  function hp(k){
+    return "M"+cx+" "+scF(cy+s*0.85*k)
+      +" C"+scF(cx-s*1.25*k)+" "+scF(cy+s*0.1*k)+" "+scF(cx-s*0.95*k)+" "+scF(cy-s*0.85*k)+" "+cx+" "+scF(cy-s*0.28*k)
+      +" C"+scF(cx+s*0.95*k)+" "+scF(cy-s*0.85*k)+" "+scF(cx+s*1.25*k)+" "+scF(cy+s*0.1*k)+" "+cx+" "+scF(cy+s*0.85*k)+"Z";
+  }
+  return '<path class="'+(cls||"sc-heart")+'" d="'+hp(1)+'"/>'
+    +'<path class="sc-l2" stroke-dasharray="3.4 2.8" d="'+hp(0.74)+'"/>'
+    +'<path class="sc-l2" opacity=".75" d="'+hp(0.5)+'"/>'
+    +'<path class="sc-foam" opacity=".8" d="M'+scF(cx-s*0.62)+' '+scF(cy-s*0.34)+'q'+scF(s*0.3)+' '+scF(-s*0.34)+' '+scF(s*0.62)+' '+scF(-s*0.1)+'"/>'
+    +'<path class="sc-star" d="'+starPath(cx,scF(cy-s*0.08),Math.max(3.2,s*0.2))+'"/>';
 }
 function cupAt(x,y,s){
   return '<g transform="translate('+x+' '+y+') scale('+s+')">'
+    +'<path class="sc-l" d="M-12-8q-8-1-7.5 5.5Q-19 3-11 2.5M12-8q8-1 7.5 5.5Q19 3 11 2.5"/>'
     +'<path class="sc-cup" d="M-13 -14h26c0 12-5 19-13 19S-13 -2-13-14Z"/>'
-    +'<path class="sc-l" d="M0 5v9M-9 19h18M-13-9h26"/></g>';
+    +'<ellipse class="em-rim" cx="0" cy="-14" rx="13" ry="3.1"/>'
+    +'<ellipse class="em-liquid" cx="0" cy="-14" rx="10.4" ry="2.1"/>'
+    +'<path class="sc-l2" d="M-11.5-7q11.5 4.6 23 0M-9.5-.5q9.5 4 19 0"/>'
+    +'<path class="sc-star" d="'+starPath(0,-3.4,3.6)+'"/>'
+    +'<path class="sc-l" d="M0 5v8"/><circle class="sc-flower-c" cx="0" cy="10" r="2.4"/>'
+    +'<path class="sc-cup" d="M-10 19h20l-2.6-4.6H-7.4Z"/></g>';
 }
 function swordAt(x,y,len,angle){
   return '<g transform="translate('+x+' '+y+') rotate('+(angle||0)+')">'
     +'<path class="sc-blade" d="M0 '+(-len)+' L4 '+(-len+12)+' V14 H-4 V'+(-len+12)+' Z"/>'
-    +'<path class="sc-l" d="M-13 16h26M0 16v9"/><circle class="sc-flower-c" cx="0" cy="29" r="3.4"/></g>';
+    +'<path class="sc-l2" d="M0 '+(-len+7)+'v'+(len-2)+'M-2.4 '+(-len+13)+'v'+(len-24)+'M2.4 '+(-len+13)+'v'+(len-24)+'"/>'
+    +'<path class="em-gold" d="M-14 17Q0 12.5 14 17Q0 20.5-14 17Z"/>'
+    +'<circle class="sc-flower-c" cx="-14" cy="17" r="2.6"/><circle class="sc-flower-c" cx="14" cy="17" r="2.6"/>'
+    +'<rect class="em-grip" x="-2.6" y="18.5" width="5.2" height="8" rx="1.6"/>'
+    +'<path class="sc-l2" d="M-2.6 21l5.2 2.4M-2.6 24.4l5.2 2.4"/>'
+    +'<circle class="sc-flower-c" cx="0" cy="30" r="3.6"/>'
+    +'<path class="sc-star" d="'+starPath(0,30,1.9)+'"/></g>';
 }
 function keyAt(x,y,angle){
   return '<g transform="translate('+x+' '+y+') rotate('+(angle||0)+')">'
-    +'<circle class="sc-key" cx="0" cy="-14" r="8"/>'
-    +'<path class="sc-l" d="M0-6v30M0 16h9M0 24h7"/></g>';
+    +'<circle class="sc-key" cx="0" cy="-14" r="8.4"/>'
+    +'<circle class="sc-l2" cx="0" cy="-14" r="5.2"/>'
+    +'<path class="sc-star" d="'+starPath(0,-14,3)+'"/>'
+    +'<path class="sc-l" d="M0-5.6v30"/>'
+    +'<path class="sc-l2" d="M-3.4 1h6.8M-3.4 7h6.8"/>'
+    +'<path class="em-gold" d="M0 15h10v5H4v4.4H0Z"/></g>';
 }
 function pillarAt(x,y,h,cls){
   return '<g transform="translate('+x+' '+y+')">'
+    +'<rect class="'+(cls||"sc-pillar")+'" x="-11" y="-6" width="22" height="7" rx="2"/>'
     +'<rect class="'+(cls||"sc-pillar")+'" x="-9" y="0" width="18" height="'+h+'" rx="2"/>'
-    +'<path class="sc-l" d="M-12 0h24M-12 '+h+'h24M-4 6v'+(h-12)+'M4 6v'+(h-12)+'"/></g>';
+    +'<rect class="'+(cls||"sc-pillar")+'" x="-11" y="'+(h-1)+'" width="22" height="7" rx="2"/>'
+    +'<path class="sc-l" d="M-5.5 6v'+(h-12)+'M0 6v'+(h-12)+'M5.5 6v'+(h-12)+'"/>'
+    +'<path class="sc-l2" d="M-8-2.5a3 3 0 1 1 3 3M8-2.5a3 3 0 1 0-3 3"/>'
+    +'<path class="sc-star" d="'+starPath(0,scF(h/2),3.6)+'"/></g>';
+}
+/* 放射细线 / 点阵 / 藤蔓 / 垂链：让牌心满版而细密 */
+function raysPath(cx,cy,r1,r2,n,op){
+  var d="";
+  for(var i=0;i<n;i++){
+    var a=i*Math.PI*2/n, rr=i%2?r2*0.82:r2;
+    d+="M"+scF(cx+Math.cos(a)*r1)+" "+scF(cy+Math.sin(a)*r1)
+      +"L"+scF(cx+Math.cos(a)*rr)+" "+scF(cy+Math.sin(a)*rr);
+  }
+  return '<path class="sc-rayfine" opacity="'+op+'" d="'+d+'"/>';
+}
+function dotsPath(rnd,count,x0,x1,y0,y1,cls){
+  var d="";
+  for(var i=0;i<count;i++)
+    d+="M"+scF(x0+rnd()*(x1-x0))+" "+scF(y0+rnd()*(y1-y0))+"l.01 0";
+  return '<path class="'+cls+'" d="'+d+'"/>';
+}
+function vineAt(x,flip){
+  var s='<path class="sc-vine" d="M'+x+' 142 C'+(x+flip*5)+' 116 '+(x-flip*5)+' 96 '+x+' 74 C'
+    +(x+flip*5)+' 54 '+(x-flip*4)+' 40 '+x+' 26"/>';
+  for(var i=0;i<7;i++){
+    var y=132-i*16, dir=i%2?flip:-flip, len=i%2?12:9.5;
+    s+='<path class="'+(i%3===2?"sc-leaf-p":"sc-leaf")+'" d="M'+x+' '+y
+      +' q'+scF(dir*len*0.72)+' -2 '+scF(dir*len)+' -10 q'+scF(-dir*len*0.86)+' -1 '+scF(-dir*len)+' 10Z"/>'
+      +'<path class="sc-vine" opacity=".65" d="M'+x+' '+y+' q'+scF(dir*len*0.5)+' -3 '+scF(dir*len*0.92)+' -8.6"/>';
+  }
+  s+=flowerAt(x+flip*3,58,4.6)+flowerAt(x-flip*2,104,4.2)
+    +'<path class="sc-vine" d="M'+x+' 26q'+scF(flip*9)+' -3 '+scF(flip*8)+' -10q'+scF(-flip*6)+' -4 '+scF(-flip*8)+' 1"/>'
+    +'<path class="sc-star" d="'+starPath(x+flip*7,16,3.6)+'"/>';
+  return s;
+}
+function chainAt(x,y2,charm){
+  var s='<path class="sc-chain" d="M'+x+' 8v'+(y2-8)+'"/>';
+  if(charm==="moon")s+=crescentAt(x,y2+8,7.5,x>100);
+  else if(charm==="star")s+='<path class="sc-bigstar" d="'+starPath(x,y2+7,7)+'"/>';
+  else s+='<circle class="sc-planet" cx="'+x+'" cy="'+(y2+6)+'" r="5.2"/>'
+    +'<ellipse class="sc-orbit2" cx="'+x+'" cy="'+(y2+6)+'" rx="9.5" ry="3.4" transform="rotate(-16 '+x+' '+(y2+6)+')"/>';
+  return s;
+}
+/* 雕花花色符号（替代字体字形）：权杖新芽 / 圣杯 / 宝剑 / 星币 */
+function suitEmblem(suit,x,y,size){
+  var s='<g transform="translate('+x+' '+y+') scale('+scF(size/16)+')">';
+  if(suit==="wands"){
+    s+='<path class="em-wood" d="M-2.5 15 L-1.3 -9 Q0 -15.5 1.3 -9 L2.5 15 Q0 17.4 -2.5 15Z"/>'
+      +'<path class="em-band" d="M-2-3.4h4M-2.2 4.6h4.4M-2.4 11.4h4.8"/>'
+      +'<path class="sc-leaf" d="M-0.8-10.5q-9.5-6.5-14-2.4 3 7.4 13.2 5.4Z"/>'
+      +'<path class="sc-leaf" d="M0.8-10.5q9.5-6.5 14-2.4-3 7.4-13.2 5.4Z"/>'
+      +'<path class="sc-vine" d="M-1-9.6q-6-4-11.6-2.8M1-9.6q6-4 11.6-2.8"/>'
+      +'<path class="sc-hatchline-g" d="M-1.8-6.5L1.9-8.6M-2-2.4L2-4.6M-2.1 1.8L2.1-.4M-2.2 6L2.2 3.8M-2.3 10.2L2.3 8M-2.4 13.6L2.4 11.6"/>'
+      +flowerAt(0,-14.5,3.4)
+      +'<circle class="em-gem" cx="0" cy="0.6" r="1.9"/>'
+      +'<ellipse class="em-gold" cx="0" cy="15.6" rx="3.6" ry="2.1"/>';
+  }else if(suit==="cups"){
+    s+='<path class="em-line" d="M-10.6-6.4q-8.4-1-7.8 5.8.5 6.2 8.4 5.6M10.6-6.4q8.4-1 7.8 5.8-.5 6.2-8.4 5.6"/>'
+      +'<path class="em-cup" d="M-11.5-11.5h23c0 10.6-4.8 16.6-11.5 16.6S-11.5-0.9-11.5-11.5Z"/>'
+      +'<ellipse class="em-rim" cx="0" cy="-11.5" rx="11.5" ry="2.9"/>'
+      +'<ellipse class="em-liquid" cx="0" cy="-11.5" rx="9.2" ry="1.9"/>'
+      +'<path class="sc-l2" d="M-10-5.6q10 4.2 20 0M-8.2.8q8.2 3.6 16.4 0"/>'
+      +'<path class="sc-hatchline" opacity=".8" d="M-7.5-9.4q-1 7 2.4 12.6M-3.8-10q-.6 8 1.6 14M3.8-10q.6 8-1.6 14M7.5-9.4q1 7-2.4 12.6"/>'
+      +'<path class="em-star" d="'+starPath(0,-2.4,3.8)+'"/>'
+      +'<path class="em-line" d="M0 5.1v5.6"/><circle class="em-gem" cx="0" cy="8.6" r="2.2"/>'
+      +'<path class="em-cup" d="M-8.6 15.8h17.2l-2.4-4.4H-6.2Z"/>'
+      +'<path class="sc-star-pink" d="'+starPath(-13.5,-13,2.8)+'"/><path class="sc-star-pink" d="'+starPath(13.5,-13,2.8)+'"/>';
+  }else if(suit==="swords"){
+    s+='<path class="em-blade" d="M0-16.5 L3.4-10.5 V6.4 H-3.4 V-10.5Z"/>'
+      +'<path class="sc-l2" d="M0-12.6v17.4M-2-9.6v14.4M2-9.6v14.4"/>'
+      +'<path class="sc-hatchline-l" d="M0.6-11.4L3-12.6M0.6-7.6L3.2-8.8M0.6-3.8L3.2-5M0.6 0L3.2-1.2M0.6 3.8L3.2 2.6"/>'
+      +'<path class="sc-hatchline" opacity=".6" d="M-0.6-9.8L-3-11M-0.6-5.8L-3.2-7M-0.6-1.8L-3.2-3M-0.6 2.2L-3.2 1"/>'
+      +'<path class="em-gold" d="M-12 8.4Q0 4.6 12 8.4Q0 11.6-12 8.4Z"/>'
+      +'<circle class="em-gem" cx="-12" cy="8.4" r="2.2"/><circle class="em-gem" cx="12" cy="8.4" r="2.2"/>'
+      +'<rect class="em-grip" x="-2.4" y="9.8" width="4.8" height="5.6" rx="1.5"/>'
+      +'<path class="sc-l2" d="M-2.4 11.8l4.8 2M-2.4 14.4l4.8 2"/>'
+      +'<circle class="em-gold" cx="0" cy="17.6" r="2.9"/>'
+      +'<path class="em-star" d="'+starPath(0,17.6,1.7)+'"/>';
+  }else{
+    s+='<circle class="em-coin" cx="0" cy="0" r="14.2"/>'
+      +'<circle class="em-bead" cx="0" cy="0" r="12.3"/>'
+      +'<circle class="em-ring" cx="0" cy="0" r="10.6"/>'
+      +'<path class="em-penta" d="M0-9.6 L5.7 7.8 L-9.1-3 L9.1-3 L-5.7 7.8Z"/>'
+      +'<path class="sc-hatchline-g" d="M0-13.8v2.4M6.9-12l-1.2 2.1M12-6.9l-2.1 1.2M13.8 0h-2.4M12 6.9l-2.1-1.2M6.9 12l-1.2-2.1M0 13.8v-2.4M-6.9 12l1.2-2.1M-12 6.9l2.1-1.2M-13.8 0h2.4M-12-6.9l2.1 1.2M-6.9-12l1.2 2.1"/>'
+      +'<circle class="em-gem" cx="0" cy="0.6" r="2.3"/>'
+      +'<path class="em-star" d="'+starPath(0,-12.9,1.8)+'"/><path class="em-star" d="'+starPath(-12.4,4.4,1.8)+'"/>'
+      +'<path class="em-star" d="'+starPath(12.4,4.4,1.8)+'"/>';
+  }
+  return s+'</g>';
+}
+/* 牌心背景：粉色天空窗、放射光、星轨、远山云海、点阵星尘 */
+function backdropHTML(rnd){
+  var s='<path class="sc-sky" d="M10 144 L10 64 Q10 8 100 8 Q190 8 190 64 L190 144 Q100 136 10 144Z"/>';
+  /* 两侧与顶部斜排线阴影：左粉右金，顶部交叉排线压暗 */
+  s+='<path class="h-pink" opacity=".5" d="M10 144 L10 64 Q10 8 58 13 Q32 72 36 144Z"/>'
+    +'<path class="h-gold" opacity=".42" d="M190 144 L190 64 Q190 8 142 13 Q168 72 164 144Z"/>'
+    +'<path class="h-cross" opacity=".34" d="M10 64 Q10 8 100 8 Q190 8 190 64 Q190 34 100 30 Q10 34 10 64Z"/>';
+  /* 同心拱形排线：间距由边缘向中心渐疏，像铜版刻出的天空 */
+  var insets=[3.5,6.5,10,14.5,20,26.5,34,43];
+  for(var ci=0;ci<insets.length;ci++){
+    var t=insets[ci], lx=10+t, rx=190-t, ty=8+t*0.82;
+    s+='<path class="'+(ci%2?"sc-contour-g":"sc-contour")+'" opacity="'+(0.62-ci*0.06).toFixed(2)
+      +'" d="M'+lx+' 144 L'+lx+' 66 Q'+lx+' '+scF(ty)+' 100 '+scF(ty)+' Q'+rx+' '+scF(ty)+' '+rx+' 66 L'+rx+' 144"/>';
+  }
+  s+='<ellipse class="sc-glow" cx="100" cy="64" rx="80" ry="58"/>'
+    +raysPath(100,66,24,106,72,0.3)
+    +raysPath(100,66,38,92,48,0.2)
+    +'<ellipse class="sc-orbit2" cx="100" cy="66" rx="80" ry="53" transform="rotate(-12 100 66)"/>'
+    +'<ellipse class="sc-orbit3" cx="100" cy="66" rx="66" ry="44" transform="rotate(10 100 66)"/>'
+    +'<circle class="sc-orbit2" cx="100" cy="66" r="57" opacity=".55"/>'
+    +'<circle class="sc-planet" cx="34" cy="44" r="3.4"/><circle class="sc-planet" cx="168" cy="86" r="3"/>'
+    +'<circle class="sc-planet" cx="150" cy="26" r="2.6"/>'
+    +dotsPath(rnd,42,16,184,14,112,"sc-stipple")
+    +dotsPath(rnd,26,16,184,14,96,"sc-stipple-g")
+    +'<path class="sc-dhill" d="M0 122 Q34 96 68 114 T140 108 T200 118 L200 150 L0 150Z"/>'
+    +'<path class="h-lav" opacity=".55" d="M0 122 Q34 96 68 114 T140 108 T200 118 L200 150 L0 150Z"/>'
+    +cloudAt(-18,-8,0.78,false)+cloudAt(218,-8,0.78,true)
+    +chainAt(27,34,"star")+chainAt(173,34,"moon")+chainAt(46,20,"planet")+chainAt(154,20,"planet");
+  return s;
+}
+/* 牌心前景：双侧藤蔓、飘落花瓣、底部云雾与花丛、双层拱框 */
+function foregroundHTML(rnd){
+  var s=vineAt(17,1)+vineAt(183,-1);
+  for(var i=0;i<6;i++){
+    var px=30+rnd()*140, py=18+rnd()*96, rot=Math.round(rnd()*300);
+    if(Math.abs(px-100)<30&&Math.abs(py-64)<36)continue;
+    s+='<path class="sc-fall" transform="translate('+scF(px)+' '+scF(py)+') rotate('+rot+')" '
+      +'d="M0-4.6 Q3.6-1.4 0 4.6 Q-3.6-1.4 0-4.6Z"/>';
+  }
+  s+='<path class="h-cross" opacity=".3" d="M10 144 L10 126 Q100 116 190 126 L190 144 Q100 136 10 144Z"/>'
+    +'<path class="h-dense" opacity=".4" d="M10 144 L10 104 Q26 124 44 144Z"/>'
+    +'<path class="h-dense" opacity=".4" d="M190 144 L190 104 Q174 124 156 144Z"/>'
+    +'<g opacity=".88">'+cloudAt(-20,120,0.82,false)+cloudAt(220,120,0.82,true)+'</g>'
+    +flowerAt(34,139,4.8)+flowerAt(166,139,4.8)+flowerAt(58,143,3.8)+flowerAt(142,143,3.8)
+    +grassAt(46,144,0.9)+grassAt(154,144,0.9)
+    +'<path class="sc-archdash" d="M16 140 L16 65 Q16 14 100 14 Q184 14 184 65 L184 140 Q100 133 16 140Z"/>'
+    +'<path class="sc-archline" d="M10 144 L10 64 Q10 8 100 8 Q190 8 190 64 L190 144 Q100 136 10 144Z"/>';
+  return s;
 }
 function majorScene(idx,card){
   var s="";
@@ -1661,62 +2037,87 @@ function majorScene(idx,card){
   return s;
 }
 function minorGround(card,rank){
-  if(card.suit==="wands") /* 山丘与新芽 */
-    return hillsAt(114)
-      +'<path class="sc-l" d="M34 138v-16M34 128q-9-2-11-11M34 130q9-2 11-11"/>'
-      +'<path class="sc-l" d="M166 138v-16M166 128q-9-2-11-11M166 130q9-2 11-11"/>'
-      +flowerAt(100,134,6);
-  if(card.suit==="cups") /* 水波与莲 */
-    return wavesAt(116,true)
-      +'<circle class="sc-bubble" cx="34" cy="104" r="4"/><circle class="sc-bubble" cx="166" cy="98" r="5"/>'
-      +'<circle class="sc-bubble" cx="150" cy="112" r="3"/>';
-  if(card.suit==="swords") /* 云层与风纹 */
-    return cloudAt(-6,108,0.95,false)+cloudAt(206,108,0.95,true)+cloudAt(52,124,0.8,false)
-      +'<path class="sc-wind" d="M28 96q26-12 44 0M128 96q26-12 44 0"/>'
-      +'<path class="sc-wind" d="M56 138q22-10 40 0M110 140q22-10 40 0"/>';
-  /* pentacles 花园藤架 */
-  return hillsAt(120)
-    +'<path class="sc-l2" d="M26 140 V92 M174 140 V92 M26 104 Q100 84 174 104"/>'
-    +flowerAt(26,88,6)+flowerAt(174,88,6)+flowerAt(64,138,6)+flowerAt(136,138,6)+flowerAt(100,142,6);
+  if(card.suit==="wands") /* 山丘、新芽、篱笆与石径 */
+    return hillsAt(112)
+      +'<path class="sc-l2" d="M14 132h52M134 132h52M22 124v14M38 124v14M54 124v14M146 124v14M162 124v14M178 124v14"/>'
+      +'<path class="sc-l" d="M34 140v-18M34 129q-10-2-12-12M34 131q10-2 12-12"/>'
+      +'<path class="sc-l" d="M166 140v-18M166 129q-10-2-12-12M166 131q10-2 12-12"/>'
+      +'<ellipse class="sc-stone" cx="82" cy="140" rx="9" ry="3.4"/><ellipse class="sc-stone" cx="100" cy="144" rx="11" ry="3.8"/>'
+      +'<ellipse class="sc-stone" cx="119" cy="140" rx="9" ry="3.4"/>'
+      +flowerAt(100,132,6)+flowerAt(58,140,4.6)+flowerAt(142,140,4.6);
+  if(card.suit==="cups") /* 水波、莲、气泡与芦苇 */
+    return wavesAt(114,true)
+      +'<circle class="sc-bubble" cx="34" cy="102" r="4"/><circle class="sc-bubble" cx="166" cy="96" r="5"/>'
+      +'<circle class="sc-bubble" cx="150" cy="110" r="3"/><circle class="sc-bubble" cx="48" cy="90" r="2.8"/>'
+      +'<circle class="sc-bubble" cx="176" cy="82" r="3.2"/>'
+      +'<path class="sc-grass" d="M24 140q-3-18-8-26M28 140q1-16 6-24M176 140q3-18 8-26M172 140q-1-16-6-24"/>'
+      +flowerAt(24,112,4.4)+flowerAt(176,112,4.4);
+  if(card.suit==="swords") /* 云海、风纹漩涡与飞羽 */
+    return cloudAt(-8,104,1,false)+cloudAt(208,104,1,true)+cloudAt(46,122,0.85,false)+cloudAt(154,122,0.85,true)
+      +'<path class="sc-wind" d="M24 94q28-13 48 0M128 94q28-13 48 0"/>'
+      +'<path class="sc-wind" d="M40 106q22-10 38 0M122 106q22-10 38 0"/>'
+      +'<path class="sc-wind" d="M58 140q24-11 42 0M104 142q24-11 42 0"/>'
+      +'<path class="sc-fall" transform="translate(52 84) rotate(38)" d="M0-6 Q4.6-1.8 0 6 Q-4.6-1.8 0-6Z"/>'
+      +'<path class="sc-fall" transform="translate(150 80) rotate(-30)" d="M0-6 Q4.6-1.8 0 6 Q-4.6-1.8 0-6Z"/>';
+  /* pentacles 花园藤架、葡萄与花径 */
+  return hillsAt(118)
+    +'<path class="sc-l2" d="M26 142 V90 M174 142 V90 M26 102 Q100 80 174 102 M26 118 Q100 98 174 118"/>'
+    +'<path class="sc-l2" opacity=".7" d="M26 90 L62 108 M174 90 L138 108 M62 96 L44 122 M138 96 L156 122"/>'
+    +'<circle class="sc-planet" cx="52" cy="106" r="3.2"/><circle class="sc-planet" cx="59" cy="111" r="3.2"/>'
+    +'<circle class="sc-planet" cx="52" cy="116" r="3.2"/><circle class="sc-planet" cx="148" cy="106" r="3.2"/>'
+    +'<circle class="sc-planet" cx="141" cy="111" r="3.2"/><circle class="sc-planet" cx="148" cy="116" r="3.2"/>'
+    +flowerAt(26,86,6)+flowerAt(174,86,6)+flowerAt(64,139,5.4)+flowerAt(136,139,5.4)+flowerAt(100,143,5.4);
 }
 function sceneHTML(card){
   var seed=0;
   for(var i=0;i<card.id.length;i++)seed=(seed*31+card.id.charCodeAt(i))>>>0;
   function rnd(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
   var rank=card.arcana==="minor"?parseInt(card.id.split("-")[1],10):-1;
-  var s="";
+  var s=backdropHTML(rnd);
   /* 散布的四角星（每张位置不同，避开牌心） */
-  for(var k=0;k<7;k++){
-    var sx=10+rnd()*180,sy=8+rnd()*86;
-    if(Math.abs(sx-100)<34&&Math.abs(sy-62)<40)continue;
-    s+='<path class="'+(k%2?"sc-star-pink":"sc-star")+'" opacity="'+(0.5+rnd()*0.5).toFixed(2)
-      +'" d="'+starPath(sx.toFixed(1),sy.toFixed(1),(2.6+rnd()*3).toFixed(1))+'"/>';
+  for(var k=0;k<12;k++){
+    var sx=14+rnd()*172,sy=12+rnd()*92;
+    if(Math.abs(sx-100)<32&&Math.abs(sy-62)<38)continue;
+    s+='<path class="'+(k%2?"sc-star-pink":"sc-star")+'" opacity="'+(0.45+rnd()*0.55).toFixed(2)
+      +'" d="'+starPath(sx.toFixed(1),sy.toFixed(1),(2.2+rnd()*3.2).toFixed(1))+'"/>';
   }
   if(card.arcana==="major"){
     var idx=parseInt(card.id.split("-")[1],10);
-    s+='<g transform="translate(100 76) scale(1.1) translate(-100 -76)">'+majorScene(idx,card)+'</g>';
-  }else if(rank===0){ /* 王牌：云中伸出的主符号 + 花色场景 */
-    s+=cloudAt(0,44,0.85,false)+cloudAt(200,44,0.85,true)
-      +'<circle class="sc-wreath2" cx="100" cy="56" r="34"/>'
-      +'<text class="sc-main" x="100" y="56" dy=".36em" font-size="44">'+esc(card.symbol)+'</text>'
-      +'<path class="sc-star" d="'+starPath(100,104,6)+'"/>'
+    s+='<g transform="translate(100 76) scale(1.12) translate(-100 -76)">'+majorScene(idx,card)+'</g>';
+  }else if(rank===0){ /* 王牌：云中伸出的雕花主符号 + 光环缎带 */
+    s+=cloudAt(-4,40,0.9,false)+cloudAt(204,40,0.9,true)
+      +raysPath(100,56,38,58,24,0.5)
+      +'<circle class="sc-wreath2" cx="100" cy="56" r="36"/>'
+      +'<circle class="sc-orbit3" cx="100" cy="56" r="30"/>'
+      +suitEmblem(card.suit,100,56,29)
+      +'<path class="sc-bow" d="M100 102 C86 90 68 92 70 102 C72 111 88 110 100 103 C112 110 128 111 130 102 C132 92 114 90 100 102Z"/>'
+      +'<path class="sc-star" d="'+starPath(100,100,4.6)+'"/>'
       +minorGround(card,rank);
-  }else if(rank>=10){ /* 宫廷牌：主符号 + 等级菱牌 + 花色场景 */
-    s+='<path class="sc-crown" d="M76 34 L86 14 L100 28 L114 14 L124 34Z"/>'
-      +'<text class="sc-main" x="100" y="62" dy=".36em" font-size="38">'+esc(card.symbol)+'</text>'
-      +'<path class="sc-seal" d="M100 82 116 98 100 114 84 98Z"/>'
-      +'<text class="sc-seal-t" x="100" y="98" dy=".36em" font-size="12">'+esc(card.roman)+'</text>'
+  }else if(rank>=10){ /* 宫廷牌：宝冠、雕花主符号、等级菱牌 */
+    s+=raysPath(100,60,34,54,24,0.42)
+      +'<path class="sc-crown" d="M74 36 L85 13 L100 28 L115 13 L126 36Z"/>'
+      +'<path class="sc-l2" d="M74 36h52M78 41h44"/>'
+      +'<circle class="sc-flower-c" cx="85" cy="12" r="3.2"/><circle class="sc-flower-c" cx="100" cy="24" r="3.6"/>'
+      +'<circle class="sc-flower-c" cx="115" cy="12" r="3.2"/>'
+      +'<circle class="em-gem" cx="88" cy="33" r="2.6"/><circle class="em-gem" cx="100" cy="33" r="3"/>'
+      +'<circle class="em-gem" cx="112" cy="33" r="2.6"/>'
+      +suitEmblem(card.suit,100,64,21)
+      +'<path class="sc-seal" d="M100 86 117 102 100 118 83 102Z"/>'
+      +'<path class="sc-l2" d="M100 91 112 102 100 113 88 102Z"/>'
+      +'<text class="sc-seal-t" x="100" y="102" dy=".36em" font-size="12">'+esc(card.roman)+'</text>'
       +minorGround(card,rank);
   }else{
     var count=rank+1;
-    var size=count<=3?28:count<=6?24:21;
+    var size=count<=3?17:count<=6?15:12.5;
     s+=PIP_LAYOUTS[count].map(function(p){
-      var px=(p[0]*2).toFixed(0),py=(10+p[1]*0.92).toFixed(0);
-      return '<text class="sc-pip" x="'+px+'" y="'+py+'" dy=".36em" font-size="'+size+'">'+esc(card.symbol)+'</text>';
+      var px=p[0]*2,py=10+p[1]*0.92;
+      return suitEmblem(card.suit,px.toFixed(0),py.toFixed(0),size);
     }).join("");
     s+=minorGround(card,rank);
   }
-  return '<svg class="c-scene" viewBox="0 0 200 150" aria-hidden="true" focusable="false">'+s+'</svg>';
+  s+=foregroundHTML(rnd);
+  return '<svg class="c-scene" viewBox="0 0 200 150" aria-hidden="true" focusable="false">'
+    +'<g clip-path="url(#lunaArch)">'+s+'</g></svg>';
 }
 
 function cardHTML(card,reversed,flipped,extra){
