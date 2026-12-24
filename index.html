@@ -497,222 +497,6 @@ body{background:
   .modal-nav.prev{left:6px}.modal-nav.next{right:6px}
 }
 
-/* ===== 小樱牌式牌面：粉金框、翼星徽章、缎带横幅（无人物） ===== */
-.face{border-radius:6cqw}
-.tarot::after{border-radius:6cqw}
-
-/* 正面：粉色外框 + 金边，内里是奶油色牌心 */
-.face-front{border:1cqw solid #c98a4b;color:#47253d;
-  background:linear-gradient(165deg,#f8cede,#f0abc4 48%,#e393b3);
-  box-shadow:inset 0 0 0 .7cqw rgba(255,248,238,.75),inset 0 0 0 1.5cqw rgba(201,138,75,.45)}
-.front-frame{inset:5.5cqw;border:.55cqw solid rgba(180,128,72,.85);
-  border-radius:20cqw 20cqw 3cqw 3cqw;padding:8cqw 6.5cqw 5.5cqw;
-  background:
-    radial-gradient(circle,rgba(214,150,175,.20) 1.2px,transparent 1.5px) 0 0/20px 20px,
-    radial-gradient(circle at 50% 32%,color-mix(in srgb,var(--accent,#6d4a7a) 15%,#fffaf1),#fdf3e7 64%);
-  box-shadow:0 0 0 .45cqw rgba(255,248,238,.6),inset 0 0 0 .45cqw color-mix(in srgb,var(--accent,#6d4a7a) 22%,transparent)}
-.front-frame::after{inset:1.8cqw;border:.4cqw solid rgba(201,138,75,.35);
-  border-radius:18cqw 18cqw 2.4cqw 2.4cqw}
-.corner{position:absolute;color:#df9fb8;font-size:7cqw;line-height:1;opacity:.85;z-index:1;pointer-events:none}
-.corner.tl{top:11cqw;left:3.6cqw}.corner.tr{top:11cqw;right:3.6cqw}
-.corner.bl{bottom:2.6cqw;left:3.6cqw}.corner.br{bottom:2.6cqw;right:3.6cqw}
-
-/* 顶部翼星徽章，压在框线上 */
-.c-crest{position:absolute;top:0;left:50%;transform:translate(-50%,-56%);z-index:3;
-  display:flex;align-items:center;justify-content:center;pointer-events:none}
-.c-crest .wing{width:25cqw;height:auto;color:#e59db8;flex:none;
-  filter:drop-shadow(0 .4cqw 0 rgba(160,95,60,.35))}
-.c-crest .wing-l{margin-right:-3.5cqw}
-.c-crest .wing-r{margin-left:-3.5cqw;transform:scaleX(-1)}
-.crest-ring{width:13.5cqw;height:13.5cqw;border-radius:50%;flex:none;position:relative;z-index:1;
-  border:.7cqw solid #c98a4b;display:flex;align-items:center;justify-content:center;
-  background:radial-gradient(circle at 50% 36%,#fffaf1,#f6d3df 78%);
-  box-shadow:0 .5cqw 1.6cqw rgba(140,70,100,.35);color:#c9769a;font-size:8cqw;line-height:1}
-.crest-ring i{font-style:normal;animation:twinkleSoft 3s ease-in-out infinite}
-
-.c-roman{font-family:var(--latin);font-weight:600;font-size:6.4cqw;letter-spacing:.34em;
-  text-indent:.34em;color:color-mix(in srgb,var(--accent,#6d4a7a) 72%,#8a5a3a);
-  display:flex;align-items:center;gap:3.5cqw;width:72%}
-.c-roman::before,.c-roman::after{content:"";flex:1;height:.45cqw;border-radius:1cqw;
-  background:linear-gradient(90deg,transparent,rgba(201,138,75,.75))}
-.c-roman::after{background:linear-gradient(90deg,rgba(201,138,75,.75),transparent)}
-
-/* 中央椭圆徽记：双翼 + 淡淡的魔法阵圆环 */
-.c-emblem-wrap{position:relative;margin-top:4.5cqw;display:flex;align-items:center;justify-content:center}
-.c-emblem-wrap::before{content:"";position:absolute;width:67cqw;height:67cqw;border-radius:50%;
-  border:.45cqw dashed color-mix(in srgb,var(--accent,#6d4a7a) 28%,transparent)}
-.c-emblem-wrap::after{content:"";position:absolute;width:58cqw;height:58cqw;border-radius:50%;
-  border:.4cqw solid color-mix(in srgb,var(--accent,#6d4a7a) 16%,transparent)}
-.c-emblem-wrap .wing{position:absolute;top:32%;width:29cqw;height:auto;color:#e3a0ba;opacity:.95;z-index:0}
-.c-emblem-wrap .wing-l{left:-13cqw}
-.c-emblem-wrap .wing-r{right:-13cqw;transform:scaleX(-1)}
-.c-emblem{width:47cqw;height:57cqw;margin-top:0;border-radius:50%;z-index:1;
-  border:.8cqw solid color-mix(in srgb,var(--accent,#6d4a7a) 62%,#c98a4b);
-  background:radial-gradient(circle at 50% 34%,#fffdf7,color-mix(in srgb,var(--accent,#6d4a7a) 13%,#fdf3e7) 78%);
-  box-shadow:0 .8cqw 2.4cqw rgba(140,90,80,.22),inset 0 0 0 .5cqw rgba(255,255,255,.7)}
-.tarot .c-emblem::before{inset:2.2cqw;border-radius:50%;animation:none;
-  border:.45cqw dashed color-mix(in srgb,var(--accent,#6d4a7a) 40%,transparent)}
-.c-emblem span{font-size:27cqw;color:color-mix(in srgb,var(--accent,#6d4a7a) 88%,#47253d);
-  text-shadow:0 .6cqw 0 rgba(240,200,215,.8)}
-
-.c-name{font-size:11.5cqw;letter-spacing:.34em;text-indent:.34em;margin-top:5cqw;color:#47253d}
-.c-kw{font-size:6.1cqw;color:#846174;letter-spacing:.06em;margin-top:2.5cqw;line-height:1.65}
-
-/* 底部缎带横幅：英文大写牌名 */
-.c-banner{position:relative;z-index:1;margin-top:auto;width:110%;text-align:center;
-  font-family:var(--latin);font-weight:700;letter-spacing:.14em;text-indent:.14em;
-  color:#5a2d43;line-height:1.25;padding:1.6cqw 2cqw 1.3cqw;white-space:nowrap;
-  background:linear-gradient(180deg,#fffaf0,#f9e8d8);
-  border:.55cqw solid rgba(180,128,72,.9);border-radius:1.6cqw;
-  box-shadow:0 .7cqw 1.8cqw rgba(140,70,100,.28)}
-.c-banner::before,.c-banner::after{content:"";position:absolute;top:16%;width:6.5cqw;height:68%;z-index:-1;
-  background:linear-gradient(180deg,#e2a2bc,#cf7d9f)}
-.c-banner::before{left:-5cqw;clip-path:polygon(0 0,100% 14%,100% 86%,0 100%,24% 50%)}
-.c-banner::after{right:-5cqw;clip-path:polygon(100% 0,0 14%,0 86%,100% 100%,76% 50%)}
-.c-suit{font-size:5.8cqw;letter-spacing:.45em;text-indent:.45em;margin-top:2.6cqw;color:#a4768c}
-
-/* 牌背：粉色牌背，中央翼星印章 */
-.face-back{border:1cqw solid #c98a4b;
-  background:
-    radial-gradient(circle,rgba(255,244,230,.34) 1.3px,transparent 1.6px) 0 0/24px 24px,
-    radial-gradient(circle at 50% 38%,#f4bccf,#e58fb2 56%,#ce739c);
-  box-shadow:inset 0 0 0 .7cqw rgba(255,248,238,.7),inset 0 0 0 1.5cqw rgba(201,138,75,.4)}
-.face-back::before,.face-back::after{display:none}
-.back-frame{position:absolute;inset:5.5cqw;border:.55cqw solid rgba(255,240,220,.9);
-  border-radius:20cqw 20cqw 3cqw 3cqw;display:flex;align-items:center;justify-content:center;
-  box-shadow:inset 0 0 0 .45cqw rgba(201,138,75,.55)}
-.back-frame .corner{color:#ffe9d6;opacity:.9}
-.back-core{color:#fff3e2}
-.back-seal{position:relative;display:flex;align-items:center;justify-content:center}
-.back-seal .wing{position:absolute;top:26%;width:31cqw;height:auto;color:#f7d7e2;opacity:.95;
-  filter:drop-shadow(0 .5cqw 0 rgba(150,70,100,.35))}
-.back-seal .wing-l{left:-24cqw}
-.back-seal .wing-r{right:-24cqw;transform:scaleX(-1)}
-.back-ring{width:35cqw;height:35cqw;border-radius:50%;position:relative;z-index:1;flex:none;
-  border:1cqw solid #e9c48c;display:flex;align-items:center;justify-content:center;
-  background:radial-gradient(circle at 50% 36%,rgba(255,250,240,.92),rgba(246,205,220,.88) 78%);
-  box-shadow:0 1cqw 3cqw rgba(140,60,95,.35),inset 0 0 0 .5cqw rgba(201,138,75,.5)}
-.back-ring::before{content:"";position:absolute;inset:2.4cqw;border-radius:50%;
-  border:.45cqw dashed rgba(201,138,75,.65)}
-.back-star{font-size:19cqw;line-height:1;color:#cf7d9f;text-shadow:0 .7cqw 0 rgba(201,138,75,.45)}
-.slot .back-star{animation:twinkle 2.6s ease-in-out infinite}
-.back-core .script{font-size:14.5cqw;color:#fff6e8;margin-top:8cqw;
-  text-shadow:0 .6cqw 1.6cqw rgba(150,70,100,.45)}
-.back-sub{display:block;margin-top:3cqw;font-size:6.8cqw;letter-spacing:.55em;text-indent:.55em;color:#ffe3c2}
-
-/* ===== 牌面精修：花藤角饰、蕾丝框线、牌心场景、牌点排布 ===== */
-.tarot{filter:drop-shadow(0 4px 0 var(--shadow)) drop-shadow(0 14px 18px rgba(60,20,50,.20))}
-
-/* 粉金外框加一层斜向柔光，像烫金纸面 */
-.face-front{background:
-  linear-gradient(115deg,transparent 32%,rgba(255,255,255,.20) 47%,transparent 62%),
-  linear-gradient(165deg,#f9d3e0,#f0abc4 48%,#e08fb0);
-  box-shadow:inset 0 0 0 .7cqw rgba(255,248,238,.8),inset 0 0 0 1.5cqw rgba(201,138,75,.5),
-    inset 0 0 6cqw rgba(160,70,105,.28)}
-.front-frame{background:
-    radial-gradient(circle at 16% 12%,rgba(229,169,188,.30) 0 .5cqw,transparent .75cqw),
-    radial-gradient(circle at 86% 9%,rgba(201,138,75,.32) 0 .45cqw,transparent .7cqw),
-    radial-gradient(120% 90% at 50% 42%,transparent 58%,rgba(214,150,175,.20)),
-    radial-gradient(circle,rgba(214,150,175,.18) 1.2px,transparent 1.5px) 0 0/20px 20px,
-    radial-gradient(circle at 50% 32%,color-mix(in srgb,var(--accent,#6d4a7a) 13%,#fffaf1),#fdf3e7 66%)}
-.front-frame::after{border:.38cqw dashed rgba(201,138,75,.5)}
-
-/* 四角金线花藤（SVG 背景，翻转复用） */
-.corner{width:12.5cqw;height:12.5cqw;font-size:0;opacity:1;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M3 38V16Q3 3 16 3h21' fill='none' stroke='%23c98a4b' stroke-width='1.7'/%3E%3Cpath d='M8.5 38V18Q8.5 8.5 18 8.5h19' fill='none' stroke='%23e0a0ba' stroke-width='1.2'/%3E%3Cpath d='M13 15c2.5-4.5 8-5.5 11-2-2.5 4-8 4.5-11 2Z' fill='%23f2c4d4'/%3E%3Ccircle cx='8.5' cy='8.5' r='2.3' fill='%23df9fb8'/%3E%3Ccircle cx='8.5' cy='8.5' r='.9' fill='%23fff3e2'/%3E%3C/svg%3E") center/contain no-repeat}
-.corner.tl{top:5.5cqw;left:2.4cqw}
-.corner.tr{top:5.5cqw;right:2.4cqw;transform:scaleX(-1)}
-.corner.bl{bottom:1.8cqw;left:2.4cqw;transform:scaleY(-1)}
-.corner.br{bottom:1.8cqw;right:2.4cqw;transform:scale(-1,-1)}
-.back-frame .corner{filter:brightness(1.55) saturate(.55)}
-.gem{position:absolute;top:50%;transform:translateY(-50%);z-index:2;pointer-events:none;
-  color:#c98a4b;font-size:3.6cqw;line-height:1;text-shadow:0 0 1.6cqw #fdf3e7,0 0 1.6cqw #fdf3e7}
-.gem-l{left:-2.1cqw}.gem-r{right:-2.1cqw}
-.back-frame .gem{color:#ffe9d6;text-shadow:0 0 1.6cqw rgba(190,95,135,.9)}
-
-/* 翼星徽章外圈蕾丝 */
-.crest-ring::after{content:"";position:absolute;inset:-1.9cqw;border-radius:50%;
-  border:.42cqw dashed rgba(201,138,75,.65)}
-.crest-ring i{background:linear-gradient(180deg,#e59db8,#c05a84);
-  -webkit-background-clip:text;background-clip:text;color:transparent}
-
-/* 牌心：微型场景——放射光、星点、丘陵 */
-.c-emblem-wrap::before{border-color:color-mix(in srgb,var(--accent,#6d4a7a) 34%,transparent)}
-.c-emblem{overflow:hidden;background:
-  radial-gradient(circle at 20% 20%,rgba(201,138,75,.6) 0 .5cqw,transparent .8cqw),
-  radial-gradient(circle at 80% 16%,rgba(201,138,75,.5) 0 .42cqw,transparent .7cqw),
-  radial-gradient(circle at 70% 30%,rgba(214,150,175,.65) 0 .4cqw,transparent .65cqw),
-  radial-gradient(ellipse 95% 40% at 50% 114%,color-mix(in srgb,var(--accent,#6d4a7a) 30%,#f2c4d4),transparent 72%),
-  radial-gradient(ellipse 70% 30% at 18% 110%,color-mix(in srgb,var(--accent,#6d4a7a) 20%,#fdf3e7),transparent 72%),
-  repeating-conic-gradient(from -90deg at 50% 46%,color-mix(in srgb,var(--accent,#6d4a7a) 8%,transparent) 0 5deg,transparent 5deg 11deg),
-  radial-gradient(circle at 50% 34%,#fffdf7,color-mix(in srgb,var(--accent,#6d4a7a) 15%,#fdf3e7) 80%)}
-.tarot .c-emblem::before{z-index:1}
-.slot .c-emblem-wrap::before,.modal .c-emblem-wrap::before{animation:spinSlow 46s linear infinite}
-.emblem-halo{position:absolute;left:50%;top:46%;width:35cqw;height:35cqw;transform:translate(-50%,-50%);
-  border-radius:50%;border:.45cqw solid color-mix(in srgb,var(--accent,#6d4a7a) 38%,transparent);
-  box-shadow:0 0 0 1.1cqw color-mix(in srgb,var(--accent,#6d4a7a) 10%,transparent),
-    inset 0 0 0 .9cqw rgba(255,255,255,.45);pointer-events:none}
-.orbit{position:absolute;z-index:2;color:#c98a4b;line-height:1;pointer-events:none}
-.orbit.o1{left:13%;top:24%;font-size:4.6cqw}
-.orbit.o2{right:12%;top:58%;font-size:3.8cqw;color:#df9fb8}
-.orbit.o3{left:20%;bottom:13%;font-size:3.4cqw;color:#df9fb8}
-
-/* 牌点：小阿卡纳按数字排布，符号带渐变烫金 */
-.pip{position:absolute;z-index:2;transform:translate(-50%,-50%);line-height:1;
-  background:linear-gradient(180deg,color-mix(in srgb,var(--accent,#6d4a7a) 72%,#fff),var(--accent,#6d4a7a) 62%,color-mix(in srgb,var(--accent,#6d4a7a) 78%,#37203f));
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 .45cqw 0 rgba(240,200,215,.85))}
-.pip-main{font-size:27cqw;left:50%;top:47%}
-.court-seal{position:absolute;left:50%;bottom:3.2cqw;transform:translateX(-50%);z-index:3;
-  min-width:10.5cqw;height:10.5cqw;padding:0 1cqw;border-radius:999px;
-  border:.55cqw solid #c98a4b;background:radial-gradient(circle at 50% 34%,#fffaf1,#f6d3df 82%);
-  box-shadow:0 .5cqw 1.4cqw rgba(140,70,100,.32),inset 0 0 0 .4cqw rgba(255,255,255,.7);
-  display:flex;align-items:center;justify-content:center;
-  font-family:var(--latin);font-weight:700;font-size:5.6cqw;letter-spacing:.04em;color:#8a5a3a;line-height:1}
-
-/* 牌名下花饰分隔线 */
-.c-flourish{display:flex;align-items:center;gap:3cqw;width:56%;margin-top:1.4cqw;
-  color:#df9fb8;font-size:3.8cqw;line-height:1}
-.c-flourish::before,.c-flourish::after{content:"";flex:1;height:.42cqw;border-radius:1cqw;
-  background:linear-gradient(90deg,transparent,rgba(201,138,75,.7))}
-.c-flourish::after{background:linear-gradient(90deg,rgba(201,138,75,.7),transparent)}
-.c-kw{margin-top:1.2cqw}
-
-/* 缎带缝线与折角阴影 */
-.c-banner{outline:.38cqw dashed rgba(180,128,72,.55);outline-offset:-1.5cqw;
-  text-shadow:0 .35cqw 0 rgba(255,255,255,.75)}
-.c-banner::before{background:linear-gradient(90deg,#c4749a,#e8aec6)}
-.c-banner::after{background:linear-gradient(270deg,#c4749a,#e8aec6)}
-.c-suit{display:flex;align-items:center;gap:3cqw;width:54%}
-.c-suit::before,.c-suit::after{content:"";flex:1;height:.4cqw;border-radius:1cqw;
-  background:linear-gradient(90deg,transparent,rgba(201,138,75,.55))}
-.c-suit::after{background:linear-gradient(90deg,rgba(201,138,75,.55),transparent)}
-
-/* 牌背：菱格暗纹、月相、蕾丝印章圈 */
-.face-back{background:
-  linear-gradient(115deg,transparent 34%,rgba(255,255,255,.16) 48%,transparent 62%),
-  repeating-linear-gradient(45deg,rgba(255,240,220,.10) 0 .45cqw,transparent .45cqw 5.5cqw),
-  repeating-linear-gradient(-45deg,rgba(255,240,220,.10) 0 .45cqw,transparent .45cqw 5.5cqw),
-  radial-gradient(circle at 50% 38%,#f6c2d4,#e58fb2 56%,#c96f9a);
-  box-shadow:inset 0 0 0 .7cqw rgba(255,248,238,.75),inset 0 0 0 1.5cqw rgba(201,138,75,.45),
-    inset 0 0 7cqw rgba(150,60,100,.35)}
-.back-frame{box-shadow:inset 0 0 0 .45cqw rgba(201,138,75,.55),inset 0 0 0 1.15cqw rgba(255,240,220,.35)}
-.back-phases{position:absolute;left:50%;transform:translateX(-50%);z-index:1;pointer-events:none;
-  color:#ffe9d6;font-size:4.4cqw;letter-spacing:1.6cqw;text-indent:1.6cqw;line-height:1;white-space:nowrap;
-  text-shadow:0 .4cqw 1cqw rgba(150,70,100,.5)}
-.back-phases.top{top:4.2cqw}
-.back-phases.bottom{bottom:4.2cqw}
-.back-ring::after{content:"";position:absolute;inset:-3.4cqw;border-radius:50%;
-  border:.45cqw dashed rgba(255,233,214,.8)}
-.back-star{background:linear-gradient(180deg,#e59db8,#bf5f8c);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 .6cqw 0 rgba(201,138,75,.45))}
-/* 牌面小修正：牌组字不换行、宫廷印章不压符号、缎带收窄 */
-.c-suit{width:78%;white-space:nowrap}
-.c-banner{width:105%}
-.court-seal{bottom:2.4cqw;min-width:9.8cqw;height:9.8cqw;
-  background:radial-gradient(circle at 50% 34%,#fffdf7,#f6d3df 85%)}
-
 /* ===== 主界面少女风：樱花粉彩、奶油蕾丝、缎带与星星 ===== */
 /* 六种背景均为粉彩少女色（樱花粉为默认） */
 :root,html[data-theme="midnight"]{
@@ -920,258 +704,135 @@ footer .script{color:var(--rose-deep)}
   .daily{padding:14px 18px}
 }
 
-/* ===== 牌心场景：粉色线描——放射光、星轨、云纹、波浪（无居中圆徽记） ===== */
-.c-scene{width:108%;margin:1.5cqw -4% 0;display:block;height:auto;flex:none}
-.c-scene .sc-ray{stroke:#c98a4b;stroke-width:.8;stroke-linecap:round}
-.c-scene .sc-orbit{fill:none;stroke:color-mix(in srgb,var(--accent,#6d4a7a) 62%,#c98a4b);stroke-width:1}
-.c-scene .sc-orbit-dash{fill:none;stroke:color-mix(in srgb,var(--accent,#6d4a7a) 48%,transparent);
-  stroke-width:.9;stroke-dasharray:4 3.4}
-.c-scene .sc-orbit-dot{fill:none;stroke:rgba(201,138,75,.55);stroke-width:1.1;stroke-dasharray:.1 4.6;stroke-linecap:round}
-.c-scene .sc-planet{fill:#e59db8;stroke:#c98a4b;stroke-width:.7}
-.c-scene .sc-cloud{fill:rgba(255,252,248,.62);stroke:#d98aae;stroke-width:1.05;stroke-linejoin:round}
-.c-scene .sc-cloud-in{fill:none;stroke:rgba(217,138,174,.75);stroke-width:.85;stroke-linecap:round}
-.c-scene .sc-wave{fill:none;stroke-width:1.15;stroke-linecap:round}
-.c-scene .sc-sea{fill:rgba(240,171,196,.20)}
-.c-scene .sc-star{fill:#d9a45c}
-.c-scene .sc-star-pink{fill:#e59db8}
-.c-scene .sc-moon{fill:#f6d3df;stroke:#c98a4b;stroke-width:.9;stroke-linejoin:round}
-.c-scene .sc-chain{stroke:rgba(201,138,75,.75);stroke-width:1;stroke-dasharray:.1 3.6;stroke-linecap:round}
-.c-scene .sc-lotus{fill:rgba(248,205,224,.75);stroke:#cf7d9f;stroke-width:1;stroke-linejoin:round}
-.c-scene .sc-main{fill:color-mix(in srgb,var(--accent,#6d4a7a) 86%,#47253d);
-  font-family:var(--serif);text-anchor:middle}
-.c-scene .sc-pip{fill:color-mix(in srgb,var(--accent,#6d4a7a) 82%,#47253d);
-  font-family:var(--serif);text-anchor:middle}
-.c-scene .sc-seal{fill:#fffaf1;stroke:#c98a4b;stroke-width:1.1;stroke-linejoin:round}
-.c-scene .sc-seal-t{fill:#8a5a3a;font-family:var(--latin);font-weight:700;text-anchor:middle}
-.c-name{margin-top:2.5cqw}
-.c-flourish{margin-top:.8cqw}
+/* ===== 第一版牌面回归 · 日系甜美少女：粉嫩柔和、缎带蕾丝、星星樱花、干净清透 ===== */
+.tarot{filter:drop-shadow(0 4px 0 var(--shadow)) drop-shadow(0 14px 18px rgba(190,110,150,.18))}
+.face{border-radius:6cqw}
+.tarot::after{border-radius:6cqw}
 
-/* 牌背中央：星月天体垂饰（线描，无圆印章） */
-.back-celestial{width:54cqw;height:auto;display:block;margin:0 auto}
-.back-celestial .bc-line{stroke:#ffe9d6;stroke-width:1.1;fill:none;stroke-linecap:round}
-.back-celestial .bc-chain{stroke:rgba(255,233,214,.85);stroke-width:1.1;
-  stroke-dasharray:.1 3.8;stroke-linecap:round;fill:none}
-.back-celestial .bc-gold{stroke:#e9c48c}
-.back-celestial .bc-fill{fill:rgba(255,250,240,.92);stroke:#e9c48c;stroke-width:1.1;stroke-linejoin:round}
-.back-celestial .bc-pink{fill:#f6c2d4;stroke:#ffe9d6;stroke-width:1;stroke-linejoin:round}
-.back-celestial .bc-star{fill:#ffe9d6}
-.back-core .script{margin-top:5cqw}
+/* 正面：粉嫩外框 + 奶油牌心，留白干净 */
+.face-front{border:1cqw solid #e3a0ba;color:#5a2d43;
+  background:linear-gradient(165deg,#fbdce9,#f6bcd4 52%,#f0a8c4);
+  box-shadow:inset 0 0 0 .7cqw rgba(255,250,244,.85),inset 0 0 0 1.4cqw rgba(201,138,75,.38)}
+.front-frame{inset:5cqw;border:.5cqw solid rgba(201,138,75,.75);
+  border-radius:22cqw 22cqw 3cqw 3cqw;padding:8.5cqw 6.5cqw 5cqw;
+  background:
+    radial-gradient(circle,rgba(240,168,196,.16) 1.1px,transparent 1.4px) 0 0/21px 21px,
+    radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--accent,#c25484) 11%,#fffdf8),#fff8f1 62%,#fdf0e9);
+  box-shadow:inset 0 0 0 .45cqw rgba(255,255,255,.65)}
+.front-frame::after{inset:1.7cqw;border:.4cqw dashed rgba(224,150,180,.55);
+  border-radius:20cqw 20cqw 2.4cqw 2.4cqw}
 
-/* ===== 三条修正：关键词清晰、标题投影收敛、大阿卡纳专属画面 ===== */
-/* 1) 关键词：去掉压在它上方的花饰线，字加大加深，垫一层干净的奶油底 */
-.c-name{margin-top:2.2cqw}
+/* 四角小樱花 */
+.corner{position:absolute;color:#efa9c4;font-size:5.6cqw;line-height:1;z-index:1;pointer-events:none;
+  text-shadow:0 0 1.2cqw #fff8f1,0 0 1.2cqw #fff8f1}
+.corner.tl{top:9.5cqw;left:3.2cqw}.corner.tr{top:9.5cqw;right:3.2cqw}
+.corner.bl{bottom:2.4cqw;left:3.2cqw}.corner.br{bottom:2.4cqw;right:3.2cqw}
+
+/* 顶部缎带蝴蝶结，压在框线上 */
+.c-bow{position:absolute;top:0;left:50%;transform:translate(-50%,-58%);width:30cqw;height:auto;z-index:3;
+  pointer-events:none;filter:drop-shadow(0 .6cqw 1.2cqw rgba(190,100,140,.35))}
+
+/* 罗马数字，两侧细线与小爱心 */
+.c-roman{font-family:var(--latin);font-weight:600;font-size:6.6cqw;letter-spacing:.34em;text-indent:.34em;
+  color:color-mix(in srgb,var(--accent,#c25484) 70%,#8a5a3a);line-height:1;
+  display:flex;align-items:center;gap:3cqw;width:74%}
+.c-roman::before,.c-roman::after{content:"";flex:1;height:.42cqw;border-radius:1cqw;
+  background:linear-gradient(90deg,transparent,rgba(224,150,180,.8))}
+.c-roman::after{background:linear-gradient(90deg,rgba(224,150,180,.8),transparent)}
+
+/* 中央徽记：清透粉色泡泡圆 + 蕾丝虚线圈 + 小翅膀 + 星星樱花 */
+.c-emblem-wrap{position:relative;margin-top:5cqw;display:flex;align-items:center;justify-content:center}
+.c-emblem-wrap::before{content:"";position:absolute;width:61cqw;height:61cqw;border-radius:50%;
+  border:.45cqw dashed color-mix(in srgb,var(--accent,#c25484) 34%,transparent)}
+.c-emblem-wrap::after{content:"";position:absolute;width:55.5cqw;height:55.5cqw;border-radius:50%;
+  border:.4cqw solid color-mix(in srgb,var(--accent,#c25484) 16%,transparent)}
+.slot .c-emblem-wrap::before,.modal .c-emblem-wrap::before,.hero-card .c-emblem-wrap::before{
+  animation:spinSlow 52s linear infinite}
+.c-emblem-wrap .wing{position:absolute;top:34%;width:27cqw;height:auto;color:#f4c3d6;opacity:.9;z-index:0}
+.c-emblem-wrap .wing-l{left:-12cqw}
+.c-emblem-wrap .wing-r{right:-12cqw;transform:scaleX(-1)}
+.c-emblem{width:50cqw;height:50cqw;margin-top:0;border-radius:50%;z-index:1;position:relative;flex:none;
+  border:.65cqw solid color-mix(in srgb,var(--accent,#c25484) 42%,#e8b7c9);
+  background:
+    radial-gradient(circle at 32% 24%,rgba(255,255,255,.95),rgba(255,255,255,0) 42%),
+    radial-gradient(circle at 50% 42%,#fffdf8,color-mix(in srgb,var(--accent,#c25484) 13%,#fdf0f4) 72%,
+      color-mix(in srgb,var(--accent,#c25484) 20%,#f9dbe7));
+  box-shadow:0 1cqw 2.6cqw rgba(205,120,160,.28),inset 0 0 0 .5cqw rgba(255,255,255,.75)}
+.tarot .c-emblem::before{inset:2.4cqw;border-radius:50%;animation:none;
+  border:.42cqw dashed color-mix(in srgb,var(--accent,#c25484) 36%,transparent)}
+.c-emblem span{font-size:25cqw;line-height:1;
+  color:color-mix(in srgb,var(--accent,#c25484) 88%,#5a2d43);
+  text-shadow:0 .6cqw 0 rgba(248,205,224,.9)}
+.c-crown{position:absolute;left:50%;top:6.5cqw;transform:translateX(-50%);z-index:2;
+  font-size:7.5cqw;line-height:1;color:#d9a45c;text-shadow:0 .4cqw 0 rgba(248,205,224,.9)}
+.emblem-spark{position:absolute;z-index:2;line-height:1;pointer-events:none;color:#d9a45c}
+.emblem-spark.pink{color:#efa9c4}
+.slot .emblem-spark,.modal .emblem-spark,.hero-card .emblem-spark{animation:twinkleSoft 2.8s ease-in-out infinite}
+.emblem-petal{position:absolute;z-index:2;width:6.5cqw;height:6.5cqw;pointer-events:none;
+  border-radius:90% 6% 90% 6%;background:linear-gradient(135deg,#fbdce9,#f0a9c6);
+  box-shadow:inset 0 0 0 .4cqw rgba(255,255,255,.75);opacity:.95}
+.emblem-petal.pl{left:-3.5cqw;bottom:4cqw;transform:rotate(38deg)}
+.emblem-petal.pr{right:-3.5cqw;bottom:4cqw;transform:rotate(52deg) scaleX(-1)}
+
+/* 小阿卡纳数字：徽记下一排小星星 */
+.c-pips{margin-top:3.4cqw;font-size:4.6cqw;line-height:1;letter-spacing:1.6cqw;text-indent:1.6cqw;
+  color:#e0a0ba;min-height:4.6cqw}
+.c-pips:empty{margin-top:0;min-height:0}
+
+/* 牌名、英文花体字、关键词 */
+.c-name{font-size:11.5cqw;font-weight:900;letter-spacing:.32em;text-indent:.32em;line-height:1.3;
+  color:#5a2d43;margin-top:auto;padding-top:4cqw}
+.c-script{font-family:var(--script);line-height:1.3;margin-top:.5cqw;white-space:nowrap;max-width:100%;
+  overflow:hidden;text-overflow:ellipsis;
+  color:color-mix(in srgb,var(--accent,#c25484) 78%,#a04a6e)}
 .c-kw{font-size:6.9cqw;font-weight:600;color:#673c52;letter-spacing:.07em;line-height:1.55;
-  margin-top:3.2cqw;padding:1.1cqw 4cqw;max-width:100%;
-  background:rgba(255,252,247,.78);border:.38cqw solid rgba(224,150,180,.42);border-radius:3.6cqw;text-wrap:balance}
-.c-scene{width:104%;margin:1cqw -2% 0}
-/* 2) 大标题投影：从 3px 硬错位收成 1px 柔和底影，不再像套色印歪 */
+  margin-top:3cqw;padding:1.1cqw 4.5cqw;max-width:100%;text-wrap:balance;
+  background:rgba(255,252,247,.85);border:.38cqw solid rgba(224,150,180,.45);border-radius:3.6cqw}
+.c-suit{font-size:5.8cqw;letter-spacing:.42em;text-indent:.42em;margin-top:3cqw;color:#b07d97;line-height:1;
+  display:flex;align-items:center;gap:3cqw;width:80%;white-space:nowrap}
+.c-suit::before,.c-suit::after{content:"";flex:1;height:.4cqw;border-radius:1cqw;
+  background:linear-gradient(90deg,transparent,rgba(224,150,180,.65))}
+.c-suit::after{background:linear-gradient(90deg,rgba(224,150,180,.65),transparent)}
+
+/* 牌背：粉嫩底 + 月亮星星 + 小翅膀 + 花体字 */
+.face-back{border:1cqw solid #e3a0ba;
+  background:
+    radial-gradient(circle,rgba(255,250,244,.5) 1.2px,transparent 1.5px) 0 0/23px 23px,
+    radial-gradient(circle at 50% 36%,#f9c9da,#f2aec9 58%,#e893b8);
+  box-shadow:inset 0 0 0 .7cqw rgba(255,250,244,.8),inset 0 0 0 1.4cqw rgba(201,138,75,.35)}
+.face-back::before,.face-back::after{display:none}
+.back-frame{position:absolute;inset:5cqw;border:.5cqw solid rgba(255,248,238,.95);
+  border-radius:22cqw 22cqw 3cqw 3cqw;display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 .45cqw rgba(201,138,75,.45)}
+.back-frame::after{content:"";position:absolute;inset:1.7cqw;border:.4cqw dashed rgba(255,248,238,.7);
+  border-radius:20cqw 20cqw 2.4cqw 2.4cqw;pointer-events:none}
+.back-frame .corner{color:#fff3e2;opacity:.95;text-shadow:0 0 1.2cqw rgba(220,130,170,.8)}
+.back-core{color:#fff6e8;text-align:center;position:relative;z-index:1}
+.back-seal{position:relative;display:flex;align-items:center;justify-content:center}
+.back-seal .wing{position:absolute;top:30%;width:29cqw;height:auto;color:#fbdce9;opacity:.95;
+  filter:drop-shadow(0 .5cqw 0 rgba(200,110,150,.35))}
+.back-seal .wing-l{left:-23cqw}
+.back-seal .wing-r{right:-23cqw;transform:scaleX(-1)}
+.back-halo{width:38cqw;height:38cqw;border-radius:50%;position:relative;z-index:1;flex:none;
+  border:.65cqw solid rgba(255,240,220,.95);display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 50% 36%,rgba(255,252,246,.95),rgba(249,214,228,.9) 78%);
+  box-shadow:0 1cqw 3cqw rgba(200,110,150,.35),inset 0 0 0 .5cqw rgba(201,138,75,.4)}
+.back-halo::before{content:"";position:absolute;inset:2.4cqw;border-radius:50%;
+  border:.42cqw dashed rgba(201,138,75,.6)}
+.back-core .moon{font-size:21cqw;line-height:1;display:block;color:#e8a13c;
+  text-shadow:0 .6cqw 0 rgba(248,205,224,.9)}
+.back-core .star{font-size:8.5cqw;line-height:1;color:#e58fb2;display:block;margin-top:4.5cqw}
+.back-core .script{font-size:14.5cqw;color:#fff6e8;display:block;margin-top:4cqw;line-height:1.2;
+  text-shadow:0 .6cqw 1.6cqw rgba(200,110,150,.5)}
+.back-hearts{display:block;margin-top:3.5cqw;font-size:5.6cqw;letter-spacing:2.2cqw;text-indent:2.2cqw;
+  line-height:1;color:#ffe3ee}
+
+/* 大标题投影保持柔和（沿用之前的修正） */
 .hero h1,.sec-head h2{text-shadow:1px 1px 0 var(--title-shadow)}
-/* 3) 专属画面用到的线描元素 */
-.c-scene .sc-l{fill:none;stroke:color-mix(in srgb,var(--accent,#6d4a7a) 68%,#8a5a3a);
-  stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.c-scene .sc-l2{fill:none;stroke:rgba(207,125,159,.8);stroke-width:1.3;
-  stroke-linecap:round;stroke-linejoin:round}
-.c-scene .sc-hill{fill:color-mix(in srgb,var(--accent,#6d4a7a) 16%,#f8dfe9);
-  stroke:rgba(207,125,159,.55);stroke-width:1.1;stroke-linejoin:round}
-.c-scene .sc-hill-line{fill:none;stroke:rgba(207,125,159,.6);stroke-width:1.1;stroke-linecap:round}
-.c-scene .sc-petal{fill:#f2c4d4;stroke:#cf7d9f;stroke-width:.9}
-.c-scene .sc-petal-w{fill:#fffaf1;stroke:#c98a4b;stroke-width:.9}
-.c-scene .sc-petal-sun{fill:#f6d488;stroke:#c98a4b;stroke-width:.9}
-.c-scene .sc-flower-c{fill:#e9c48c;stroke:#c98a4b;stroke-width:.9}
-.c-scene .sc-sun{fill:#f9e2ae;stroke:#c98a4b;stroke-width:1.3}
-.c-scene .sc-sun-in{fill:none;stroke:rgba(201,138,75,.7);stroke-width:1.1}
-.c-scene .sc-heart{fill:rgba(242,196,212,.75);stroke:#c25484;stroke-width:1.6;stroke-linejoin:round}
-.c-scene .sc-heart2{fill:color-mix(in srgb,var(--accent,#6d4a7a) 30%,#f8dfe9);
-  stroke:color-mix(in srgb,var(--accent,#6d4a7a) 75%,#8a5a3a);stroke-width:1.6;stroke-linejoin:round}
-.c-scene .sc-cup{fill:rgba(255,250,241,.85);stroke:#c98a4b;stroke-width:1.4;stroke-linejoin:round}
-.c-scene .sc-blade{fill:rgba(255,252,248,.9);stroke:color-mix(in srgb,var(--accent,#6d4a7a) 70%,#8a5a3a);
-  stroke-width:1.3;stroke-linejoin:round}
-.c-scene .sc-key{fill:none;stroke:#c98a4b;stroke-width:2.2}
-.c-scene .sc-pillar{fill:rgba(255,250,241,.8);stroke:#c98a4b;stroke-width:1.2}
-.c-scene .sc-pillar-dark{fill:color-mix(in srgb,var(--accent,#6d4a7a) 55%,#47253d);stroke:#8a5a3a;stroke-width:1.2}
-.c-scene .sc-cliff{fill:color-mix(in srgb,var(--accent,#6d4a7a) 20%,#f3e2ec);
-  stroke:rgba(160,95,125,.7);stroke-width:1.3;stroke-linejoin:round}
-.c-scene .sc-dots{fill:none;stroke:#c98a4b;stroke-width:1.6;stroke-dasharray:.1 6;stroke-linecap:round}
-.c-scene .sc-table{fill:none;stroke:#b9834a;stroke-width:2;stroke-linecap:round}
-.c-scene .sc-veil{fill:rgba(248,205,224,.4);stroke:rgba(207,125,159,.75);stroke-width:1.3;stroke-linejoin:round}
-.c-scene .sc-mtn{fill:color-mix(in srgb,var(--accent,#6d4a7a) 15%,#f6e3ee);
-  stroke:rgba(160,95,125,.6);stroke-width:1.2;stroke-linejoin:round}
-.c-scene .sc-throne,.c-scene .sc-tower,.c-scene .sc-tower2{fill:rgba(255,250,241,.85);
-  stroke:color-mix(in srgb,var(--accent,#6d4a7a) 65%,#8a5a3a);stroke-width:1.5;stroke-linejoin:round}
-.c-scene .sc-arch{fill:none;stroke:#c98a4b;stroke-width:2}
-.c-scene .sc-arch2{fill:none;stroke:rgba(207,125,159,.7);stroke-width:1.3}
-.c-scene .sc-crown{fill:#f6d488;stroke:#c98a4b;stroke-width:1.4;stroke-linejoin:round}
-.c-scene .sc-bow{fill:#efa9c4;stroke:#c98a4b;stroke-width:1.3;stroke-linejoin:round}
-.c-scene .sc-canopy{fill:color-mix(in srgb,var(--accent,#6d4a7a) 22%,#f8dfe9);
-  stroke:rgba(160,95,125,.7);stroke-width:1.3;stroke-linejoin:round}
-.c-scene .sc-wheel{fill:rgba(255,250,241,.55);stroke:#c98a4b;stroke-width:1.8}
-.c-scene .sc-wheel2{fill:none;stroke:rgba(207,125,159,.7);stroke-width:1.2;stroke-dasharray:4 3.4}
-.c-scene .sc-wreath{fill:none;stroke:rgba(150,175,130,.85);stroke-width:2.4;stroke-dasharray:5 3.6}
-.c-scene .sc-wreath2{fill:none;stroke:rgba(201,138,75,.65);stroke-width:1.2;stroke-dasharray:3.4 3}
-.c-scene .sc-paw{fill:rgba(242,196,212,.85);stroke:#cf7d9f;stroke-width:1}
-.c-scene .sc-lantern{fill:rgba(255,244,214,.9);stroke:#c98a4b;stroke-width:1.5}
-.c-scene .sc-pan{fill:#f6d488;stroke:#c98a4b;stroke-width:1.3;stroke-linejoin:round}
-.c-scene .sc-flag{fill:rgba(255,250,241,.88);stroke:#cf7d9f;stroke-width:1.4;stroke-linejoin:round}
-.c-scene .sc-stream{fill:none;stroke:rgba(113,131,184,.85);stroke-width:2.2;stroke-linecap:round}
-.c-scene .sc-stream2{fill:none;stroke:rgba(217,138,174,.8);stroke-width:1.5;stroke-linecap:round}
-.c-scene .sc-chain2{fill:none;stroke:#8a5a3a;stroke-width:2.4;stroke-dasharray:5 3.4;stroke-linecap:round}
-.c-scene .sc-lock{fill:#f6d488;stroke:#c98a4b;stroke-width:1.4}
-.c-scene .sc-bolt{fill:#f6d488;stroke:#c98a4b;stroke-width:1.3;stroke-linejoin:round}
-.c-scene .sc-bigstar{fill:color-mix(in srgb,var(--accent,#6d4a7a) 78%,#47253d);
-  stroke:#c98a4b;stroke-width:1.2;stroke-linejoin:round}
-.c-scene .sc-drop{fill:rgba(190,205,240,.8);stroke:rgba(113,131,184,.8);stroke-width:1}
-.c-scene .sc-horn{fill:#f2c4d4;stroke:#c98a4b;stroke-width:1.4;stroke-linejoin:round}
-.c-scene .sc-bubble{fill:rgba(255,255,255,.55);stroke:rgba(113,131,184,.65);stroke-width:1}
-.c-scene .sc-wind{fill:none;stroke:rgba(150,140,200,.75);stroke-width:1.5;stroke-linecap:round}
-
-/* ===== 牌面精致化：满版插画窗、细密线描、雕花符号、繁复边框 ===== */
-.c-scene .sc-sky{fill:url(#lunaSky)}
-.c-scene .sc-glow{fill:url(#lunaGlow)}
-.c-scene .sc-rayfine{fill:none;stroke:#c98a4b;stroke-width:.55;stroke-linecap:round}
-.c-scene .sc-orbit2{fill:none;stroke:rgba(180,128,72,.48);stroke-width:.7;stroke-dasharray:3 3}
-.c-scene .sc-orbit3{fill:none;stroke:rgba(207,125,159,.55);stroke-width:1.05;stroke-dasharray:.1 4.2;stroke-linecap:round}
-.c-scene .sc-stipple{fill:none;stroke:rgba(190,120,155,.5);stroke-width:1.7;stroke-linecap:round}
-.c-scene .sc-stipple-g{fill:none;stroke:rgba(201,138,75,.55);stroke-width:1.5;stroke-linecap:round}
-.c-scene .sc-dhill{fill:rgba(216,190,232,.34);stroke:rgba(180,150,205,.42);stroke-width:.8;stroke-linejoin:round}
-.c-scene .sc-vine{fill:none;stroke:#8aa87a;stroke-width:1.1;stroke-linecap:round}
-.c-scene .sc-leaf{fill:#b5d2a4;stroke:#7a9a6d;stroke-width:.7;stroke-linejoin:round}
-.c-scene .sc-leaf-p{fill:#f2c4d4;stroke:#cf7d9f;stroke-width:.7;stroke-linejoin:round}
-.c-scene .sc-fall{fill:rgba(244,180,205,.82);stroke:rgba(207,125,159,.7);stroke-width:.6;stroke-linejoin:round}
-.c-scene .sc-archline{fill:none;stroke:#c98a4b;stroke-width:1.7}
-.c-scene .sc-archdash{fill:none;stroke:rgba(207,125,159,.8);stroke-width:.8;stroke-dasharray:3.5 2.8}
-.c-scene .sc-cloud-back{fill:rgba(246,205,224,.55);stroke:rgba(217,138,174,.6);stroke-width:.9;stroke-linejoin:round}
-.c-scene .sc-sea2{fill:url(#lunaSea)}
-.c-scene .sc-grass{fill:none;stroke:#8aa87a;stroke-width:.95;stroke-linecap:round}
-.c-scene .sc-foam{fill:none;stroke:rgba(255,255,255,.9);stroke-width:1.05;stroke-linecap:round}
-.c-scene .sc-ripple{fill:none;stroke:rgba(150,130,200,.55);stroke-width:.85}
-.c-scene .sc-pad{fill:rgba(168,198,154,.75);stroke:#7a9a6d;stroke-width:.9;stroke-linejoin:round}
-.c-scene .sc-stone{fill:rgba(230,214,228,.85);stroke:rgba(170,140,165,.8);stroke-width:.8}
-/* 雕花花色符号 */
-.c-scene .em-wood{fill:url(#lunaPink);stroke:#a85a3f;stroke-width:1.15;stroke-linejoin:round}
-.c-scene .em-band{fill:none;stroke:#c98a4b;stroke-width:1.5;stroke-linecap:round}
-.c-scene .em-gem{fill:#e58fb2;stroke:#c98a4b;stroke-width:.9}
-.c-scene .em-cup{fill:url(#lunaPink);stroke:#c98a4b;stroke-width:1.25;stroke-linejoin:round}
-.c-scene .em-rim{fill:#fffaf1;stroke:#c98a4b;stroke-width:1.1}
-.c-scene .em-liquid{fill:rgba(229,143,178,.75)}
-.c-scene .em-line{fill:none;stroke:#b9834a;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
-.c-scene .em-star{fill:#c98a4b}
-.c-scene .em-blade{fill:url(#lunaBlade);stroke:color-mix(in srgb,var(--accent,#6d4a7a) 70%,#8a5a3a);stroke-width:1.15;stroke-linejoin:round}
-.c-scene .em-gold{fill:url(#lunaGold);stroke:#a87f4e;stroke-width:1.05;stroke-linejoin:round}
-.c-scene .em-grip{fill:#c98aa8;stroke:#8a5a3a;stroke-width:1}
-.c-scene .em-coin{fill:url(#lunaGold);stroke:#a87f4e;stroke-width:1.3}
-.c-scene .em-bead{fill:none;stroke:#fff3e2;stroke-width:1.6;stroke-dasharray:.1 3.4;stroke-linecap:round}
-.c-scene .em-ring{fill:none;stroke:#a87f4e;stroke-width:.95}
-.c-scene .em-penta{fill:rgba(248,205,224,.72);stroke:#a87f4e;stroke-width:1.15;stroke-linejoin:round}
-/* 牌框：菱格暗纹 + 更繁复的金线花藤角饰 + 纸面细纹 */
-.face-front{background:
-  repeating-linear-gradient(45deg,rgba(255,255,255,.13) 0 .4cqw,transparent .4cqw 4.6cqw),
-  repeating-linear-gradient(-45deg,rgba(255,255,255,.13) 0 .4cqw,transparent .4cqw 4.6cqw),
-  linear-gradient(115deg,transparent 32%,rgba(255,255,255,.22) 47%,transparent 62%),
-  linear-gradient(165deg,#f9d3e0,#f0abc4 48%,#e08fb0)}
-.front-frame{background:
-    radial-gradient(circle at 14% 10%,rgba(229,169,188,.34) 0 .5cqw,transparent .78cqw),
-    radial-gradient(circle at 88% 8%,rgba(201,138,75,.36) 0 .45cqw,transparent .72cqw),
-    radial-gradient(120% 90% at 50% 42%,transparent 56%,rgba(214,150,175,.24)),
-    radial-gradient(circle,rgba(214,150,175,.20) 1.1px,transparent 1.4px) 0 0/15px 15px,
-    repeating-linear-gradient(0deg,rgba(201,138,75,.045) 0 1px,transparent 1px 5px),
-    radial-gradient(circle at 50% 32%,color-mix(in srgb,var(--accent,#6d4a7a) 12%,#fffaf1),#fdf3e7 66%)}
-.corner{width:14.5cqw;height:14.5cqw;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M4 46V19Q4 4 19 4h25' fill='none' stroke='%23c98a4b' stroke-width='1.8'/%3E%3Cpath d='M9.5 46V20Q9.5 9.5 20 9.5h24' fill='none' stroke='%23e0a0ba' stroke-width='1.2'/%3E%3Cpath d='M15 46V23Q15 15 23 15h21' fill='none' stroke='%23c98a4b' stroke-width='.9' stroke-dasharray='2.6 2.2'/%3E%3Cpath d='M14 17c3-5.5 9.5-6.5 13-2.4-3 4.8-9.5 5.4-13 2.4Z' fill='%23f2c4d4' stroke='%23cf7d9f' stroke-width='.8'/%3E%3Cpath d='M17 14c-5.5 3-6.5 9.5-2.4 13 4.8-3 5.4-9.5 2.4-13Z' fill='%23b5d2a4' stroke='%237a9a6d' stroke-width='.8'/%3E%3Ccircle cx='9.5' cy='9.5' r='3.4' fill='%23efa9c4' stroke='%23c98a4b' stroke-width='1'/%3E%3Ccircle cx='9.5' cy='9.5' r='1.7' fill='%23f8cede'/%3E%3Ccircle cx='9.5' cy='9.5' r='.7' fill='%23c98a4b'/%3E%3Cpath d='M30 6.5l1.1 2.4 2.4 1.1-2.4 1.1L30 13.5l-1.1-2.4-2.4-1.1 2.4-1.1Z' fill='%23c98a4b'/%3E%3Cpath d='M6.5 30l1.1 2.4 2.4 1.1-2.4 1.1L6.5 37.5l-1.1-2.4-2.4-1.1 2.4-1.1Z' fill='%23df9fb8'/%3E%3C/svg%3E") center/contain no-repeat}
-.c-name{text-shadow:0 .45cqw 0 rgba(246,211,223,.9)}
-.c-banner{background:
-  radial-gradient(circle,rgba(201,138,75,.28) 1px,transparent 1.3px) 0 0/11px 11px,
-  linear-gradient(180deg,#fffaf0,#f9e3cf)}
-.crest-ring{box-shadow:0 .5cqw 1.6cqw rgba(140,70,100,.35),inset 0 0 0 .45cqw rgba(255,255,255,.8),inset 0 0 0 .95cqw rgba(201,138,75,.35)}
-.face-back{background:
-  linear-gradient(115deg,transparent 34%,rgba(255,255,255,.18) 48%,transparent 62%),
-  repeating-linear-gradient(45deg,rgba(255,240,220,.13) 0 .4cqw,transparent .4cqw 4.4cqw),
-  repeating-linear-gradient(-45deg,rgba(255,240,220,.13) 0 .4cqw,transparent .4cqw 4.4cqw),
-  radial-gradient(circle,rgba(255,244,230,.4) 1.2px,transparent 1.5px) 0 0/19px 19px,
-  radial-gradient(circle at 50% 38%,#f6c2d4,#e58fb2 56%,#c96f9a)}
-.back-celestial{width:58cqw}
-
-/* ===== 排线做扎实：铜版/钢笔式细密排线，疏密有节奏、方向成体系 ===== */
-.c-scene{width:112%;margin:.5cqw -6% 0}
-.c-scene .h-pink{fill:url(#hatchPink)}
-.c-scene .h-gold{fill:url(#hatchGold)}
-.c-scene .h-dense{fill:url(#hatchDense)}
-.c-scene .h-cross{fill:url(#hatchCross)}
-.c-scene .h-lav{fill:url(#hatchLav)}
-.c-scene .h-sage{fill:url(#hatchSage)}
-.c-scene .h-mauve{fill:url(#hatchMauve)}
-.c-scene .sc-contour{fill:none;stroke:#cf7d9f;stroke-width:.6}
-.c-scene .sc-contour-g{fill:none;stroke:#c98a4b;stroke-width:.55}
-.c-scene .sc-hatchline{fill:none;stroke:#c4749a;stroke-width:.62;stroke-linecap:round}
-.c-scene .sc-hatchline-g{fill:none;stroke:#b9834a;stroke-width:.58;stroke-linecap:round}
-.c-scene .sc-hatchline-l{fill:none;stroke:#9a86c4;stroke-width:.6;stroke-linecap:round}
-/* 建筑/山体/帷幕等大面改排线填充，不再是平涂空面 */
-.c-scene .sc-mtn{fill:url(#hatchLav)}
-.c-scene .sc-cliff{fill:url(#hatchMauve)}
-.c-scene .sc-throne,.c-scene .sc-tower,.c-scene .sc-tower2{fill:url(#hatchPink)}
-.c-scene .sc-pillar{fill:url(#hatchGold)}
-.c-scene .sc-canopy{fill:url(#hatchPink)}
-.c-scene .sc-veil{fill:url(#hatchPink)}
-.c-scene .sc-flag{fill:url(#hatchPink)}
-.c-scene .sc-horn{fill:url(#hatchGold)}
-.c-scene .sc-cloud{fill:rgba(255,252,248,.78)}
-.c-scene .sc-bigstar{fill:color-mix(in srgb,var(--accent,#6d4a7a) 42%,#b84a7a)}
-.c-scene .sc-main{fill:color-mix(in srgb,var(--accent,#6d4a7a) 55%,#8a3a5e)}
-.c-scene .sc-heart{fill:url(#hatchPink)}
-.c-scene .sc-heart2{fill:url(#hatchDense)}
-.c-scene .sc-lantern{fill:url(#hatchGold)}
-.c-scene .sc-pan{fill:url(#hatchGold)}
-.c-scene .sc-crown{fill:url(#hatchGold)}
-.c-scene .sc-bow{fill:url(#hatchPink)}
-.c-scene .sc-lock{fill:url(#hatchGold)}
-.c-scene .sc-bolt{fill:url(#hatchGold)}
-/* 粉金外框与牌背：细密斜排线，像刻出来的纸面 */
-.face-front{background:
-  repeating-linear-gradient(38deg,rgba(160,70,105,.16) 0 1px,transparent 1px 3.4px),
-  repeating-linear-gradient(-38deg,rgba(255,255,255,.20) 0 1px,transparent 1px 4.6px),
-  linear-gradient(115deg,transparent 32%,rgba(255,255,255,.20) 47%,transparent 62%),
-  linear-gradient(165deg,#f9d3e0,#f0abc4 48%,#e08fb0)}
-.face-back{background:
-  repeating-linear-gradient(38deg,rgba(150,60,100,.18) 0 1px,transparent 1px 3.4px),
-  repeating-linear-gradient(-38deg,rgba(255,240,220,.22) 0 1px,transparent 1px 4.6px),
-  radial-gradient(circle,rgba(255,244,230,.4) 1.2px,transparent 1.5px) 0 0/19px 19px,
-  radial-gradient(circle at 50% 38%,#f6c2d4,#e58fb2 56%,#c96f9a)}
-.c-banner{background:
-  repeating-linear-gradient(38deg,rgba(201,138,75,.14) 0 1px,transparent 1px 3.2px),
-  linear-gradient(180deg,#fffaf0,#f9e3cf)}
 </style>
 </head>
 <body>
 <canvas id="fx" aria-hidden="true"></canvas>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-<linearGradient id="lunaSky" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#fff8ec"/><stop offset=".42" stop-color="#fce3ee"/>
-<stop offset=".76" stop-color="#f6c2d8"/><stop offset="1" stop-color="#eda9c6"/></linearGradient>
-<radialGradient id="lunaGlow" cx=".5" cy=".5" r=".5">
-<stop offset="0" stop-color="#fffdf4" stop-opacity=".95"/>
-<stop offset=".55" stop-color="#fbe3ee" stop-opacity=".55"/>
-<stop offset="1" stop-color="#f8cede" stop-opacity="0"/></radialGradient>
-<linearGradient id="lunaGold" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#f6d488"/><stop offset=".55" stop-color="#e0aa5e"/>
-<stop offset="1" stop-color="#c98a4b"/></linearGradient>
-<linearGradient id="lunaPink" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#fff3f7"/><stop offset=".5" stop-color="#f6c2d4"/>
-<stop offset="1" stop-color="#e58fb2"/></linearGradient>
-<linearGradient id="lunaSea" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#f6c2d4" stop-opacity=".28"/>
-<stop offset="1" stop-color="#d98bb0" stop-opacity=".5"/></linearGradient>
-<linearGradient id="lunaBlade" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#ece5f4"/>
-<stop offset="1" stop-color="#c4b4d6"/></linearGradient>
-<clipPath id="lunaArch"><path d="M10 144 L10 64 Q10 8 100 8 Q190 8 190 64 L190 144 Q100 136 10 144Z"/></clipPath>
-<pattern id="hatchPink" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="3" stroke="#cf7d9f" stroke-width=".7"/></pattern>
-<pattern id="hatchGold" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#b9834a" stroke-width=".65"/></pattern>
-<pattern id="hatchDense" width="2.1" height="2.1" patternUnits="userSpaceOnUse" patternTransform="rotate(52)"><line x1="0" y1="0" x2="0" y2="2.1" stroke="#c05a84" stroke-width=".6"/></pattern>
-<pattern id="hatchCross" width="3.4" height="3.4" patternUnits="userSpaceOnUse"><path d="M0 3.4L3.4 0M0 0L3.4 3.4" stroke="#c4749a" stroke-width=".55" fill="none"/></pattern>
-<pattern id="hatchLav" width="2.8" height="2.8" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)"><line x1="0" y1="0" x2="0" y2="2.8" stroke="#9a86c4" stroke-width=".65"/></pattern>
-<pattern id="hatchSage" width="2.9" height="2.9" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><line x1="0" y1="0" x2="0" y2="2.9" stroke="#7a9a6d" stroke-width=".65"/></pattern>
-<pattern id="hatchMauve" width="2.6" height="2.6" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="2.6" y2="0" stroke="#a86a8a" stroke-width=".6"/></pattern>
-</defs></svg>
-
 <div class="wrap">
 
   <header class="topbar">
@@ -1452,688 +1113,86 @@ var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function firstKw(kw){return kw.split("·")[0].trim()}
 
-/* ================= 牌面渲染（小樱牌式粉金框与缎带横幅，纯符号无人物） ================= */
+/* ================= 牌面渲染（第一版版式 · 日系甜美少女，纯符号无人物） ================= */
 function wingSVG(cls){
   return '<svg class="wing '+cls+'" viewBox="0 0 64 36" aria-hidden="true" focusable="false">'
-   +'<path d="M63 6C48 2 30 6 16 16L6 24c8-1 14 0 19 3-7 2-14 5-20 8 17 1 39-5 51-17 4-4 6-8 7-12Z" fill="currentColor" stroke="rgba(180,128,72,.65)" stroke-width="1.1"/>'
-   +'<path d="M60 12C47 9 32 13 20 21l-8 6c7 0 13 1 17 3-6 2-12 4-17 6 15 0 34-6 44-16 2-2 3-5 4-8Z" fill="rgba(255,248,238,.42)"/>'
-   +'<path d="M57 9C44 7 30 11 20 19M52 17c-12 0-24 4-32 10M45 24c-9 1-18 4-25 8" fill="none" stroke="rgba(180,128,72,.65)" stroke-width="1.4" stroke-linecap="round"/>'
-   +'<path d="M54 13q-3 4-8 5M46 17q-3 4-8 5M38 21q-3 3-7 4M58 8q-2 4-6 6" fill="none" stroke="rgba(255,248,238,.75)" stroke-width="1.2" stroke-linecap="round"/>'
-   +'<path d="M50 26q-4 3-9 3M41 29q-4 2-8 2" fill="none" stroke="rgba(180,128,72,.5)" stroke-width="1.1" stroke-linecap="round"/>'
+   +'<path d="M63 6C48 2 30 6 16 16L6 24c8-1 14 0 19 3-7 2-14 5-20 8 17 1 39-5 51-17 4-4 6-8 7-12Z" fill="currentColor" stroke="rgba(201,138,75,.45)" stroke-width="1.1"/>'
+   +'<path d="M60 12C47 9 32 13 20 21l-8 6c7 0 13 1 17 3-6 2-12 4-17 6 15 0 34-6 44-16 2-2 3-5 4-8Z" fill="rgba(255,250,244,.5)"/>'
+   +'<path d="M57 9C44 7 30 11 20 19M52 17c-12 0-24 4-32 10" fill="none" stroke="rgba(201,138,75,.5)" stroke-width="1.4" stroke-linecap="round"/>'
+   +'</svg>';
+}
+function bowSVG(){
+  return '<svg class="c-bow" viewBox="0 0 72 40" aria-hidden="true" focusable="false">'
+   +'<path d="M33 17C24 6 8 2 5 10 2 18 14 27 33 22Z" fill="#f6bcd4" stroke="#d97ba4" stroke-width="1.6" stroke-linejoin="round"/>'
+   +'<path d="M39 17C48 6 64 2 67 10 70 18 58 27 39 22Z" fill="#f6bcd4" stroke="#d97ba4" stroke-width="1.6" stroke-linejoin="round"/>'
+   +'<path d="M31 22 24 37l7-3 4 4 1-14Z" fill="#f2aec9" stroke="#d97ba4" stroke-width="1.4" stroke-linejoin="round"/>'
+   +'<path d="M41 22l7 15-7-3-4 4-1-14Z" fill="#f2aec9" stroke="#d97ba4" stroke-width="1.4" stroke-linejoin="round"/>'
+   +'<circle cx="15" cy="13" r="1.7" fill="#fff8f1"/><circle cx="23" cy="17" r="1.4" fill="#fff8f1"/>'
+   +'<circle cx="57" cy="13" r="1.7" fill="#fff8f1"/><circle cx="49" cy="17" r="1.4" fill="#fff8f1"/>'
+   +'<rect x="31.5" y="14.5" width="9" height="10" rx="3.5" fill="#efa9c4" stroke="#d97ba4" stroke-width="1.5"/>'
+   +'<path d="M36 17.2l.9 1.9 1.9.9-1.9.9-.9 1.9-.9-1.9-1.9-.9 1.9-.9Z" fill="#fff3e2"/>'
    +'</svg>';
 }
 function cornersHTML(){
-  return '<span class="corner tl" aria-hidden="true"></span><span class="corner tr" aria-hidden="true"></span>'
-   +'<span class="corner bl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span>'
-   +'<span class="gem gem-l" aria-hidden="true">◆</span><span class="gem gem-r" aria-hidden="true">◆</span>';
-}
-function starPath(cx,cy,r){
-  cx=+cx;cy=+cy;r=+r;
-  var q=r*0.18;
-  function n(v){return v.toFixed(1)}
-  return "M"+n(cx)+" "+n(cy-r)+" Q"+n(cx+q)+" "+n(cy-q)+" "+n(cx+r)+" "+n(cy)
-    +" Q"+n(cx+q)+" "+n(cy+q)+" "+n(cx)+" "+n(cy+r)
-    +" Q"+n(cx-q)+" "+n(cy+q)+" "+n(cx-r)+" "+n(cy)
-    +" Q"+n(cx-q)+" "+n(cy-q)+" "+n(cx)+" "+n(cy-r)+"Z";
+  return '<span class="corner tl" aria-hidden="true">❀</span><span class="corner tr" aria-hidden="true">❀</span>'
+   +'<span class="corner bl" aria-hidden="true">❀</span><span class="corner br" aria-hidden="true">❀</span>';
 }
 function backFaceHTML(){
-  var rays="";
-  for(var i=0;i<24;i++){
-    var a=i*Math.PI/12, r1=19, r2=i%3===0?32:(i%2?25:29);
-    rays+='<line class="bc-line bc-gold" x1="'+(60+Math.cos(a)*r1).toFixed(1)+'" y1="'+(74+Math.sin(a)*r1).toFixed(1)
-      +'" x2="'+(60+Math.cos(a)*r2).toFixed(1)+'" y2="'+(74+Math.sin(a)*r2).toFixed(1)+'"/>';
-  }
-  var celestial='<svg class="back-celestial" viewBox="0 0 120 152" aria-hidden="true" focusable="false">'
-   +'<line class="bc-chain" x1="60" y1="2" x2="60" y2="146"/>'
-   +'<line class="bc-chain" x1="24" y1="18" x2="24" y2="104"/>'
-   +'<line class="bc-chain" x1="96" y1="18" x2="96" y2="104"/>'
-   +'<path class="bc-fill" d="M71 8a15 15 0 1 0 0 30 12 12 0 1 1 0-30Z"/>'
-   +'<path class="bc-star" d="'+starPath(24,30,6)+'"/>'
-   +'<circle class="bc-pink" cx="24" cy="52" r="5.5"/>'
-   +'<path class="bc-pink" d="M29 66a8 8 0 1 0 0 16 6.4 6.4 0 1 1 0-16Z"/>'
-   +'<path class="bc-star" d="'+starPath(24,100,5)+'"/>'
-   +'<path class="bc-star" d="'+starPath(96,30,6)+'"/>'
-   +'<circle class="bc-pink" cx="96" cy="52" r="5.5"/>'
-   +'<path class="bc-pink" d="M91 66a8 8 0 1 1 0 16 6.4 6.4 0 1 0 0-16Z"/>'
-   +'<path class="bc-star" d="'+starPath(96,100,5)+'"/>'
-   +rays
-   +'<circle class="bc-fill" cx="60" cy="74" r="16"/>'
-   +'<circle class="bc-line bc-gold" cx="60" cy="74" r="11.5" stroke-dasharray="2.5 2.5"/>'
-   +'<path class="bc-pink" d="M66.5 65.5a9.5 9.5 0 1 0 0 17 7.6 7.6 0 1 1 0-17Z"/>'
-   +'<path class="bc-star" d="'+starPath(60,118,7)+'"/>'
-   +'<circle class="bc-pink" cx="60" cy="133" r="4"/>'
-   +'<path class="bc-fill" d="M52 143a9 9 0 0 0 16 0 7.2 7.2 0 0 1-16 0Z"/>'
-   +'<ellipse class="bc-line" cx="60" cy="74" rx="42" ry="30" transform="rotate(-14 60 74)" stroke-dasharray="3 3.4" opacity=".65"/>'
-   +'<ellipse class="bc-line bc-gold" cx="60" cy="74" rx="34" ry="44" transform="rotate(10 60 74)" stroke-dasharray=".1 4.4" opacity=".8"/>'
-   +'<path class="bc-star" d="'+starPath(42,44,4)+'"/><path class="bc-star" d="'+starPath(78,44,4)+'"/>'
-   +'<path class="bc-star" d="'+starPath(38,108,4.5)+'"/><path class="bc-star" d="'+starPath(82,108,4.5)+'"/>'
-   +'<circle class="bc-pink" cx="42" cy="88" r="3"/><circle class="bc-pink" cx="78" cy="88" r="3"/>'
-   +'<path class="bc-chain" d="M12 40v72M108 40v72"/>'
-   +'<path class="bc-star" d="'+starPath(12,80,4.5)+'"/><path class="bc-star" d="'+starPath(108,80,4.5)+'"/>'
-   +'</svg>';
   return '<div class="face face-back"><div class="back-frame">'+cornersHTML()
-   +'<span class="back-phases top" aria-hidden="true">☾ ○ ☽</span>'
-   +'<div class="back-core">'+celestial
-   +'<span class="script">Luna Rose</span><span class="back-sub">✦ ☾ ✦</span></div>'
-   +'<span class="back-phases bottom" aria-hidden="true">☽ ○ ☾</span>'
-   +'</div></div>';
+   +'<div class="back-core">'
+   +'<div class="back-seal">'+wingSVG("wing-l")
+   +'<span class="back-halo"><span class="moon">☾</span></span>'
+   +wingSVG("wing-r")+'</div>'
+   +'<span class="star">★</span>'
+   +'<span class="script">Luna Rose</span>'
+   +'<span class="back-hearts" aria-hidden="true">♡ ✦ ♡</span>'
+   +'</div></div></div>';
 }
-/* 牌心内容：大牌是光晕中的主符号；小牌按数字排牌点，宫廷牌带等级印章 */
-var PIP_LAYOUTS={
- 1:[[50,47]],
- 2:[[50,27],[50,69]],
- 3:[[50,23],[31,59],[69,59]],
- 4:[[31,29],[69,29],[31,68],[69,68]],
- 5:[[31,26],[69,26],[50,48],[31,70],[69,70]],
- 6:[[31,23],[69,23],[31,48],[69,48],[31,73],[69,73]],
- 7:[[31,21],[69,21],[50,35],[31,52],[69,52],[31,76],[69,76]],
- 8:[[31,19],[69,19],[31,40],[69,40],[31,61],[69,61],[31,80],[69,80]],
- 9:[[28,21],[50,21],[72,21],[28,48],[72,48],[50,48],[28,75],[50,75],[72,75]],
- 10:[[31,16],[69,16],[31,34],[69,34],[31,50],[69,50],[31,66],[69,66],[31,83],[69,83]]
-};
-/* 牌心场景：粉色细线描。每张大阿卡纳有自己的专属画面（无人物），
-   小阿卡纳按花色分场景：权杖是山丘新芽、圣杯是水波莲花、
-   宝剑是云层风纹、星币是花园藤架。 */
-function scF(v){return (+v).toFixed(1)}
-function cloudAt(x,y,sc,flip){
-  return '<g transform="translate('+x+' '+y+') scale('+(flip?-sc:sc)+' '+sc+')">'
-    +'<path class="sc-cloud-back" d="M10 30a10 10 0 0 1 8-18 13 13 0 0 1 24-6 12 12 0 0 1 21 3 10 10 0 0 1 13 10 9 9 0 0 1-7 11Z"/>'
-    +'<path class="sc-cloud" d="M2 26a9 9 0 0 1 7-16 12 12 0 0 1 22-6 11 11 0 0 1 20 2 9 9 0 0 1 13 9 8 8 0 0 1-6 11Z"/>'
-    +'<path class="h-pink" opacity=".55" d="M4 24a9 9 0 0 0 6 3.4h46a8 8 0 0 0 6.6-8.6Q44 25 30 24.6Q14 24.4 4 24Z"/>'
-    +'<path class="sc-cloud-in" d="M13 21a7 7 0 0 1 12-4M31 25a6 6 0 0 1 11-3M44 19a5.5 5.5 0 0 1 10-2M10 24.6a6 6 0 0 1 10-3.4M40 22.6a5 5 0 0 1 9-2.6"/>'
-    +'<path class="sc-cloud-in" d="M18 16a4.5 4.5 0 1 1 4.5 4.5M38 12a4 4 0 1 1 4 4"/>'
-    +'<path class="sc-chain" d="M22 30v7M40 30v10M54 28v6"/>'
-    +'<circle class="sc-planet" cx="22" cy="40" r="1.8"/><circle class="sc-planet" cx="40" cy="43" r="2.1"/><circle class="sc-planet" cx="54" cy="37" r="1.6"/>'
-    +'</g>';
-}
-function wavesAt(base,lotus){
-  function wave(b,phase,amp){
-    var d="M0 "+b;
-    for(var x=6;x<=200;x+=6)d+=" L"+x+" "+scF(b+Math.sin(x/22*Math.PI*2+phase)*(amp||3));
-    return d;
-  }
-  var s='<path class="sc-sea2" d="'+wave(base,0)+' L200 150 L0 150Z"/>'
-    +'<path class="h-lav" opacity=".4" d="'+wave(base+4,0.6)+' L200 150 L0 150Z"/>';
-  var cols=["#cf7d9f","#c98a4b","#d98aae","#b9834a","#cf7d9f","#d98aae"];
-  for(var w=0;w<8;w++)
-    s+='<path class="sc-wave" stroke="'+cols[w]+'" opacity="'+(0.88-w*0.1).toFixed(2)
-      +'" d="'+wave(base+w*4.9,w*1.25,2.7-w*0.2)+'"/>';
-  var foam="M2 "+(base+3);
-  for(var fx=2;fx<198;fx+=14)foam+=" a7 4.6 0 0 1 14 0";
-  s+='<path class="sc-foam" opacity=".75" d="'+foam+'"/>';
-  s+='<ellipse class="sc-ripple" cx="42" cy="'+(base+17)+'" rx="17" ry="3.6"/>'
-    +'<ellipse class="sc-ripple" cx="42" cy="'+(base+17)+'" rx="9" ry="2"/>'
-    +'<ellipse class="sc-ripple" cx="160" cy="'+(base+23)+'" rx="15" ry="3.2"/>'
-    +'<ellipse class="sc-ripple" cx="160" cy="'+(base+23)+'" rx="8" ry="1.8"/>';
-  if(lotus)
-    s+='<path class="sc-pad" d="M64 '+(base+20)+'a13 5 0 1 0 26 0l-13 2Z"/>'
-      +'<path class="sc-pad" d="M116 '+(base+26)+'a11 4.4 0 1 0 22 0l-11 2Z"/>'
-      +'<path class="sc-lotus" d="M100 '+(base-2)+'c-6.5 8-6.5 16 0 22 6.5-6 6.5-14 0-22Z"/>'
-      +'<path class="sc-lotus" d="M100 '+(base+3)+'c-3.4 5-3.4 10 0 14 3.4-4 3.4-9 0-14Z"/>'
-      +'<path class="sc-lotus" d="M84 '+(base+5)+'c1.6 8.6 8 14.4 16 15-6.4.6-14-5-16-15Z"/>'
-      +'<path class="sc-lotus" d="M116 '+(base+5)+'c-1.6 8.6-8 14.4-16 15 6.4.6 14-5 16-15Z"/>'
-      +'<path class="sc-lotus" d="M70 '+(base+9)+'c-4 5-4 10 0 14 4-4 4-9 0-14Z"/>'
-      +'<path class="sc-lotus" d="M132 '+(base+13)+'c-3.4 4.4-3.4 8.6 0 12 3.4-3.4 3.4-7.6 0-12Z"/>';
-  return s;
-}
-function grassAt(x,y,sc){
-  return '<path class="sc-grass" d="M'+x+' '+y+'q'+scF(-3*sc)+' '+scF(-8*sc)+' '+scF(-6*sc)+' '+scF(-11*sc)
-    +'M'+x+' '+y+'q0 '+scF(-9*sc)+' '+scF(1.5*sc)+' '+scF(-13*sc)
-    +'M'+x+' '+y+'q'+scF(3.5*sc)+' '+scF(-7*sc)+' '+scF(7*sc)+' '+scF(-10*sc)+'"/>';
-}
-function hillsAt(base){
-  var s='<path class="sc-dhill" d="M0 '+(base-6)+' Q40 '+(base-34)+' 88 '+(base-12)+' T200 '+(base-18)+' L200 150 L0 150Z"/>'
-    +'<path class="h-lav" opacity=".45" d="M0 '+(base-6)+' Q40 '+(base-34)+' 88 '+(base-12)+' T200 '+(base-18)+' L200 150 L0 150Z"/>'
-    +'<path class="sc-hill" d="M0 '+base+' Q45 '+(base-26)+' 95 '+base+' T200 '+(base-6)+' L200 150 L0 150Z"/>'
-    +'<path class="h-sage" opacity=".42" d="M0 '+base+' Q45 '+(base-26)+' 95 '+base+' T200 '+(base-6)+' L200 150 L0 150Z"/>';
-  for(var i=0;i<7;i++)
-    s+='<path class="sc-hill-line" opacity="'+(0.9-i*0.11).toFixed(2)+'" d="M0 '+(base+7+i*6.2)
-      +' Q55 '+(base-13+i*6.2)+' 110 '+(base+5+i*6.2)+' T200 '+(base-1+i*6.2)+'"/>';
-  s+=grassAt(30,base+24,1)+grassAt(66,base+30,0.85)+grassAt(140,base+27,1)+grassAt(174,base+22,0.85)
-    +'<path class="sc-stipple-g" d="M48 '+(base+18)+'l.01 0M88 '+(base+24)+'l.01 0M122 '+(base+19)+'l.01 0M158 '+(base+31)+'l.01 0M24 '+(base+34)+'l.01 0M186 '+(base+33)+'l.01 0"/>';
-  return s;
-}
-function flowerAt(x,y,r,cls){
-  var outer=cls||"sc-petal";
-  var inner=outer==="sc-petal-sun"?"sc-petal":(outer==="sc-petal-w"?"sc-petal":"sc-petal-w");
-  var s='<g transform="translate('+x+' '+y+')">';
-  for(var i=0;i<5;i++)
-    s+='<path class="'+outer+'" transform="rotate('+(i*72)+')" d="M0 0 Q'+scF(r*0.58)+' '+scF(-r*0.72)+' 0 '+scF(-r*1.6)
-      +' Q'+scF(-r*0.58)+' '+scF(-r*0.72)+' 0 0Z"/>';
-  for(var v=0;v<5;v++)
-    s+='<path class="sc-hatchline" opacity=".55" transform="rotate('+(v*72)+')" d="M0 '+scF(-r*0.3)+'V'+scF(-r*1.42)+'"/>';
-  for(var j=0;j<5;j++)
-    s+='<path class="'+inner+'" opacity=".92" transform="rotate('+(36+j*72)+')" d="M0 0 Q'+scF(r*0.4)+' '+scF(-r*0.5)+' 0 '+scF(-r*1.08)
-      +' Q'+scF(-r*0.4)+' '+scF(-r*0.5)+' 0 0Z"/>';
-  s+='<circle class="sc-flower-c" cx="0" cy="0" r="'+scF(r*0.52)+'"/>';
-  var dots="";
-  for(var k=0;k<6;k++){
-    var a=k*Math.PI/3;
-    dots+="M"+scF(Math.cos(a)*r*0.3)+" "+scF(Math.sin(a)*r*0.3)+"l.01 0";
-  }
-  return s+'<path class="sc-stipple-g" stroke-width="'+scF(Math.max(1.1,r*0.22))+'" d="'+dots+'"/></g>';
-}
-function sunAt(cx,cy,r,rays){
-  var s="";
-  if(rays)for(var i=0;i<16;i++){
-    var a=i*Math.PI/8,long=i%2===0;
-    s+='<line class="sc-ray" opacity="'+(long?0.8:0.45)+'" x1="'+scF(cx+Math.cos(a)*(r+4.5))+'" y1="'+scF(cy+Math.sin(a)*(r+4.5))
-      +'" x2="'+scF(cx+Math.cos(a)*(r+(long?19:12)))+'" y2="'+scF(cy+Math.sin(a)*(r+(long?19:12)))+'"/>';
-  }
-  var ticks="";
-  for(var ti=0;ti<24;ti++){
-    var ta=ti*Math.PI/12;
-    ticks+="M"+scF(cx+Math.cos(ta)*r*0.84)+" "+scF(cy+Math.sin(ta)*r*0.84)
-      +"L"+scF(cx+Math.cos(ta)*r*0.97)+" "+scF(cy+Math.sin(ta)*r*0.97);
-  }
-  s+='<circle class="sc-sun" cx="'+cx+'" cy="'+cy+'" r="'+r+'"/>'
-    +'<path class="sc-hatchline-g" d="'+ticks+'"/>'
-    +'<circle class="sc-sun-in" cx="'+cx+'" cy="'+cy+'" r="'+scF(r*0.78)+'" stroke-dasharray="2.6 2.6"/>'
-    +'<circle class="sc-sun-in" cx="'+cx+'" cy="'+cy+'" r="'+scF(r*0.58)+'"/>';
-  if(r>=12)s+='<path class="sc-star" d="'+starPath(cx,cy,r*0.34)+'"/>';
-  else s+='<circle class="sc-flower-c" cx="'+cx+'" cy="'+cy+'" r="'+scF(r*0.24)+'"/>';
-  return s;
-}
-function crescentAt(cx,cy,r,flip){
-  var d=flip?-1:1;
-  return '<path class="sc-moon" d="M'+scF(cx+d*r*0.55)+' '+scF(cy-r)+' a'+r+' '+r+' 0 1 '+(flip?1:0)+' 0 '+scF(2*r)
-    +' a'+scF(r*0.8)+' '+scF(r*0.8)+' 0 1 '+(flip?0:1)+' 0 '+scF(-2*r)+'Z"/>'
-    +'<path class="sc-l2" opacity=".8" d="M'+scF(cx+d*r*0.42)+' '+scF(cy-r*0.78)+' a'+scF(r*0.8)+' '+scF(r*0.8)
-    +' 0 1 '+(flip?1:0)+' 0 '+scF(r*1.56)+'"/>'
-    +'<path class="sc-hatchline" opacity=".75" d="M'+scF(cx+d*r*0.3)+' '+scF(cy-r*0.62)+' a'+scF(r*0.64)+' '+scF(r*0.64)
-    +' 0 1 '+(flip?1:0)+' 0 '+scF(r*1.24)+'M'+scF(cx+d*r*0.18)+' '+scF(cy-r*0.44)+' a'+scF(r*0.46)+' '+scF(r*0.46)
-    +' 0 1 '+(flip?1:0)+' 0 '+scF(r*0.88)+'M'+scF(cx+d*r*0.08)+' '+scF(cy-r*0.26)+' a'+scF(r*0.3)+' '+scF(r*0.3)
-    +' 0 1 '+(flip?1:0)+' 0 '+scF(r*0.52)+'"/>'
-    +'<path class="sc-chain" d="M'+scF(cx+d*r*0.55)+' '+scF(cy+r)+'v'+scF(r*0.42)+'"/>'
-    +'<path class="sc-star" d="'+starPath(scF(cx+d*r*0.55),scF(cy+r*1.62),Math.max(3,r*0.22))+'"/>';
-}
-function heartAt(cx,cy,s,cls){
-  function hp(k){
-    return "M"+cx+" "+scF(cy+s*0.85*k)
-      +" C"+scF(cx-s*1.25*k)+" "+scF(cy+s*0.1*k)+" "+scF(cx-s*0.95*k)+" "+scF(cy-s*0.85*k)+" "+cx+" "+scF(cy-s*0.28*k)
-      +" C"+scF(cx+s*0.95*k)+" "+scF(cy-s*0.85*k)+" "+scF(cx+s*1.25*k)+" "+scF(cy+s*0.1*k)+" "+cx+" "+scF(cy+s*0.85*k)+"Z";
-  }
-  return '<path class="'+(cls||"sc-heart")+'" d="'+hp(1)+'"/>'
-    +'<path class="sc-l2" stroke-dasharray="3.4 2.8" d="'+hp(0.74)+'"/>'
-    +'<path class="sc-l2" opacity=".75" d="'+hp(0.5)+'"/>'
-    +'<path class="sc-foam" opacity=".8" d="M'+scF(cx-s*0.62)+' '+scF(cy-s*0.34)+'q'+scF(s*0.3)+' '+scF(-s*0.34)+' '+scF(s*0.62)+' '+scF(-s*0.1)+'"/>'
-    +'<path class="sc-star" d="'+starPath(cx,scF(cy-s*0.08),Math.max(3.2,s*0.2))+'"/>';
-}
-function cupAt(x,y,s){
-  return '<g transform="translate('+x+' '+y+') scale('+s+')">'
-    +'<path class="sc-l" d="M-12-8q-8-1-7.5 5.5Q-19 3-11 2.5M12-8q8-1 7.5 5.5Q19 3 11 2.5"/>'
-    +'<path class="sc-cup" d="M-13 -14h26c0 12-5 19-13 19S-13 -2-13-14Z"/>'
-    +'<ellipse class="em-rim" cx="0" cy="-14" rx="13" ry="3.1"/>'
-    +'<ellipse class="em-liquid" cx="0" cy="-14" rx="10.4" ry="2.1"/>'
-    +'<path class="sc-l2" d="M-11.5-7q11.5 4.6 23 0M-9.5-.5q9.5 4 19 0"/>'
-    +'<path class="sc-star" d="'+starPath(0,-3.4,3.6)+'"/>'
-    +'<path class="sc-l" d="M0 5v8"/><circle class="sc-flower-c" cx="0" cy="10" r="2.4"/>'
-    +'<path class="sc-cup" d="M-10 19h20l-2.6-4.6H-7.4Z"/></g>';
-}
-function swordAt(x,y,len,angle){
-  return '<g transform="translate('+x+' '+y+') rotate('+(angle||0)+')">'
-    +'<path class="sc-blade" d="M0 '+(-len)+' L4 '+(-len+12)+' V14 H-4 V'+(-len+12)+' Z"/>'
-    +'<path class="sc-l2" d="M0 '+(-len+7)+'v'+(len-2)+'M-2.4 '+(-len+13)+'v'+(len-24)+'M2.4 '+(-len+13)+'v'+(len-24)+'"/>'
-    +'<path class="em-gold" d="M-14 17Q0 12.5 14 17Q0 20.5-14 17Z"/>'
-    +'<circle class="sc-flower-c" cx="-14" cy="17" r="2.6"/><circle class="sc-flower-c" cx="14" cy="17" r="2.6"/>'
-    +'<rect class="em-grip" x="-2.6" y="18.5" width="5.2" height="8" rx="1.6"/>'
-    +'<path class="sc-l2" d="M-2.6 21l5.2 2.4M-2.6 24.4l5.2 2.4"/>'
-    +'<circle class="sc-flower-c" cx="0" cy="30" r="3.6"/>'
-    +'<path class="sc-star" d="'+starPath(0,30,1.9)+'"/></g>';
-}
-function keyAt(x,y,angle){
-  return '<g transform="translate('+x+' '+y+') rotate('+(angle||0)+')">'
-    +'<circle class="sc-key" cx="0" cy="-14" r="8.4"/>'
-    +'<circle class="sc-l2" cx="0" cy="-14" r="5.2"/>'
-    +'<path class="sc-star" d="'+starPath(0,-14,3)+'"/>'
-    +'<path class="sc-l" d="M0-5.6v30"/>'
-    +'<path class="sc-l2" d="M-3.4 1h6.8M-3.4 7h6.8"/>'
-    +'<path class="em-gold" d="M0 15h10v5H4v4.4H0Z"/></g>';
-}
-function pillarAt(x,y,h,cls){
-  return '<g transform="translate('+x+' '+y+')">'
-    +'<rect class="'+(cls||"sc-pillar")+'" x="-11" y="-6" width="22" height="7" rx="2"/>'
-    +'<rect class="'+(cls||"sc-pillar")+'" x="-9" y="0" width="18" height="'+h+'" rx="2"/>'
-    +'<rect class="'+(cls||"sc-pillar")+'" x="-11" y="'+(h-1)+'" width="22" height="7" rx="2"/>'
-    +'<path class="sc-l" d="M-5.5 6v'+(h-12)+'M0 6v'+(h-12)+'M5.5 6v'+(h-12)+'"/>'
-    +'<path class="sc-l2" d="M-8-2.5a3 3 0 1 1 3 3M8-2.5a3 3 0 1 0-3 3"/>'
-    +'<path class="sc-star" d="'+starPath(0,scF(h/2),3.6)+'"/></g>';
-}
-/* 放射细线 / 点阵 / 藤蔓 / 垂链：让牌心满版而细密 */
-function raysPath(cx,cy,r1,r2,n,op){
-  var d="";
-  for(var i=0;i<n;i++){
-    var a=i*Math.PI*2/n, rr=i%2?r2*0.82:r2;
-    d+="M"+scF(cx+Math.cos(a)*r1)+" "+scF(cy+Math.sin(a)*r1)
-      +"L"+scF(cx+Math.cos(a)*rr)+" "+scF(cy+Math.sin(a)*rr);
-  }
-  return '<path class="sc-rayfine" opacity="'+op+'" d="'+d+'"/>';
-}
-function dotsPath(rnd,count,x0,x1,y0,y1,cls){
-  var d="";
-  for(var i=0;i<count;i++)
-    d+="M"+scF(x0+rnd()*(x1-x0))+" "+scF(y0+rnd()*(y1-y0))+"l.01 0";
-  return '<path class="'+cls+'" d="'+d+'"/>';
-}
-function vineAt(x,flip){
-  var s='<path class="sc-vine" d="M'+x+' 142 C'+(x+flip*5)+' 116 '+(x-flip*5)+' 96 '+x+' 74 C'
-    +(x+flip*5)+' 54 '+(x-flip*4)+' 40 '+x+' 26"/>';
-  for(var i=0;i<7;i++){
-    var y=132-i*16, dir=i%2?flip:-flip, len=i%2?12:9.5;
-    s+='<path class="'+(i%3===2?"sc-leaf-p":"sc-leaf")+'" d="M'+x+' '+y
-      +' q'+scF(dir*len*0.72)+' -2 '+scF(dir*len)+' -10 q'+scF(-dir*len*0.86)+' -1 '+scF(-dir*len)+' 10Z"/>'
-      +'<path class="sc-vine" opacity=".65" d="M'+x+' '+y+' q'+scF(dir*len*0.5)+' -3 '+scF(dir*len*0.92)+' -8.6"/>';
-  }
-  s+=flowerAt(x+flip*3,58,4.6)+flowerAt(x-flip*2,104,4.2)
-    +'<path class="sc-vine" d="M'+x+' 26q'+scF(flip*9)+' -3 '+scF(flip*8)+' -10q'+scF(-flip*6)+' -4 '+scF(-flip*8)+' 1"/>'
-    +'<path class="sc-star" d="'+starPath(x+flip*7,16,3.6)+'"/>';
-  return s;
-}
-function chainAt(x,y2,charm){
-  var s='<path class="sc-chain" d="M'+x+' 8v'+(y2-8)+'"/>';
-  if(charm==="moon")s+=crescentAt(x,y2+8,7.5,x>100);
-  else if(charm==="star")s+='<path class="sc-bigstar" d="'+starPath(x,y2+7,7)+'"/>';
-  else s+='<circle class="sc-planet" cx="'+x+'" cy="'+(y2+6)+'" r="5.2"/>'
-    +'<ellipse class="sc-orbit2" cx="'+x+'" cy="'+(y2+6)+'" rx="9.5" ry="3.4" transform="rotate(-16 '+x+' '+(y2+6)+')"/>';
-  return s;
-}
-/* 雕花花色符号（替代字体字形）：权杖新芽 / 圣杯 / 宝剑 / 星币 */
-function suitEmblem(suit,x,y,size){
-  var s='<g transform="translate('+x+' '+y+') scale('+scF(size/16)+')">';
-  if(suit==="wands"){
-    s+='<path class="em-wood" d="M-2.5 15 L-1.3 -9 Q0 -15.5 1.3 -9 L2.5 15 Q0 17.4 -2.5 15Z"/>'
-      +'<path class="em-band" d="M-2-3.4h4M-2.2 4.6h4.4M-2.4 11.4h4.8"/>'
-      +'<path class="sc-leaf" d="M-0.8-10.5q-9.5-6.5-14-2.4 3 7.4 13.2 5.4Z"/>'
-      +'<path class="sc-leaf" d="M0.8-10.5q9.5-6.5 14-2.4-3 7.4-13.2 5.4Z"/>'
-      +'<path class="sc-vine" d="M-1-9.6q-6-4-11.6-2.8M1-9.6q6-4 11.6-2.8"/>'
-      +'<path class="sc-hatchline-g" d="M-1.8-6.5L1.9-8.6M-2-2.4L2-4.6M-2.1 1.8L2.1-.4M-2.2 6L2.2 3.8M-2.3 10.2L2.3 8M-2.4 13.6L2.4 11.6"/>'
-      +flowerAt(0,-14.5,3.4)
-      +'<circle class="em-gem" cx="0" cy="0.6" r="1.9"/>'
-      +'<ellipse class="em-gold" cx="0" cy="15.6" rx="3.6" ry="2.1"/>';
-  }else if(suit==="cups"){
-    s+='<path class="em-line" d="M-10.6-6.4q-8.4-1-7.8 5.8.5 6.2 8.4 5.6M10.6-6.4q8.4-1 7.8 5.8-.5 6.2-8.4 5.6"/>'
-      +'<path class="em-cup" d="M-11.5-11.5h23c0 10.6-4.8 16.6-11.5 16.6S-11.5-0.9-11.5-11.5Z"/>'
-      +'<ellipse class="em-rim" cx="0" cy="-11.5" rx="11.5" ry="2.9"/>'
-      +'<ellipse class="em-liquid" cx="0" cy="-11.5" rx="9.2" ry="1.9"/>'
-      +'<path class="sc-l2" d="M-10-5.6q10 4.2 20 0M-8.2.8q8.2 3.6 16.4 0"/>'
-      +'<path class="sc-hatchline" opacity=".8" d="M-7.5-9.4q-1 7 2.4 12.6M-3.8-10q-.6 8 1.6 14M3.8-10q.6 8-1.6 14M7.5-9.4q1 7-2.4 12.6"/>'
-      +'<path class="em-star" d="'+starPath(0,-2.4,3.8)+'"/>'
-      +'<path class="em-line" d="M0 5.1v5.6"/><circle class="em-gem" cx="0" cy="8.6" r="2.2"/>'
-      +'<path class="em-cup" d="M-8.6 15.8h17.2l-2.4-4.4H-6.2Z"/>'
-      +'<path class="sc-star-pink" d="'+starPath(-13.5,-13,2.8)+'"/><path class="sc-star-pink" d="'+starPath(13.5,-13,2.8)+'"/>';
-  }else if(suit==="swords"){
-    s+='<path class="em-blade" d="M0-16.5 L3.4-10.5 V6.4 H-3.4 V-10.5Z"/>'
-      +'<path class="sc-l2" d="M0-12.6v17.4M-2-9.6v14.4M2-9.6v14.4"/>'
-      +'<path class="sc-hatchline-l" d="M0.6-11.4L3-12.6M0.6-7.6L3.2-8.8M0.6-3.8L3.2-5M0.6 0L3.2-1.2M0.6 3.8L3.2 2.6"/>'
-      +'<path class="sc-hatchline" opacity=".6" d="M-0.6-9.8L-3-11M-0.6-5.8L-3.2-7M-0.6-1.8L-3.2-3M-0.6 2.2L-3.2 1"/>'
-      +'<path class="em-gold" d="M-12 8.4Q0 4.6 12 8.4Q0 11.6-12 8.4Z"/>'
-      +'<circle class="em-gem" cx="-12" cy="8.4" r="2.2"/><circle class="em-gem" cx="12" cy="8.4" r="2.2"/>'
-      +'<rect class="em-grip" x="-2.4" y="9.8" width="4.8" height="5.6" rx="1.5"/>'
-      +'<path class="sc-l2" d="M-2.4 11.8l4.8 2M-2.4 14.4l4.8 2"/>'
-      +'<circle class="em-gold" cx="0" cy="17.6" r="2.9"/>'
-      +'<path class="em-star" d="'+starPath(0,17.6,1.7)+'"/>';
-  }else{
-    s+='<circle class="em-coin" cx="0" cy="0" r="14.2"/>'
-      +'<circle class="em-bead" cx="0" cy="0" r="12.3"/>'
-      +'<circle class="em-ring" cx="0" cy="0" r="10.6"/>'
-      +'<path class="em-penta" d="M0-9.6 L5.7 7.8 L-9.1-3 L9.1-3 L-5.7 7.8Z"/>'
-      +'<path class="sc-hatchline-g" d="M0-13.8v2.4M6.9-12l-1.2 2.1M12-6.9l-2.1 1.2M13.8 0h-2.4M12 6.9l-2.1-1.2M6.9 12l-1.2-2.1M0 13.8v-2.4M-6.9 12l1.2-2.1M-12 6.9l2.1-1.2M-13.8 0h2.4M-12-6.9l2.1 1.2M-6.9-12l1.2 2.1"/>'
-      +'<circle class="em-gem" cx="0" cy="0.6" r="2.3"/>'
-      +'<path class="em-star" d="'+starPath(0,-12.9,1.8)+'"/><path class="em-star" d="'+starPath(-12.4,4.4,1.8)+'"/>'
-      +'<path class="em-star" d="'+starPath(12.4,4.4,1.8)+'"/>';
-  }
-  return s+'</g>';
-}
-/* 牌心背景：粉色天空窗、放射光、星轨、远山云海、点阵星尘 */
-function backdropHTML(rnd){
-  var s='<path class="sc-sky" d="M10 144 L10 64 Q10 8 100 8 Q190 8 190 64 L190 144 Q100 136 10 144Z"/>';
-  /* 两侧与顶部斜排线阴影：左粉右金，顶部交叉排线压暗 */
-  s+='<path class="h-pink" opacity=".5" d="M10 144 L10 64 Q10 8 58 13 Q32 72 36 144Z"/>'
-    +'<path class="h-gold" opacity=".42" d="M190 144 L190 64 Q190 8 142 13 Q168 72 164 144Z"/>'
-    +'<path class="h-cross" opacity=".34" d="M10 64 Q10 8 100 8 Q190 8 190 64 Q190 34 100 30 Q10 34 10 64Z"/>';
-  /* 同心拱形排线：间距由边缘向中心渐疏，像铜版刻出的天空 */
-  var insets=[3.5,6.5,10,14.5,20,26.5,34,43];
-  for(var ci=0;ci<insets.length;ci++){
-    var t=insets[ci], lx=10+t, rx=190-t, ty=8+t*0.82;
-    s+='<path class="'+(ci%2?"sc-contour-g":"sc-contour")+'" opacity="'+(0.62-ci*0.06).toFixed(2)
-      +'" d="M'+lx+' 144 L'+lx+' 66 Q'+lx+' '+scF(ty)+' 100 '+scF(ty)+' Q'+rx+' '+scF(ty)+' '+rx+' 66 L'+rx+' 144"/>';
-  }
-  s+='<ellipse class="sc-glow" cx="100" cy="64" rx="80" ry="58"/>'
-    +raysPath(100,66,24,106,72,0.3)
-    +raysPath(100,66,38,92,48,0.2)
-    +'<ellipse class="sc-orbit2" cx="100" cy="66" rx="80" ry="53" transform="rotate(-12 100 66)"/>'
-    +'<ellipse class="sc-orbit3" cx="100" cy="66" rx="66" ry="44" transform="rotate(10 100 66)"/>'
-    +'<circle class="sc-orbit2" cx="100" cy="66" r="57" opacity=".55"/>'
-    +'<circle class="sc-planet" cx="34" cy="44" r="3.4"/><circle class="sc-planet" cx="168" cy="86" r="3"/>'
-    +'<circle class="sc-planet" cx="150" cy="26" r="2.6"/>'
-    +dotsPath(rnd,42,16,184,14,112,"sc-stipple")
-    +dotsPath(rnd,26,16,184,14,96,"sc-stipple-g")
-    +'<path class="sc-dhill" d="M0 122 Q34 96 68 114 T140 108 T200 118 L200 150 L0 150Z"/>'
-    +'<path class="h-lav" opacity=".55" d="M0 122 Q34 96 68 114 T140 108 T200 118 L200 150 L0 150Z"/>'
-    +cloudAt(-18,-8,0.78,false)+cloudAt(218,-8,0.78,true)
-    +chainAt(27,34,"star")+chainAt(173,34,"moon")+chainAt(46,20,"planet")+chainAt(154,20,"planet");
-  return s;
-}
-/* 牌心前景：双侧藤蔓、飘落花瓣、底部云雾与花丛、双层拱框 */
-function foregroundHTML(rnd){
-  var s=vineAt(17,1)+vineAt(183,-1);
-  for(var i=0;i<6;i++){
-    var px=30+rnd()*140, py=18+rnd()*96, rot=Math.round(rnd()*300);
-    if(Math.abs(px-100)<30&&Math.abs(py-64)<36)continue;
-    s+='<path class="sc-fall" transform="translate('+scF(px)+' '+scF(py)+') rotate('+rot+')" '
-      +'d="M0-4.6 Q3.6-1.4 0 4.6 Q-3.6-1.4 0-4.6Z"/>';
-  }
-  s+='<path class="h-cross" opacity=".3" d="M10 144 L10 126 Q100 116 190 126 L190 144 Q100 136 10 144Z"/>'
-    +'<path class="h-dense" opacity=".4" d="M10 144 L10 104 Q26 124 44 144Z"/>'
-    +'<path class="h-dense" opacity=".4" d="M190 144 L190 104 Q174 124 156 144Z"/>'
-    +'<g opacity=".88">'+cloudAt(-20,120,0.82,false)+cloudAt(220,120,0.82,true)+'</g>'
-    +flowerAt(34,139,4.8)+flowerAt(166,139,4.8)+flowerAt(58,143,3.8)+flowerAt(142,143,3.8)
-    +grassAt(46,144,0.9)+grassAt(154,144,0.9)
-    +'<path class="sc-archdash" d="M16 140 L16 65 Q16 14 100 14 Q184 14 184 65 L184 140 Q100 133 16 140Z"/>'
-    +'<path class="sc-archline" d="M10 144 L10 64 Q10 8 100 8 Q190 8 190 64 L190 144 Q100 136 10 144Z"/>';
-  return s;
-}
-function majorScene(idx,card){
-  var s="";
-  switch(idx){
-  case 0: /* 愚者：悬崖、白玫瑰、跃向远方的足迹弧线 */
-    s+=sunAt(168,30,13,true)
-      +'<path class="sc-cliff" d="M0 150 L0 96 L86 96 L118 150Z"/>'
-      +'<path class="sc-l2" d="M8 112h58M16 128h52"/>'
-      +'<path class="sc-dots" d="M92 84 Q128 52 158 66"/>'
-      +flowerAt(66,78,7)+'<path class="sc-l" d="M66 86v10M66 92q-8-2-10-9M66 94q8-2 10-9"/>'
-      +'<path class="sc-star" d="'+starPath(128,44,6)+'"/>'
-      +cloudAt(118,104,0.8,false);
-    break;
-  case 1: /* 魔术师：桌上四元素、头顶无限、斜举的权杖 */
-    s+='<text class="sc-main" x="100" y="30" dy=".36em" font-size="34">∞</text>'
-      +'<path class="sc-l" d="M128 66 L158 26"/><path class="sc-star" d="'+starPath(162,20,8)+'"/>'
-      +'<path class="sc-star-pink" d="'+starPath(140,38,4.5)+'"/>'
-      +'<path class="sc-table" d="M28 96h144M38 96v34M162 96v34M28 112h144"/>'
-      +'<text class="sc-pip" x="52" y="82" dy=".36em" font-size="24">♣</text>'
-      +'<text class="sc-pip" x="84" y="82" dy=".36em" font-size="24">♡</text>'
-      +'<text class="sc-pip" x="116" y="82" dy=".36em" font-size="24">†</text>'
-      +'<text class="sc-pip" x="148" y="82" dy=".36em" font-size="24">✪</text>'
-      +cloudAt(2,116,0.7,false)+cloudAt(198,116,0.7,true);
-    break;
-  case 2: /* 女祭司：黑白双柱、垂帘、月冠 */
-    s+=crescentAt(100,24,12,false)
-      +pillarAt(42,44,92,"sc-pillar-dark")+pillarAt(158,44,92,"sc-pillar")
-      +'<path class="sc-veil" d="M58 48 Q100 66 142 48 L142 128 Q100 112 58 128Z"/>'
-      +'<path class="sc-l2" d="M76 56v62M100 61v56M124 56v62"/>'
-      +'<path class="sc-star" d="'+starPath(100,88,7)+'"/>'
-      +'<path class="sc-l" d="M20 140h160"/>';
-    break;
-  case 3: /* 皇后：玫瑰花园、麦穗、心形盾 */
-    s+=hillsAt(112)
-      +heartAt(100,58,26)
-      +'<path class="sc-l" d="M100 34v-12M88 28q12-10 24 0"/>'
-      +flowerAt(44,66,9)+flowerAt(156,66,9)+flowerAt(30,104,7)+flowerAt(170,104,7)+flowerAt(100,124,8)
-      +'<path class="sc-l2" d="M44 76v22M156 76v22M64 128q-4-18 4-30M136 128q4-18-4-30"/>';
-    break;
-  case 4: /* 皇帝：城垛王座、羊角卷、棱角山 */
-    s+='<path class="sc-mtn" d="M0 132 L42 84 L74 118 L104 78 L140 118 L168 92 L200 132 L200 150 L0 150Z"/>'
-      +'<path class="sc-throne" d="M72 128 V52 h12 V38 h14 v14 h12 V38 h14 v14 h12 v76Z"/>'
-      +'<path class="sc-l" d="M72 84h56M86 128V96h28v32"/>'
-      +'<path class="sc-l" d="M62 62a10 10 0 1 1 10 10M138 62a10 10 0 1 0-10 10"/>'
-      +'<path class="sc-star" d="'+starPath(100,68,6)+'"/>';
-    break;
-  case 5: /* 教皇：三重冠、交叉双钥、拱窗 */
-    s+='<path class="sc-arch" d="M52 140 V64 a48 48 0 0 1 96 0 V140"/>'
-      +'<path class="sc-arch2" d="M64 140 V68 a36 36 0 0 1 72 0 V140"/>'
-      +'<path class="sc-crown" d="M78 58 L86 34 L100 50 L114 34 L122 58Z"/>'
-      +'<path class="sc-l" d="M76 66h48M80 74h40"/>'
-      +keyAt(84,104,24)+keyAt(116,104,-24)
-      +'<path class="sc-l" d="M36 140h128"/>';
-    break;
-  case 6: /* 恋人：双心相系、缎带结、暖阳 */
-    s+=sunAt(100,34,15,true)
-      +heartAt(76,86,24)+heartAt(124,86,24,"sc-heart2")
-      +'<path class="sc-l" d="M88 70 Q100 60 112 70"/>'
-      +'<path class="sc-bow" d="M100 118 C84 104 66 106 68 118 C70 129 86 128 100 120 C114 128 130 129 132 118 C134 106 116 104 100 118Z"/>'
-      +flowerAt(36,124,6)+flowerAt(164,124,6);
-    break;
-  case 7: /* 战车：星幕华盖、双轮、大道 */
-    s+='<path class="sc-canopy" d="M34 58 Q100 14 166 58 L156 66 Q100 32 44 66Z"/>'
-      +'<path class="sc-star" d="'+starPath(66,44,5)+'"/><path class="sc-star-pink" d="'+starPath(100,36,6)+'"/>'
-      +'<path class="sc-star" d="'+starPath(134,44,5)+'"/>'
-      +'<path class="sc-l" d="M44 66v34M156 66v34M44 100h112"/>'
-      +'<circle class="sc-wheel" cx="64" cy="118" r="17"/><circle class="sc-wheel" cx="136" cy="118" r="17"/>'
-      +'<path class="sc-l2" d="M64 101v34M47 118h34M136 101v34M119 118h34"/>'
-      +'<path class="sc-l" d="M14 142h172M84 142l8-10M116 142l-8-10"/>';
-    break;
-  case 8: /* 力量：花环、无限、柔软的爪印 */
-    s+='<circle class="sc-wreath" cx="100" cy="72" r="46"/>'
-      +'<circle class="sc-wreath2" cx="100" cy="72" r="38"/>'
-      +flowerAt(100,26,7)+flowerAt(60,44,6)+flowerAt(140,44,6)+flowerAt(58,102,6)+flowerAt(142,102,6)
-      +'<text class="sc-main" x="100" y="58" dy=".36em" font-size="30">∞</text>'
-      +'<ellipse class="sc-paw" cx="100" cy="96" rx="13" ry="10"/>'
-      +'<circle class="sc-paw" cx="82" cy="82" r="5"/><circle class="sc-paw" cx="94" cy="76" r="5.4"/>'
-      +'<circle class="sc-paw" cx="107" cy="76" r="5.4"/><circle class="sc-paw" cx="118" cy="82" r="5"/>'
-      +cloudAt(0,120,0.65,false)+cloudAt(200,120,0.65,true);
-    break;
-  case 9: /* 隐者：山巅提灯、之字小径、孤松 */
-    s+='<path class="sc-mtn" d="M18 150 L92 58 L128 102 L152 76 L196 150Z"/>'
-      +'<path class="sc-l2" d="M58 150 L96 116 L78 104 L112 78"/>'
-      +'<path class="sc-l" d="M128 30v14"/><rect class="sc-lantern" x="114" y="44" width="28" height="34" rx="7"/>'
-      +'<path class="sc-star" d="'+starPath(128,61,9)+'"/>'
-      +'<path class="sc-l" d="M128 78v8M118 44q10-8 20 0"/>'
-      +'<path class="sc-l" d="M44 128v-26M32 112l12-12 12 12M35 122l9-10 9 10"/>'
-      +crescentAt(36,30,10,false);
-    break;
-  case 10: /* 命运之轮：大轮、轮辐、四方符号 */
-    s+='<circle class="sc-wheel" cx="100" cy="74" r="50"/>'
-      +'<circle class="sc-wheel2" cx="100" cy="74" r="40"/>'
-      +'<path class="sc-l2" d="M100 24v100M50 74h100M65 39l70 70M135 39l-70 70"/>'
-      +'<circle class="sc-flower-c" cx="100" cy="74" r="9"/>'
-      +'<path class="sc-star" d="'+starPath(100,24,7)+'"/>'
-      +crescentAt(150,74,9,false)+sunAt(50,74,8,false)
-      +flowerAt(100,124,7)
-      +cloudAt(0,122,0.6,false)+cloudAt(200,122,0.6,true);
-    break;
-  case 11: /* 正义：天平与正立之剑、双柱 */
-    s+=pillarAt(30,52,84)+pillarAt(170,52,84)
-      +swordAt(100,66,44,0)
-      +'<path class="sc-l" d="M40 40h120M100 28v12"/>'
-      +'<path class="sc-l2" d="M40 40 L24 74M40 40 L56 74M160 40 L144 74M160 40 L176 74"/>'
-      +'<path class="sc-pan" d="M16 74a24 12 0 0 0 48 0Z"/><path class="sc-pan" d="M136 74a24 12 0 0 0 48 0Z"/>'
-      +'<circle class="sc-flower-c" cx="100" cy="24" r="5"/>'
-      +'<path class="sc-l" d="M18 140h164"/>';
-    break;
-  case 12: /* 倒吊人：T 形木架、倒悬的花、光晕 */
-    s+='<path class="sc-l" d="M34 34h132M100 34v30"/>'
-      +'<path class="sc-l2" d="M46 34q6 12 0 22M154 34q-6 12 0 22"/>'
-      +'<circle class="sc-wreath2" cx="100" cy="98" r="30"/>'
-      +'<path class="sc-l" d="M100 64v16"/>'
-      +flowerAt(100,94,10)
-      +'<path class="sc-l" d="M100 104v14M100 112q-10 0-13 9M100 112q10 0 13 9"/>'
-      +'<path class="sc-ray" opacity=".6" d="M62 78l-12-8M138 78l12-8M64 118l-13 5M136 118l13 5"/>'
-      +cloudAt(0,124,0.65,false)+cloudAt(200,124,0.65,true);
-    break;
-  case 13: /* 死神：白玫瑰旗、蝴蝶、初升的太阳 */
-    s+=sunAt(152,116,17,true)
-      +'<path class="sc-l" d="M56 140V26"/>'
-      +'<path class="sc-flag" d="M56 28 Q92 18 122 30 L122 66 Q90 54 56 64Z"/>'
-      +flowerAt(88,46,10)
-      +'<path class="sc-l2" d="M20 140 Q70 124 118 138 T200 134"/>'
-      +'<path class="sc-l" d="M150 44q-14-14-24-6-2 12 12 14M150 44q14-14 24-6 2 12-12 14M150 44v20"/>'
-      +'<path class="sc-star-pink" d="'+starPath(36,52,5)+'"/>';
-    break;
-  case 14: /* 节制：双杯倾注、虹彩水流、鸢尾 */
-    s+=cupAt(58,52,1.15)+cupAt(142,88,1.15)
-      +'<path class="sc-stream" d="M72 44 Q118 30 132 72"/>'
-      +'<path class="sc-stream2" d="M68 52 Q108 42 126 76"/>'
-      +'<path class="sc-star" d="'+starPath(100,34,6)+'"/>'
-      +wavesAt(122,false)
-      +'<path class="sc-l" d="M36 138v-30M36 116q-12-4-14-18M36 120q12-4 14-18"/>'
-      +flowerAt(36,100,6)
-      +'<path class="sc-l" d="M168 138v-24"/>'+flowerAt(168,106,6);
-    break;
-  case 15: /* 恶魔：被锁链系住的心、弯角 */
-    s+='<path class="sc-l" d="M58 40q-16-22-34-16 12 4 16 20M142 40q16-22 34-16-12 4-16 20"/>'
-      +heartAt(100,82,34,"sc-heart2")
-      +'<path class="sc-chain2" d="M30 108 Q100 84 170 108"/>'
-      +'<rect class="sc-lock" x="88" y="102" width="24" height="20" rx="4"/>'
-      +'<path class="sc-l" d="M93 102v-6a7 7 0 0 1 14 0v6"/><circle class="sc-flower-c" cx="100" cy="112" r="3.4"/>'
-      +'<path class="sc-star-pink" d="'+starPath(38,66,5)+'"/><path class="sc-star-pink" d="'+starPath(162,66,5)+'"/>'
-      +'<path class="sc-l2" d="M52 140h96"/>';
-    break;
-  case 16: /* 高塔：塔身、闪电、倾落的星 */
-    s+='<path class="sc-tower" d="M74 140 V58 h10 V44 h12 v12 h12 V44 h12 v14 h6 v82Z"/>'
-      +'<path class="sc-l" d="M74 86h52M92 140v-26a8 8 0 0 1 16 0v26"/>'
-      +'<circle class="sc-flower-c" cx="100" cy="70" r="5"/>'
-      +'<path class="sc-bolt" d="M138 8 L112 52 h16 L104 96 L146 42 h-17 L146 8Z"/>'
-      +'<path class="sc-star" d="'+starPath(46,52,6)+'"/><path class="sc-star-pink" d="'+starPath(58,84,5)+'"/>'
-      +'<path class="sc-star" d="'+starPath(160,96,5.5)+'"/>'
-      +'<path class="sc-l2" d="M40 66v14M164 112v12M52 104v10"/>'
-      +cloudAt(0,124,0.7,false)+cloudAt(200,124,0.7,true);
-    break;
-  case 17: /* 星星：大星、七小星、倾注的涟漪水面 */
-    s+='<path class="sc-bigstar" d="'+starPath(100,52,34)+'"/>'
-      +'<path class="sc-star" d="'+starPath(38,30,7)+'"/><path class="sc-star-pink" d="'+starPath(162,28,7)+'"/>'
-      +'<path class="sc-star-pink" d="'+starPath(26,66,5.5)+'"/><path class="sc-star" d="'+starPath(174,64,5.5)+'"/>'
-      +'<path class="sc-star" d="'+starPath(58,92,5)+'"/><path class="sc-star-pink" d="'+starPath(142,92,5)+'"/>'
-      +'<path class="sc-stream" d="M84 82 Q78 104 66 116M116 82 Q122 104 134 116"/>'
-      +wavesAt(120,true);
-    break;
-  case 18: /* 月亮：大弯月、双塔、小径与水洼 */
-    s+=crescentAt(100,44,30,false)
-      +'<path class="sc-star" d="'+starPath(52,30,6)+'"/><path class="sc-star-pink" d="'+starPath(152,36,5.5)+'"/>'
-      +'<path class="sc-tower2" d="M26 132 V78 h8 V66 h10 v12 h8 v54Z"/>'
-      +'<path class="sc-tower2" d="M148 132 V78 h8 V66 h10 v12 h8 v54Z"/>'
-      +'<path class="sc-l2" d="M70 150 L92 108 M130 150 L108 108"/>'
-      +'<path class="sc-l2" d="M82 132h36M88 120h24"/>'
-      +'<path class="sc-drop" d="M76 84q5 8 0 12-5-4 0-12M124 84q5 8 0 12-5-4 0-12M100 92q5 8 0 12-5-4 0-12"/>'
-      +hillsAt(132);
-    break;
-  case 19: /* 太阳：大日轮、向日葵、缎带 */
-    s+=sunAt(100,52,27,true)
-      +'<path class="sc-bow" d="M100 104 C82 90 62 92 64 104 C66 115 84 114 100 106 C116 114 134 115 136 104 C138 92 118 90 100 104Z"/>'
-      +hillsAt(122)
-      +flowerAt(40,112,9,"sc-petal-sun")+'<path class="sc-l" d="M40 122v18M40 132q-10-2-12-12"/>'
-      +flowerAt(160,112,9,"sc-petal-sun")+'<path class="sc-l" d="M160 122v18M160 132q10-2 12-12"/>'
-      +flowerAt(100,132,7,"sc-petal-sun");
-    break;
-  case 20: /* 审判：号角、旗帜、山峦与音符 */
-    s+='<path class="sc-l" d="M38 52 L118 34 L118 74 L38 62Z"/>'
-      +'<path class="sc-horn" d="M118 28 L152 16 V92 L118 80Z"/>'
-      +'<path class="sc-l" d="M152 16a38 38 0 0 1 0 76"/>'
-      +'<path class="sc-flag" d="M62 60 v44 M62 104 h40 v-30"/>'
-      +'<path class="sc-l" d="M82 80v18M74 88h16"/>'
-      +'<text class="sc-main" x="172" y="34" dy=".36em" font-size="24">♪</text>'
-      +'<text class="sc-main" x="30" y="30" dy=".36em" font-size="19">♪</text>'
-      +'<path class="sc-mtn" d="M0 150 L40 116 L76 138 L112 112 L150 136 L200 118 L200 150Z"/>';
-    break;
-  case 21: /* 世界：月桂花环、四方守护符号 */
-    s+='<ellipse class="sc-wreath" cx="100" cy="74" rx="42" ry="54"/>'
-      +'<ellipse class="sc-wreath2" cx="100" cy="74" rx="33" ry="45"/>'
-      +flowerAt(100,20,7)+flowerAt(62,44,6)+flowerAt(138,44,6)+flowerAt(62,106,6)+flowerAt(138,106,6)+flowerAt(100,128,7)
-      +'<path class="sc-bigstar" d="'+starPath(100,74,24)+'"/>'
-      +crescentAt(30,32,11,false)+sunAt(170,32,10,false)
-      +flowerAt(30,120,7)+'<path class="sc-star" d="'+starPath(170,120,8)+'"/>'
-      +'<path class="sc-bow" d="M100 140 C88 132 76 133 77 140 C78 146 90 146 100 141 C110 146 122 146 123 140 C124 133 112 132 100 140Z"/>';
-    break;
-  }
-  return s;
-}
-function minorGround(card,rank){
-  if(card.suit==="wands") /* 山丘、新芽、篱笆与石径 */
-    return hillsAt(112)
-      +'<path class="sc-l2" d="M14 132h52M134 132h52M22 124v14M38 124v14M54 124v14M146 124v14M162 124v14M178 124v14"/>'
-      +'<path class="sc-l" d="M34 140v-18M34 129q-10-2-12-12M34 131q10-2 12-12"/>'
-      +'<path class="sc-l" d="M166 140v-18M166 129q-10-2-12-12M166 131q10-2 12-12"/>'
-      +'<ellipse class="sc-stone" cx="82" cy="140" rx="9" ry="3.4"/><ellipse class="sc-stone" cx="100" cy="144" rx="11" ry="3.8"/>'
-      +'<ellipse class="sc-stone" cx="119" cy="140" rx="9" ry="3.4"/>'
-      +flowerAt(100,132,6)+flowerAt(58,140,4.6)+flowerAt(142,140,4.6);
-  if(card.suit==="cups") /* 水波、莲、气泡与芦苇 */
-    return wavesAt(114,true)
-      +'<circle class="sc-bubble" cx="34" cy="102" r="4"/><circle class="sc-bubble" cx="166" cy="96" r="5"/>'
-      +'<circle class="sc-bubble" cx="150" cy="110" r="3"/><circle class="sc-bubble" cx="48" cy="90" r="2.8"/>'
-      +'<circle class="sc-bubble" cx="176" cy="82" r="3.2"/>'
-      +'<path class="sc-grass" d="M24 140q-3-18-8-26M28 140q1-16 6-24M176 140q3-18 8-26M172 140q-1-16-6-24"/>'
-      +flowerAt(24,112,4.4)+flowerAt(176,112,4.4);
-  if(card.suit==="swords") /* 云海、风纹漩涡与飞羽 */
-    return cloudAt(-8,104,1,false)+cloudAt(208,104,1,true)+cloudAt(46,122,0.85,false)+cloudAt(154,122,0.85,true)
-      +'<path class="sc-wind" d="M24 94q28-13 48 0M128 94q28-13 48 0"/>'
-      +'<path class="sc-wind" d="M40 106q22-10 38 0M122 106q22-10 38 0"/>'
-      +'<path class="sc-wind" d="M58 140q24-11 42 0M104 142q24-11 42 0"/>'
-      +'<path class="sc-fall" transform="translate(52 84) rotate(38)" d="M0-6 Q4.6-1.8 0 6 Q-4.6-1.8 0-6Z"/>'
-      +'<path class="sc-fall" transform="translate(150 80) rotate(-30)" d="M0-6 Q4.6-1.8 0 6 Q-4.6-1.8 0-6Z"/>';
-  /* pentacles 花园藤架、葡萄与花径 */
-  return hillsAt(118)
-    +'<path class="sc-l2" d="M26 142 V90 M174 142 V90 M26 102 Q100 80 174 102 M26 118 Q100 98 174 118"/>'
-    +'<path class="sc-l2" opacity=".7" d="M26 90 L62 108 M174 90 L138 108 M62 96 L44 122 M138 96 L156 122"/>'
-    +'<circle class="sc-planet" cx="52" cy="106" r="3.2"/><circle class="sc-planet" cx="59" cy="111" r="3.2"/>'
-    +'<circle class="sc-planet" cx="52" cy="116" r="3.2"/><circle class="sc-planet" cx="148" cy="106" r="3.2"/>'
-    +'<circle class="sc-planet" cx="141" cy="111" r="3.2"/><circle class="sc-planet" cx="148" cy="116" r="3.2"/>'
-    +flowerAt(26,86,6)+flowerAt(174,86,6)+flowerAt(64,139,5.4)+flowerAt(136,139,5.4)+flowerAt(100,143,5.4);
-}
-function sceneHTML(card){
+/* 徽记周围的小星星：位置固定一组，按牌挑几颗，干净不密 */
+var SPARK_SPOTS=[
+ {x:6,y:14,s:5.2},{x:88,y:10,s:4.4},{x:96,y:44,s:5.6},{x:2,y:52,s:4.2},
+ {x:14,y:88,s:4.6},{x:84,y:86,s:5},{x:50,y:-4,s:4.2},{x:70,y:96,s:3.8}
+];
+function emblemHTML(card){
   var seed=0;
   for(var i=0;i<card.id.length;i++)seed=(seed*31+card.id.charCodeAt(i))>>>0;
-  function rnd(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
+  var sparks="";
+  for(var k=0;k<SPARK_SPOTS.length;k++){
+    if(((seed>>k)&1)===0&&k>1)continue;
+    var p=SPARK_SPOTS[k];
+    sparks+='<span class="emblem-spark'+(k%2?" pink":"")+'" aria-hidden="true" style="left:'+p.x+'%;top:'+p.y
+      +'%;font-size:'+p.s+'cqw;animation-delay:'+(k*0.45).toFixed(2)+'s">✦</span>';
+  }
   var rank=card.arcana==="minor"?parseInt(card.id.split("-")[1],10):-1;
-  var s=backdropHTML(rnd);
-  /* 散布的四角星（每张位置不同，避开牌心） */
-  for(var k=0;k<12;k++){
-    var sx=14+rnd()*172,sy=12+rnd()*92;
-    if(Math.abs(sx-100)<32&&Math.abs(sy-62)<38)continue;
-    s+='<path class="'+(k%2?"sc-star-pink":"sc-star")+'" opacity="'+(0.45+rnd()*0.55).toFixed(2)
-      +'" d="'+starPath(sx.toFixed(1),sy.toFixed(1),(2.2+rnd()*3.2).toFixed(1))+'"/>';
-  }
-  if(card.arcana==="major"){
-    var idx=parseInt(card.id.split("-")[1],10);
-    s+='<g transform="translate(100 76) scale(1.12) translate(-100 -76)">'+majorScene(idx,card)+'</g>';
-  }else if(rank===0){ /* 王牌：云中伸出的雕花主符号 + 光环缎带 */
-    s+=cloudAt(-4,40,0.9,false)+cloudAt(204,40,0.9,true)
-      +raysPath(100,56,38,58,24,0.5)
-      +'<circle class="sc-wreath2" cx="100" cy="56" r="36"/>'
-      +'<circle class="sc-orbit3" cx="100" cy="56" r="30"/>'
-      +suitEmblem(card.suit,100,56,29)
-      +'<path class="sc-bow" d="M100 102 C86 90 68 92 70 102 C72 111 88 110 100 103 C112 110 128 111 130 102 C132 92 114 90 100 102Z"/>'
-      +'<path class="sc-star" d="'+starPath(100,100,4.6)+'"/>'
-      +minorGround(card,rank);
-  }else if(rank>=10){ /* 宫廷牌：宝冠、雕花主符号、等级菱牌 */
-    s+=raysPath(100,60,34,54,24,0.42)
-      +'<path class="sc-crown" d="M74 36 L85 13 L100 28 L115 13 L126 36Z"/>'
-      +'<path class="sc-l2" d="M74 36h52M78 41h44"/>'
-      +'<circle class="sc-flower-c" cx="85" cy="12" r="3.2"/><circle class="sc-flower-c" cx="100" cy="24" r="3.6"/>'
-      +'<circle class="sc-flower-c" cx="115" cy="12" r="3.2"/>'
-      +'<circle class="em-gem" cx="88" cy="33" r="2.6"/><circle class="em-gem" cx="100" cy="33" r="3"/>'
-      +'<circle class="em-gem" cx="112" cy="33" r="2.6"/>'
-      +suitEmblem(card.suit,100,64,21)
-      +'<path class="sc-seal" d="M100 86 117 102 100 118 83 102Z"/>'
-      +'<path class="sc-l2" d="M100 91 112 102 100 113 88 102Z"/>'
-      +'<text class="sc-seal-t" x="100" y="102" dy=".36em" font-size="12">'+esc(card.roman)+'</text>'
-      +minorGround(card,rank);
-  }else{
-    var count=rank+1;
-    var size=count<=3?17:count<=6?15:12.5;
-    s+=PIP_LAYOUTS[count].map(function(p){
-      var px=p[0]*2,py=10+p[1]*0.92;
-      return suitEmblem(card.suit,px.toFixed(0),py.toFixed(0),size);
-    }).join("");
-    s+=minorGround(card,rank);
-  }
-  s+=foregroundHTML(rnd);
-  return '<svg class="c-scene" viewBox="0 0 200 150" aria-hidden="true" focusable="false">'
-    +'<g clip-path="url(#lunaArch)">'+s+'</g></svg>';
+  var crown=rank>=10?'<span class="c-crown" aria-hidden="true">♛</span>':"";
+  return '<div class="c-emblem-wrap">'+wingSVG("wing-l")
+   +'<div class="c-emblem">'+crown+'<span>'+esc(card.symbol)+'</span></div>'
+   +wingSVG("wing-r")+sparks
+   +'<span class="emblem-petal pl" aria-hidden="true"></span>'
+   +'<span class="emblem-petal pr" aria-hidden="true"></span>'
+   +'</div>';
 }
-
+function pipsHTML(card){
+  if(card.arcana!=="minor")return '<div class="c-pips" aria-hidden="true"></div>';
+  var rank=parseInt(card.id.split("-")[1],10);
+  if(rank===0)return '<div class="c-pips" aria-hidden="true">❀</div>';
+  if(rank>=10)return '<div class="c-pips" aria-hidden="true">♡</div>';
+  var s="";
+  for(var i=0;i<=rank;i++)s+="✦";
+  return '<div class="c-pips" aria-hidden="true">'+s+'</div>';
+}
 function cardHTML(card,reversed,flipped,extra){
-  var en=card.en.toUpperCase();
-  var bannerSize=en.length<=10?8.4:en.length<=14?7.5:en.length<=17?6.7:en.length<=20?6:5.5;
+  var scriptSize=card.en.length<=12?13.2:card.en.length<=16?11:card.en.length<=20?9.6:8.6;
   return '<div class="tarot'+(flipped?" flipped":"")+(reversed?" reversed":"")+(extra?" "+extra:"")+'" style="--accent:'+card.accent+'">'
    +'<div class="tarot-inner">'
    +backFaceHTML()
-   +'<div class="face face-front"><div class="rev-wrap"><div class="front-frame">'+cornersHTML()
-   +'<div class="c-crest" aria-hidden="true">'+wingSVG("wing-l")
-   +'<span class="crest-ring"><i>★</i></span>'+wingSVG("wing-r")+'</div>'
+   +'<div class="face face-front"><div class="rev-wrap"><div class="front-frame">'+cornersHTML()+bowSVG()
    +'<div class="c-roman">'+esc(card.roman)+'</div>'
-   +sceneHTML(card)
+   +emblemHTML(card)
+   +pipsHTML(card)
    +'<div class="c-name">'+esc(card.name)+'</div>'
+   +'<div class="c-script" style="font-size:'+scriptSize+'cqw">'+esc(card.en)+'</div>'
    +'<div class="c-kw">'+esc(reversed?card.kwRev:card.kwUp)+'</div>'
-   +'<div class="c-banner" style="font-size:'+bannerSize+'cqw">'+esc(en)+'</div>'
    +'<div class="c-suit">'+esc(card.group)+'</div>'
    +'</div></div></div>'
    +'</div></div>';
