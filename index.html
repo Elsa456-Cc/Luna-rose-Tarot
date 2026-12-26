@@ -412,7 +412,7 @@ body{background:
 .slot{position:relative}
 .slot.deal{animation:dealIn .65s cubic-bezier(.2,.9,.3,1.15) backwards;animation-delay:var(--d,0ms)}
 .tarot{position:relative}
-.tarot.just-drawn{animation:flipGlow 1s ease}
+.tarot.just-drawn{animation:none}
 .tarot-btn .tarot,.back-btn .tarot{transition:transform .3s ease}
 .tarot-btn:hover .tarot,.back-btn:hover .tarot{transform:translateY(-4px)}
 .back-btn{background:none;border:none;padding:0;width:100%;display:block;cursor:pointer;text-align:inherit}
@@ -470,7 +470,8 @@ body{background:
 .fan-card.picked{opacity:0;pointer-events:none}
 .fan-hint{text-align:center;color:var(--muted);font-size:13px;letter-spacing:.24em;margin:2px 0 22px}
 .fan-hint::before{content:"☾ ";color:var(--rose)}
-.fly-card{position:fixed;z-index:45;pointer-events:none;will-change:transform}
+.fly-card{position:absolute;z-index:45;pointer-events:none;transform-origin:center;will-change:transform}
+.fly-card .tarot,.tarot.just-drawn{filter:none}
 .slot-next .slot-empty{border-color:var(--gold);animation:nextPulse 1.9s ease-in-out infinite}
 .slot.pair-glow .tarot{filter:drop-shadow(0 6px 0 var(--shadow)) drop-shadow(0 0 20px rgba(216,183,140,.9))}
 .reading-item{cursor:pointer;transition:border-color .3s ease,box-shadow .3s ease}
@@ -2611,8 +2612,26 @@ function renderSlots(newIndex,deal){
     var tarotEl=slotEl?slotEl.querySelector(".tarot"):null;
     if(tarotEl){
       requestAnimationFrame(function(){requestAnimationFrame(function(){
-        tarotEl.classList.add("flipped");later(()=>strike(tarotEl),860);
-        setTimeout(function(){burst(slotEl,14,38)},380);
+        if(!tarotEl.isConnected)return;
+        const front=tarotEl.querySelector(".face-front");
+        let finished=false,fallback;
+        function finishFlip(){
+          if(finished)return;
+          finished=true;clearTimeout(fallback);
+          if(!tarotEl.isConnected)return;
+          tarotEl.querySelector(".face-back")?.remove();
+          tarotEl.classList.remove("just-drawn");
+          if(autoTimer||window.matchMedia("(pointer:coarse)").matches)illuminate(tarotEl,-.58,0);
+          else strike(tarotEl);
+          scheduleNextAuto();
+        }
+        tarotEl.classList.add("flipped");
+        if(reducedMotion){finishFlip();return}
+        front?.addEventListener("transitionend",e=>{
+          if(e.target===front&&e.propertyName==="transform")finishFlip();
+        });
+        fallback=setTimeout(finishFlip,1100);
+        later(function(){if(slotEl.isConnected)burst(slotEl,10,38)},380);
       })});
     }
   }
@@ -2728,11 +2747,14 @@ function commitDraw(card){
   if(state.drawn.length>=state.spread.count){
     $("fanWrap").classList.add("fan-done");
     stopAuto();later(function(){$("fanWrap").hidden=true},480);
-    later(showResult,reducedMotion?60:950);
-  }else if(autoTimer){
-    const job=autoTimer;
-    job.timer=setTimeout(()=>{if(autoTimer===job)randomPick()},reducedMotion?100:970);
+    later(showResult,reducedMotion?60:1000);
   }
+}
+function scheduleNextAuto(){
+  if(!autoTimer||state.drawn.length>=state.spread.count)return;
+  const job=autoTimer;
+  clearTimeout(job.timer);
+  job.timer=setTimeout(()=>{if(autoTimer===job)randomPick()},reducedMotion?70:90);
 }
 function pickFanNode(node){
   if(state.picking||!state.started)return;
@@ -2754,32 +2776,50 @@ function pickFanNode(node){
     commitDraw(entry.card);
   }
   if(reducedMotion||!target){land();return}
-  /* 选中的牌从扇面飞到牌阵位置，再翻开 */
-  var from=node.getBoundingClientRect(),to=target.getBoundingClientRect();
-  var fly=document.createElement("div");
+  /* Travel from the visible lifted card, not the untouched button bounds. */
+  const source=node.querySelector(".tarot"), inner=node.querySelector(".fan-inner");
+  if(!source||!inner){land();return}
+  const from=source.getBoundingClientRect(), cs=getComputedStyle(source);
+  const w=parseFloat(cs.width)||source.offsetWidth,h=parseFloat(cs.height)||source.offsetHeight;
+  if(!w||!h){land();return}
+  let deg=Number(node.dataset.deg)||0, scale=1;
+  try{
+    const nm=new DOMMatrixReadOnly(getComputedStyle(node).transform);
+    const im=new DOMMatrixReadOnly(getComputedStyle(inner).transform);
+    deg=Math.atan2(nm.b,nm.a)*180/Math.PI;
+    scale=Math.hypot(im.a,im.b)||1;
+  }catch{}
+  const x=from.left+from.width/2+window.scrollX,y=from.top+from.height/2+window.scrollY;
+  const fly=document.createElement("div");
   fly.className="fly-card";
-  fly.style.left=from.left+"px";fly.style.top=from.top+"px";
-  fly.style.width=from.width+"px";
+  fly.style.left=(x-w/2)+"px";fly.style.top=(y-h/2)+"px";
+  fly.style.width=w+"px";fly.style.height=h+"px";
+  fly.style.transform="rotate("+deg+"deg) scale("+scale+")";
   fly.innerHTML=backHTML();
   document.body.appendChild(fly);
   node.classList.add("picked");
-  var deg=parseFloat(node.dataset.deg||"0");
-  fly.style.transform="rotate("+deg+"deg)";
-  fly.style.transition="transform .55s cubic-bezier(.25,.8,.3,1)";
-  requestAnimationFrame(function(){requestAnimationFrame(function(){
-    var dx=(to.left+to.width/2)-(from.left+from.width/2);
-    var dy=(to.top+to.height/2)-(from.top+from.height/2);
-    var scale=to.width/from.width;
-    fly.style.transform="translate("+dx.toFixed(1)+"px,"+dy.toFixed(1)+"px) rotate(0deg) scale("+scale.toFixed(3)+")";
-  })});
-  let landed=false, fallback;
+  let landed=false,fallback;
+  function targetTransform(){
+    const r=target.getBoundingClientRect();
+    const dx=r.left+r.width/2+window.scrollX-x,dy=r.top+r.height/2+window.scrollY-y;
+    return "translate("+dx+"px,"+dy+"px) rotate(0deg) scale("+(r.width/w)+","+(r.height/h)+")";
+  }
   function finish(){
     if(landed)return;
     landed=true;clearTimeout(fallback);
-    if(fly.parentNode)fly.parentNode.removeChild(fly);
+    if(generation!==round){fly.remove();return}
+    // Paint the destination back before removing the traveling back.
+    fly.style.transition="none";
+    fly.style.transform=targetTransform();
     land();
+    requestAnimationFrame(()=>fly.remove());
   }
   fly.addEventListener("transitionend",e=>{if(e.target===fly&&e.propertyName==="transform")finish()});
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    if(landed||generation!==round||!fly.isConnected)return;
+    fly.style.transition="transform .55s cubic-bezier(.25,.8,.3,1)";
+    fly.style.transform=targetTransform();
+  }));
   fallback=setTimeout(finish,850);
 }
 function randomPick(){
